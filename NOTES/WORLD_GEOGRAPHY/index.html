@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b1280">
+<title>World Geography – OAVS Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ff;--card:#fff;--ink:#22143f;--muted:#6f6490;--line:#e5dcf8;--gold:#fbbf24}
+@media(prefers-color-scheme:dark){:root{--bg:#0f0a1f;--card:#1b1433;--ink:#f1ecff;--muted:#a99cc9;--line:#33284f}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Oriya",system-ui,sans-serif;line-height:1.55;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+header{background:linear-gradient(135deg,#2a0d5e,#4c1d95 55%,#7c3aed);color:#fff;padding:calc(18px + env(safe-area-inset-top,0px)) 18px 34px;border-bottom:5px solid var(--gold);border-radius:0 0 28px 28px}
+.back{display:inline-block;color:#fde68a;text-decoration:none;font-weight:700;font-size:14px;padding:6px 0}
+h1{margin:6px 0 0;font-size:clamp(24px,6.5vw,30px);line-height:1.25}
+h1 small{display:block;font-size:.52em;font-weight:600;color:#ddd0ff;margin-top:2px}
+main{max-width:720px;margin:-18px auto 0;padding:0 14px}
+.count{margin:0 4px 10px;color:var(--muted);font-size:14px;font-weight:600}
+.list{display:grid;gap:10px}
+.note{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid #7c3aed;border-radius:14px;padding:14px;text-decoration:none;color:var(--ink);font-weight:600;word-break:break-word}
+.note:active{transform:scale(.98)}
+.note:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note span{font-size:22px}
+.msg{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:22px 16px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../../index.html">← ସବୁ ବିଷୟ</a>
+  <h1>ବିଶ୍ୱ ଭୂଗୋଳ<small>World Geography</small></h1>
+</header>
+<main>
+  <div class="count" id="count"></div>
+  <div class="list" id="list"><div class="msg">Notes ଲୋଡ୍ ହେଉଛି…</div></div>
+</main>
+<script>
+(function(){
+  var OWNER="silusahu360", REPO="oavs-html-notes";
+  var parts=location.pathname.split("/").filter(Boolean);
+  var folder=decodeURIComponent(parts[parts.length-2]||"");
+  var list=document.getElementById("list"), count=document.getElementById("count");
+  var digits=["୦","୧","୨","୩","୪","୫","୬","୭","୮","୯"];
+  function od(n){return String(n).split("").map(function(d){return digits[+d]}).join("")}
+  function msg(t){list.innerHTML="";var d=document.createElement("div");d.className="msg";d.textContent=t;list.appendChild(d);count.textContent=""}
+  function pretty(n){return n.replace(/\.html?$/i,"").replace(/[_-]+/g," ").trim()}
+  fetch("https://api.github.com/repos/"+OWNER+"/"+REPO+"/contents/NOTES/"+folder)
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(function(items){
+      var notes=items.filter(function(i){return i.type==="file"&&/\.html?$/i.test(i.name)&&i.name.toLowerCase()!=="index.html"})
+        .sort(function(a,b){return a.name.localeCompare(b.name,undefined,{numeric:true})});
+      if(!notes.length){msg("ଏହି ବିଷୟରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି note ନାହିଁ।");return}
+      count.textContent=od(notes.length)+"ଟି note";
+      list.innerHTML="";
+      notes.forEach(function(n){
+        var a=document.createElement("a");a.className="note";a.href=encodeURIComponent(n.name);
+        var s=document.createElement("span");s.textContent="📄";
+        var t=document.createElement("div");t.textContent=pretty(n.name);
+        a.appendChild(s);a.appendChild(t);list.appendChild(a);
+      });
+    })
+    .catch(function(){msg("Notes ଲୋଡ୍ ହେଲା ନାହିଁ। Internet ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।")});
+})();
+</script>
+</body>
+</html>
