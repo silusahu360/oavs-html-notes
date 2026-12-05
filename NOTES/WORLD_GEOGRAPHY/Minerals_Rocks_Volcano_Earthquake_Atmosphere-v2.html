@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ଭୂଗୋଳ (Geography - Part 2) - ବିସ୍ତୃତ ପରୀକ୍ଷା ନୋଟ୍ସ (TGT / DSSSB)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #2563eb;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --border-color: #cbd5e1;
+    --bg-page: #f1f5f9;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    line-height: 1.75;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    margin: 0;
+    padding: 24px 16px;
+    font-size: 15.5px;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 48px;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+  }
+
+  /* Header Section */
+  .doc-header {
+    text-align: center;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+
+  .doc-header h1 {
+    margin: 0 0 8px 0;
+    color: #0f172a;
+    font-size: 26px;
+    line-height: 1.35;
+  }
+
+  .doc-subtitle {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+
+  /* Legend Grid */
+  .legend-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 28px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    align-items: center;
+    font-size: 13.5px;
+  }
+
+  .legend-title {
+    grid-column: 1 / -1;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 2px;
+  }
+
+  /* Headings */
+  h2 {
+    background: linear-gradient(90deg, #eff6ff 0%, #f8fafc 100%);
+    color: var(--primary);
+    padding: 11px 18px;
+    border-left: 5px solid var(--accent);
+    border-radius: 6px;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    font-size: 20px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    color: #0369a1;
+    margin-top: 26px;
+    margin-bottom: 12px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 6px;
+    font-size: 17.5px;
+    page-break-after: avoid;
+  }
+
+  h4 {
+    color: #1e293b;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin: 10px 0 14px 0;
+    text-align: left;
+  }
+
+  ul, ol {
+    margin: 8px 0 16px 0;
+    padding-left: 24px;
+  }
+
+  li {
+    margin-bottom: 10px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 8px;
+  }
+
+  /* Tables */
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+
+  th, td {
+    border-bottom: 1px solid var(--border-color);
+    border-right: 1px solid #e2e8f0;
+    padding: 11px 14px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th:last-child, td:last-child {
+    border-right: none;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  th {
+    background-color: var(--primary);
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  /* Highlight Styles */
+  mark.imp {
+    background-color: #fef08a;
+    color: #0f172a;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-weight: 700;
+    border-bottom: 2px solid #eab308;
+  }
+
+  mark.vvimp {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-weight: 700;
+    border-bottom: 2px solid #ef4444;
+  }
+
+  mark.fact {
+    background-color: #dcfce7;
+    color: #065f46;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-weight: 700;
+    border-bottom: 1.5px solid #22c55e;
+  }
+
+  .exam-badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10.5px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-left: 6px;
+    vertical-align: middle;
+    letter-spacing: 0.4px;
+  }
+
+  /* Callout Boxes */
+  .easy-box {
+    background-color: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 5px solid #0284c7;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin: 18px 0;
+    page-break-inside: avoid;
+  }
+
+  .easy-title {
+    font-weight: 700;
+    color: #0369a1;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15.5px;
+  }
+
+  .easy-box ul, .easy-box ol {
+    margin-bottom: 4px;
+  }
+
+  /* Q&A Grid / Cards */
+  .qa-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .qa-item {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #16a34a;
+    padding: 13px 18px;
+    border-radius: 6px;
+    page-break-inside: avoid;
+  }
+
+  .q-text {
+    font-weight: 700;
+    color: #0f172a;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .a-text {
+    color: #15803d;
+    font-weight: 600;
+    display: block;
+    padding-left: 12px;
+    border-left: 2px solid #bbf7d0;
+  }
+
+  /* Print & A4 Optimization */
+  @media print {
+    body {
+      background: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 100%;
+      box-shadow: none;
+      border: none;
+      padding: 10mm 12mm;
+    }
+    h2 {
+      margin-top: 24px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    th, mark, .exam-badge, .easy-box, .qa-item, .legend-box {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .container {
+      padding: 22px 18px;
+    }
+    .doc-header h1 {
+      font-size: 21px;
+    }
+    h2 {
+      font-size: 18px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="doc-header">
+    <h1>ଭୂଗୋଳ (Geography - Part 2): ସମ୍ପୂର୍ଣ୍ଣ ପରୀକ୍ଷା ନୋଟ୍ସ</h1>
+    <div class="doc-subtitle">ଖଣିଜ, ଶିଳା, ଭୂ-ଆଲୋଡ଼ନ, ଆଗ୍ନେୟଗିରି, ଭୂକମ୍ପ ଓ ବାୟୁମଣ୍ଡଳ | NCERT Class 6–12 + Easy Examples | TGT / DSSSB Social Studies</div>
+  </div>
+
+  <div class="legend-box">
+    <div class="legend-title">📌 ପରୀକ୍ଷା ଚିହ୍ନଟ ଗାଇଡ୍ (Highlight Guide):</div>
+    <div><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></div>
+    <div><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></div>
+    <div><mark class="fact">ତଥ୍ୟ / ସଂଖ୍ୟା / ପ୍ରତିଶତ (Data)</mark></div>
+    <div><span style="background:#e0f2fe; padding:2px 8px; border-radius:4px; color:#0369a1; font-weight:700;">💡 ସହଜ ବୁଝାମଣା (Easy Example)</span></div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 1: MINERALS -->
+  <!-- ========================================================= -->
+  <h2>୧. ଖଣିଜ ପଦାର୍ଥ (Minerals)</h2>
+
+  <p><b>ଖଣିଜ (Mineral) କ'ଣ?</b> ଖଣିଜ ହେଉଛି ଏକ <mark class="imp">ପ୍ରାକୃତିକ ଭାବେ ମିଳୁଥିବା କଠିନ ପଦାର୍ଥ (Naturally occurring solid substance)</mark>, ଯାହା ସାଧାରଣ ତାପମାତ୍ରାରେ ସ୍ଥିର ରହେ, ଏହାର ଏକ <mark class="vvimp">ନିର୍ଦ୍ଦିଷ୍ଟ ରାସାୟନିକ ସୂତ୍ର (Definite Chemical Formula)</mark> ଏବଂ ଏକ ସୁବ୍ୟବସ୍ଥିତ ପରମାଣୁ ଗଠନ (Ordered Atomic Structure) ଥାଏ। ଏହା ସାଧାରଣତଃ <mark class="imp">ଅଜୈବିକ (Abiogenic / Inorganic)</mark> ଅଟେ। <i>(NCERT: ପୃଥିବୀ ପୃଷ୍ଠରେ ପ୍ରାୟ ୨୦୦୦ରୁ ଅଧିକ ଖଣିଜ ଚିହ୍ନଟ ହୋଇଛି, କିନ୍ତୁ ଅଧିକାଂଶ ଶିଳା ୬ଟି ପ୍ରମୁଖ ଖଣିଜରେ ଗଠିତ)।</i></p>
+
+  <h3>ଖଣିଜର ପ୍ରକାରଭେଦ (Classification of Minerals)</h3>
+  <ol>
+    <li><b>ଧାତବ ଖଣିଜ (Metallic Minerals):</b> ଏଥିରେ ଧାତୁର ଅଂଶ (Metal content) ଥାଏ। ଏହା ୩ ପ୍ରକାରର:
+      <ul>
+        <li><mark class="imp">ମୂଲ୍ୟବାନ ଧାତୁ (Precious Metals):</mark> ସୁନା (Gold), ରୂପା (Silver), ପ୍ଲାଟିନମ୍ (Platinum) ଇତ୍ୟାଦି।</li>
+        <li><mark class="imp">ଲୌହଯୁକ୍ତ ଧାତୁ (Ferrous Metals):</mark> ଲୁହା (Iron) ଏବଂ ଅନ୍ୟ ଧାତୁ ଯାହାକୁ ଲୁହା ସହିତ ମିଶାଇ ବିଭିନ୍ନ ପ୍ରକାରର ଇସ୍ପାତ (Steel) ତିଆରି କରାଯାଏ (ଯଥା: ମାଙ୍ଗାନିଜ୍, କ୍ରୋମାଇଟ୍)।</li>
+        <li><mark class="imp">ଅଲୌହ ଧାତୁ (Non-ferrous Metals):</mark> ଯେଉଁଥିରେ ଲୁହାର ଅଂଶ ନଥାଏ — ତମ୍ବା (Copper), ସୀସା (Lead), ଦସ୍ତା (Zinc), ଟିଣ (Tin), ଆଲୁମିନିୟମ୍ (Aluminium) ଇତ୍ୟାଦି।</li>
+      </ul>
+    </li>
+    <li><b>ଅଧାତବ ଖଣିଜ (Non-Metallic Minerals):</b> ଏଥିରେ ଧାତୁର ଅଂଶ ନଥାଏ। ଉଦାହରଣ: <mark class="imp">ଗନ୍ଧକ (Sulphur), ଫସଫେଟ୍ (Phosphates), ନାଇଟ୍ରେଟ୍ (Nitrates)</mark>। <mark class="vvimp">ସିମେଣ୍ଟ (Cement) ହେଉଛି ଅଧାତବ ଖଣିଜର ଏକ ମିଶ୍ରଣ</mark>। <span class="exam-badge">EXAM IMP</span></li>
+  </ol>
+
+  <h3>ପ୍ରମୁଖ ଖଣିଜ ଏବଂ ସେମାନଙ୍କ ବୈଶିଷ୍ଟ୍ୟ (Major Minerals &amp; Characteristics - NCERT Class 11)</h3>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 20%;">ଖଣିଜର ନାମ (Mineral)</th>
+          <th style="width: 28%;">ମୁଖ୍ୟ ଉପାଦାନ (Elements)</th>
+          <th style="width: 17%;">ଭୂତ୍ୱକ୍‌ରେ ଭାଗ (%)</th>
+          <th style="width: 35%;">ବିଶେଷ ଗୁଣ ଓ ବ୍ୟବହାର (Characteristics &amp; Uses)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଫେଲ୍ଡସ୍ପାର୍ (Feldspar)</b></td>
+          <td>ସିଲିକନ୍, ଅମ୍ଳଜାନ (Common) + ସୋଡିୟମ୍, ପୋଟାସିୟମ୍, କ୍ୟାଲସିୟମ୍, ଆଲୁମିନିୟମ୍</td>
+          <td><mark class="vvimp">ପ୍ରାୟ ୫୦% (Half of Earth's crust)</mark></td>
+          <td>ରଙ୍ଗ କ୍ରିମ୍ ରୁ ସାଲମନ୍ ଗୋଲାପୀ (Cream to salmon pink)। <mark class="imp">ସିରାମିକ୍ (Ceramics) ଏବଂ କାଚ ଶିଳ୍ପ</mark>ରେ ବ୍ୟବହୃତ ହୁଏ। <span class="exam-badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୨. କ୍ୱାର୍ଟଜ୍ (Quartz)</b></td>
+          <td>ସିଲିକା (Silica - SiO₂)</td>
+          <td>ପ୍ରମୁଖ ଉପାଦାନ</td>
+          <td>ବାଲି (Sand) ଏବଂ ଗ୍ରାନାଇଟ୍‌ର ମୁଖ୍ୟ ଅଂଶ। ଏହା ଅତ୍ୟନ୍ତ କଠିନ ଓ <mark class="imp">ଜଳରେ ଅଦ୍ରବଣୀୟ (Insoluble in water)</mark>। ଧଳା ବା ରଙ୍ଗହୀନ। <mark class="vvimp">ରେଡିଓ ଏବଂ ରାଡାର୍ (Radio &amp; Radar)</mark> ରେ ବ୍ୟବହୃତ ହୁଏ। <span class="exam-badge">EXAM IMP</span></td>
+        </tr>
+        <tr>
+          <td><b>୩. ପାଇରୋକ୍ସିନ୍ (Pyroxene)</b></td>
+          <td>କ୍ୟାଲସିୟମ୍, ଆଲୁମିନିୟମ୍, ମାଗ୍ନେସିୟମ୍, ଲୌହ, ସିଲିକା</td>
+          <td><mark class="fact">୧୦%</mark></td>
+          <td>ସାଧାରଣତଃ <mark class="imp">ଉଲ୍କାପିଣ୍ଡ (Meteorites)</mark> ରେ ମିଳେ। ସବୁଜ ବା କଳା ରଙ୍ଗର।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ଆମ୍ଫିବୋଲ୍ (Amphibole)</b></td>
+          <td>ଆଲୁମିନିୟମ୍, କ୍ୟାଲସିୟମ୍, ସିଲିକା, ଲୌହ, ମାଗ୍ନେସିୟମ୍</td>
+          <td><mark class="fact">୭%</mark></td>
+          <td>ସବୁଜ ବା କଳା ରଙ୍ଗର। <mark class="vvimp">ଆସବେଷ୍ଟସ୍ ଶିଳ୍ପ (Asbestos industry)</mark> ରେ ବ୍ୟବହୃତ ହୁଏ। <mark class="imp">ହର୍ଣ୍ଣବ୍ଲେଣ୍ଡ (Hornblende)</mark> ଏହାର ଅନ୍ୟ ଏକ ରୂପ।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ଅଭ୍ର (Mica)</b></td>
+          <td>ପୋଟାସିୟମ୍, ଆଲୁମିନିୟମ୍, ମାଗ୍ନେସିୟମ୍, ଲୌହ, ସିଲିକା</td>
+          <td><mark class="fact">୪%</mark></td>
+          <td>ଆଗ୍ନେୟ ଓ ରୂପାନ୍ତରିତ ଶିଳାରେ ମିଳେ। <mark class="vvimp">ବୈଦ୍ୟୁତିକ ଉପକରଣ (Electrical instruments)</mark> ରେ ବ୍ୟବହୃତ ହୁଏ (ବିଦ୍ୟୁତ୍ କୁପରିବାହୀ)।</td>
+        </tr>
+        <tr>
+          <td><b>୬. ଅଲିଭାଇନ୍ (Olivine)</b></td>
+          <td>ମାଗ୍ନେସିୟମ୍, ଲୌହ, ସିଲିକା</td>
+          <td>ପ୍ରାବାର (Mantle) ରେ ଅଧିକ</td>
+          <td>ସବୁଜ ସ୍ଫଟିକ (Greenish crystal), ବାସାଲ୍ଟିକ୍ ଶିଳାରେ ମିଳେ। <mark class="imp">ଅଳଙ୍କାର (Jewellery)</mark> ରେ ବ୍ୟବହୃତ ହୁଏ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><i>ଅନ୍ୟାନ୍ୟ ଖଣିଜ:</i> କ୍ଲୋରାଇଟ୍ (Chlorite), କ୍ୟାଲସାଇଟ୍ (Calcite), ମାଗ୍ନେଟାଇଟ୍ (Magnetite), ହେମାଟାଇଟ୍ (Haematite), ବକ୍ସାଇଟ୍ (Bauxite) ଏବଂ ବାରାଇଟ୍ (Barite)। <i>(NCERT: ସବୁଠାରୁ କଠିନ ଖଣିଜ = <mark class="vvimp">ହୀରା (Diamond)</mark>, ସବୁଠାରୁ ନରମ ଖଣିଜ = <mark class="vvimp">ଟାଲ୍କ (Talc)</mark> — Mohs Scale)।</i></p>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 2: ROCKS -->
+  <!-- ========================================================= -->
+  <h2>୨. ଶିଳା ଏବଂ ଏହାର ପ୍ରକାରଭେଦ (Rocks &amp; Their Types)</h2>
+
+  <p><b>ଶିଳା (Rock) କ'ଣ?</b> ପୃଥିବୀର ଭୂତ୍ୱକ୍ (Crust) ଶିଳାରେ ଗଠିତ। ଗୋଟିଏ ବା ଏକାଧିକ ଖଣିଜର ସମଷ୍ଟିକୁ <mark class="imp">ଶିଳା (Aggregate of one or more minerals)</mark> କୁହାଯାଏ। ଶିଳାର କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ରାସାୟନିକ ସଂରଚନା ନଥାଏ। ଶିଳାରେ ସବୁଠାରୁ ଅଧିକ ମିଳୁଥିବା ଖଣିଜ ହେଉଛି <mark class="vvimp">ଫେଲ୍ଡସ୍ପାର୍ (Feldspar) ଏବଂ କ୍ୱାର୍ଟଜ୍ (Quartz)</mark>। ଉଦାହରଣ: ଗ୍ରାନାଇଟ୍ କଠିନ, ବାଲୁକା ପଥର (Sandstone) ନରମ, ଗାବ୍ରୋ (Gabbro) କଳା ଏବଂ କ୍ୱାର୍ଟଜାଇଟ୍ (Quartzite) କ୍ଷୀର ଭଳି ଧଳା।</p>
+
+  <h3>କ. ଆଗ୍ନେୟ ଶିଳା (Igneous Rocks - Primary Rocks)</h3>
+  <ul>
+    <li>ପୃଥିବୀ ଅଭ୍ୟନ୍ତରରୁ ନିର୍ଗତ ଉତ୍ତପ୍ତ <mark class="imp">ମାଗ୍ମା (Magma)</mark> ଏବଂ ଭୂପୃଷ୍ଠକୁ ଆସୁଥିବା <mark class="imp">ଲାଭା (Lava)</mark> ଥଣ୍ଡା ହୋଇ ଜମାଟ ବାନ୍ଧିଲେ ଯେଉଁ ଶିଳା ସୃଷ୍ଟି ହୁଏ, ତାହାକୁ ଆଗ୍ନେୟ ଶିଳା କୁହାଯାଏ। ଏହା ସର୍ବପ୍ରଥମେ ସୃଷ୍ଟି ହୋଇଥିବାରୁ ଏହାକୁ <mark class="vvimp">ପ୍ରାଥମିକ ଶିଳା (Primary Rocks)</mark> କୁହାଯାଏ।</li>
+    <li><b>ବୈଶିଷ୍ଟ୍ୟ (Characteristics):</b> ଏଗୁଡ଼ିକ ଅତ୍ୟନ୍ତ କଠିନ, ଜଳ ସହଜରେ ଭେଦ କରିପାରେ ନାହିଁ (Impervious), ଏଥିରେ <mark class="vvimp">କୌଣସି ସ୍ତର (No strata) ନଥାଏ</mark> ଏବଂ <mark class="vvimp">ଜୀବାଶ୍ମ (No fossils) ନଥାଏ</mark>। <span class="exam-badge">VERY IMP</span></li>
+  </ul>
+
+  <div class="easy-box">
+    <span class="easy-title">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ସ୍ଫଟିକର ଆକାର (Grain Size) କାହିଁକି ବଡ଼ ବା ଛୋଟ ହୁଏ?</span>
+    ଭାବନ୍ତୁ ଆପଣ ଗରମ କ୍ଷୀରକୁ ଧୀରେ ଧୀରେ ଥଣ୍ଡା କରୁଛନ୍ତି — ତା'ଉପରେ ମୋଟା ସର ଜମିବ। ଠିକ୍ ସେହିପରି:
+    <ul>
+      <li><b>ଗଭୀର ଭୂଗର୍ଭରେ ଧୀରେ ଥଣ୍ଡା ହେଲେ (Slow cooling at great depths):</b> ଖଣିଜ ଦାନା (Grains) <mark class="imp">ବହୁତ ବଡ଼</mark> ହୁଏ (ଯଥା: <b>ଗ୍ରାନାଇଟ୍ / Granite</b>)।</li>
+      <li><b>ଭୂପୃଷ୍ଠରେ ହଠାତ୍ ଥଣ୍ଡା ହେଲେ (Sudden cooling at surface):</b> ଖଣିଜ ଦାନା <mark class="imp">ବହୁତ ଛୋଟ ଓ ଚିକ୍କଣ</mark> ହୁଏ (ଯଥା: <b>ବାସାଲ୍ଟ / Basalt</b>)।</li>
+      <li><b>ମଧ୍ୟମ ଗତିରେ ଥଣ୍ଡା ହେଲେ:</b> ମଧ୍ୟମ ଆକାରର ଦାନା ସୃଷ୍ଟି ହୁଏ (ଯଥା: ଡୋଲେରାଇଟ୍)।</li>
+    </ul>
+  </div>
+
+  <h4>ଆଗ୍ନେୟ ଶିଳାର ଶ୍ରେଣୀବିଭାଗ (Classification of Igneous Rocks):</h4>
+  <ol>
+    <li><b>ସିଲିକା ପରିମାଣ ଅନୁସାରେ (On the basis of Silica content):</b>
+      <ul>
+        <li><b>ଅମ୍ଳୀୟ ଆଗ୍ନେୟ ଶିଳା (Acidic Igneous Rocks):</b> ସିଲିକା ପରିମାଣ ଅଧିକ (<mark class="fact">65% ରୁ ଅଧିକ</mark>), ହାଲୁକା ରଙ୍ଗ। ଉଦାହରଣ: <mark class="vvimp">ଗ୍ରାନାଇଟ୍ (Granite)</mark>।</li>
+        <li><b>କ୍ଷାରୀୟ ଆଗ୍ନେୟ ଶିଳା (Basic Igneous Rocks):</b> ସିଲିକା ପରିମାଣ କମ୍ (<mark class="fact">45–55%</mark>), ଲୌହ ଓ ମାଗ୍ନେସିୟମ୍ ଅଧିକ, ଗାଢ଼ ରଙ୍ଗ। ଉଦାହରଣ: <mark class="vvimp">ଗାବ୍ରୋ (Gabbro), ବାସାଲ୍ଟ (Basalt)</mark>।</li>
+      </ul>
+    </li>
+    <li><b>ରାସାୟନିକ ଓ ଖଣିଜ ସଂରଚନା ଅନୁସାରେ (Chemical &amp; Mineralogical composition):</b>
+      <ul>
+        <li><b>ଫେଲସିକ୍ (Felsic):</b> ଫେଲ୍ଡସ୍ପାର୍ (Feldspar) ଓ ସିଲିକା ଅଧିକ।</li>
+        <li><b>ମାଫିକ୍ (Mafic):</b> ମାଗ୍ନେସିୟମ୍ (Magnesium) ଓ ଲୌହ (Ferrous) ଅଧିକ।</li>
+        <li><b>ଅଲ୍ଟ୍ରା-ମାଫିକ୍ (Ultra-mafic):</b> ଉଦାହରଣ — <mark class="imp">ପେରିଡୋଟାଇଟ୍ (Peridotite) ଏବଂ ଡୁନାଇଟ୍ (Dunite)</mark>।</li>
+      </ul>
+    </li>
+    <li><b>ଉତ୍ପତ୍ତି ସ୍ଥାନ ଅନୁସାରେ (On the basis of Mode of Occurrence):</b>
+      <ul>
+        <li><b>ଅନ୍ତର୍ବେଧୀ ଆଗ୍ନେୟ ଶିଳା (Intrusive Igneous Rocks):</b> ଭୂପୃଷ୍ଠ ତଳେ ମାଗ୍ମା ଥଣ୍ଡା ହୋଇ ସୃଷ୍ଟି ହୁଏ। ଏହା ଦୁଇ ପ୍ରକାରର:
+          <ul>
+            <li><i>ପ୍ଲୁଟୋନିକ୍ (Plutonic):</i> ବହୁତ ଗଭୀରତାରେ ଧୀରେ ଥଣ୍ଡା ହୋଇ ସୃଷ୍ଟି ହୁଏ — ଉଦାହରଣ: <mark class="imp">ଗ୍ରାନାଇଟ୍ (Granite)</mark>।</li>
+            <li><i>ହାଇପାବାଇସାଲ୍ (Hypabyssal):</i> ଭୂପୃଷ୍ଠର ଠିକ୍ ତଳେ ଫାଟ ମଧ୍ୟରେ ଜମାଟ ବାନ୍ଧି ସୃଷ୍ଟି ହୁଏ — ଉଦାହରଣ: <mark class="vvimp">ବାଥୋଲିଥ୍ (Batholith), ଲାକୋଲିଥ୍ (Laccolith), ଫାକୋଲିଥ୍ (Phacolith), ଲାପୋଲିଥ୍ (Lapolith), ସିଲ୍ (Sills), ଡାଇକ୍ (Dykes)</mark>। <span class="exam-badge">NCERT VOLCANIC LANDFORMS</span></li>
+          </ul>
+        </li>
+        <li><b>ବହିର୍ବେଧୀ ଆଗ୍ନେୟ ଶିଳା (Extrusive Igneous Rocks):</b> ଭୂପୃଷ୍ଠ ଉପରେ ଲାଭା ଥଣ୍ଡା ହୋଇ ସୃଷ୍ଟି ହୁଏ — ଉଦାହରଣ: <mark class="vvimp">ବାସାଲ୍ଟ (Basalt), ଗାବ୍ରୋ (Gabbro), ଅବସିଡିଆନ୍ (Obsidian)</mark>।</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>ଖ. ଅବକ୍ଷିପ୍ତ ବା ସ୍ତରୀଭୂତ ଶିଳା (Sedimentary Rocks)</h3>
+  <ul>
+    <li><b>ଉତ୍ପତ୍ତି:</b> ଲାଟିନ୍ ଶବ୍ଦ <mark class="vvimp">'Sedimentum'</mark> ରୁ 'Sedimentary' ଆସିଛି, ଯାହାର ଅର୍ଥ <mark class="imp">ତଳେ ଜମା ହେବା (Settling)</mark>।</li>
+    <li><b>ଲିଥିଫିକେସନ୍ (Lithification):</b> ନଦୀ, ପବନ, ହିମବାହ ଆଦି ଦ୍ୱାରା ପରିବାହିତ ପଟୁ ବା ଶିଳାଖଣ୍ଡ ଜମା ହୋଇ ଚାପ (Compaction) ଯୋଗୁଁ କଠିନ ଶିଳାରେ ପରିଣତ ହେବା ପ୍ରକ୍ରିୟାକୁ <mark class="vvimp">ଲିଥିଫିକେସନ୍ (Lithification)</mark> ଏବଂ ସ୍ତର ଗଠନ ପ୍ରକ୍ରିୟାକୁ <mark class="imp">ଷ୍ଟ୍ରାଟିଫିକେସନ୍ (Stratification)</mark> କୁହାଯାଏ। <span class="exam-badge">EXAM IMP</span></li>
+    <li><b>ତିନୋଟି ପର୍ଯ୍ୟାୟ (3 Stages):</b> ୧. ପରିବହନ (Transportation) → ୨. ଅବକ୍ଷେପଣ (Deposition / Stratification) → ୩. ଦୃଢ଼ୀଭବନ (Consolidation / Compaction)।</li>
+    <li><b>ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ତଥ୍ୟ:</b> ଏଥିରେ <mark class="vvimp">ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀଙ୍କର ଜୀବାଶ୍ମ (Fossils)</mark> ମିଳେ। ଏହା ପୃଥିବୀ ପୃଷ୍ଠର <mark class="vvimp">୭୫% କ୍ଷେତ୍ରଫଳ (Surface area)</mark> ଆବୃତ କରିଛି, କିନ୍ତୁ ସମଗ୍ର ଭୂତ୍ୱକ୍‌ର ଆୟତନର <mark class="vvimp">ମାତ୍ର ୫% (5% volume of crust)</mark> ଅଟେ। ଅଧିକାଂଶ ଅବକ୍ଷିପ୍ତ ଶିଳା ସଛିଦ୍ର (Porous) ଏବଂ ଜଳଭେଦ୍ୟ (Permeable) ଅଟନ୍ତି। <span class="exam-badge">MOST ASKED</span></li>
+  </ul>
+
+  <h4>ଅବକ୍ଷିପ୍ତ ଶିଳାର ପ୍ରକାରଭେଦ:</h4>
+  <ol>
+    <li><b>ଯାନ୍ତ୍ରିକ ଉପାୟରେ ଗଠିତ (Mechanically formed / Clastic):</b> ବାଲୁକା ପଥର (<mark class="imp">Sandstone</mark>), କଙ୍ଗ୍ଲୋମେରେଟ୍ (<mark class="imp">Conglomerate</mark>), ଚିକିଟା ମାଟି ଶିଳା (Clay rock), ସେଲ୍ (<mark class="imp">Shale</mark>), ଲୋଏସ୍ (<mark class="imp">Loess</mark>)।</li>
+    <li><b>ଜୈବିକ ଉପାୟରେ ଗଠିତ (Organically formed):</b> ଚୂନ ପଥର (<mark class="vvimp">Limestone</mark>), ଖଡ଼ି (Chalk), ଡୋଲୋମାଇଟ୍ (Dolomite), କୋଇଲା (<mark class="vvimp">Coal</mark>), ପିଟ୍ (Peat)।</li>
+    <li><b>ରାସାୟନିକ ଉପାୟରେ ଗଠିତ (Chemically formed):</b> ଜିପସମ୍ (<mark class="vvimp">Gypsum</mark>), ସୈନ୍ଧବ ଲବଣ (Salt rock / Halite), ଚର୍ଟ (Chert), ପଟାସ୍ (Potash)।</li>
+    <li><b>ପରିବହନକାରୀ ମାଧ୍ୟମ ଅନୁସାରେ:</b> ଜଳଜ ବା ଆର୍ଜିଲେସିୟସ୍ (Argillaceous/Aqueous — ସାମୁଦ୍ରିକ/Marine, ହ୍ରଦୀୟ/Lacustrine, ନଦୀଜ/Riverine), ବାୟୁଜ (Aeolian — ଯଥା: <mark class="imp">Loess</mark>), ହିମବାହଜ (Glacial — ଯଥା: <mark class="imp">Till, Moraine</mark>)।</li>
+  </ol>
+
+  <h3>ଗ. ରୂପାନ୍ତରିତ ଶିଳା (Metamorphic Rocks)</h3>
+  <ul>
+    <li><b>ଅର୍ଥ:</b> 'Metamorphic' ର ଅର୍ଥ <mark class="vvimp">'ରୂପ ପରିବର୍ତ୍ତନ' (Change of Form)</mark>। ପ୍ରଚଣ୍ଡ <mark class="vvimp">ଚାପ, ଆୟତନ ଏବଂ ତାପମାତ୍ରା (PVT - Pressure, Volume, Temperature)</mark> ର ପରିବର୍ତ୍ତନ ଯୋଗୁଁ ପୁରୁଣା ଆଗ୍ନେୟ ବା ଅବକ୍ଷିପ୍ତ ଶିଳାର ପୁନଃସ୍ଫଟିକୀକରଣ (Recrystallization) ହୋଇ ଯେଉଁ ନୂତନ ଶିଳା ସୃଷ୍ଟି ହୁଏ, ତାହାକୁ ରୂପାନ୍ତରିତ ଶିଳା କୁହାଯାଏ।</li>
+    <li><b>ପ୍ରକାରଭେଦ:</b>
+      <ul>
+        <li><b>ଗତିଶୀଳ ରୂପାନ୍ତରଣ (Dynamic Metamorphism):</b> ବିନା ରାସାୟନିକ ପରିବର୍ତ୍ତନରେ କେବଳ ଚାପ ଓ ଭାଙ୍ଗିବା ଯୋଗୁଁ ଶିଳାର ପୁନର୍ଗଠନ ହେବା।</li>
+        <li><b>ତାପୀୟ ରୂପାନ୍ତରଣ (Thermal Metamorphism):</b> ପ୍ରଚଣ୍ଡ ଉତ୍ତାପ ଯୋଗୁଁ ରାସାୟନିକ ପରିବର୍ତ୍ତନ ହେବା। ଏହା ଦୁଇ ପ୍ରକାରର:
+          <ol>
+            <li><i>ସଂସ୍ପର୍ଶ ରୂପାନ୍ତରଣ (Contact Metamorphism):</i> ଉତ୍ତପ୍ତ ମାଗ୍ମା ସଂସ୍ପର୍ଶରେ ଆସି ଶିଳା ପରିବର୍ତ୍ତନ ହେବା (ଯଥା: <mark class="imp">ଚୂନ ପଥରରୁ ମାର୍ବଲ୍</mark>)।</li>
+            <li><i>ଆଞ୍ଚଳିକ ରୂପାନ୍ତରଣ (Regional Metamorphism):</i> ବିଶାଳ ଅଞ୍ଚଳରେ ଟେକ୍ଟୋନିକ୍ ଚାପ ଓ ଉତ୍ତାପ ଯୋଗୁଁ ଶିଳା ପରିବର୍ତ୍ତନ ହେବା।</li>
+          </ol>
+        </li>
+      </ul>
+    </li>
+    <li><b>ଫୋଲିଏସନ୍ ଓ ବ୍ୟାଣ୍ଡିଂ (Foliation &amp; Banding):</b> ରୂପାନ୍ତରିତ ଶିଳାରେ ଖଣିଜ ଦାନାଗୁଡ଼ିକ ସ୍ତର ବା ଧାଡ଼ିରେ ସଜ୍ଜିତ ହେବାକୁ <mark class="vvimp">ଫୋଲିଏସନ୍ ବା ଲାଇନିଏସନ୍ (Foliation / Lineation)</mark> କୁହାଯାଏ। ଭିନ୍ନ ଭିନ୍ନ ଖଣିଜ ହାଲୁକା ଓ ଗାଢ଼ ରଙ୍ଗର ପତଳା ବା ମୋଟା ସ୍ତରରେ ସଜ୍ଜିତ ହେବାକୁ <mark class="vvimp">ବ୍ୟାଣ୍ଡିଂ (Banding)</mark> କୁହାଯାଏ (ଯଥା: Gneiss)। <span class="exam-badge">NCERT CLASS 11</span></li>
+  </ul>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 45%;">ମୂଳ ଶିଳା (Original Rock)</th>
+          <th style="width: 55%;">ରୂପାନ୍ତରିତ ଶିଳା (Metamorphic Rock) <span class="exam-badge">MOST ASKED MATCHING</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ଗ୍ରାନାଇଟ୍ (Granite - Igneous)</td>
+          <td><mark class="vvimp">ନିସ୍ (Gneiss)</mark></td>
+        </tr>
+        <tr>
+          <td>ବାସାଲ୍ଟ / ଗାବ୍ରୋ (Basalt / Gabbro - Igneous)</td>
+          <td><mark class="imp">ସିଷ୍ଟ (Schist) / ଆମ୍ଫିବୋଲାଇଟ୍</mark></td>
+        </tr>
+        <tr>
+          <td>ଚୂନ ପଥର (Limestone - Sedimentary)</td>
+          <td><mark class="vvimp">ମାର୍ବଲ୍ (Marble)</mark></td>
+        </tr>
+        <tr>
+          <td>ବାଲୁକା ପଥର (Sandstone - Sedimentary)</td>
+          <td><mark class="vvimp">କ୍ୱାର୍ଟଜାଇଟ୍ (Quartzite)</mark></td>
+        </tr>
+        <tr>
+          <td>ସେଲ୍ / ଚିକିଟା ମାଟି (Shale / Clay - Sedimentary)</td>
+          <td><mark class="vvimp">ସ୍ଲେଟ୍ (Slate)</mark> → ଅଧିକ ଚାପରେ <mark class="imp">ଫିଲାଇଟ୍ (Phyllite) / ସିଷ୍ଟ (Schist)</mark></td>
+        </tr>
+        <tr>
+          <td>କୋଇଲା (Coal - Sedimentary)</td>
+          <td><mark class="vvimp">ଗ୍ରାଫାଇଟ୍ (Graphite) / ହୀରା (Diamond)</mark></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>ଘ. ଶିଳା ଚକ୍ର (Rock Cycle)</h3>
+  <p>ଶିଳାଗୁଡ଼ିକ ଚିରସ୍ଥାୟୀ ନୁହଁନ୍ତି; ଗୋଟିଏ ଶିଳା ଅନ୍ୟ ଶିଳାରେ ପରିବର୍ତ୍ତିତ ହେବାର ନିରନ୍ତର ପ୍ରକ୍ରିୟାକୁ <mark class="imp">ଶିଳା ଚକ୍ର (Rock Cycle)</mark> କୁହାଯାଏ। ମାଗ୍ମାରୁ <b>ଆଗ୍ନେୟ ଶିଳା</b> → କ୍ଷୟ ଓ ଅବକ୍ଷେପଣରୁ <b>ଅବକ୍ଷିପ୍ତ ଶିଳା</b> → ତାପ ଓ ଚାପରୁ <b>ରୂପାନ୍ତରିତ ଶିଳା</b> → ଏବଂ ସବଡକସନ୍ (Subduction) ଦ୍ୱାରା ପ୍ରାବାର (Mantle) ଭିତରକୁ ଯାଇ ତରଳି ପୁନର୍ବାର <b>ମାଗ୍ମା</b>ରେ ପରିଣତ ହୁଏ।</p>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 3: FORCES AFFECTING EARTH'S MOVEMENTS -->
+  <!-- ========================================================= -->
+  <h2>୩. ଭୂ-ଆଲୋଡ଼ନକାରୀ ବଳ (Forces Affecting the Earth's Movements)</h2>
+
+  <p>ପୃଥିବୀ ପୃଷ୍ଠରେ ଭୂ-ଆକୃତି ସୃଷ୍ଟି ଓ ପରିବର୍ତ୍ତନ କରୁଥିବା ବଳଗୁଡ଼ିକୁ ଦୁଇ ଭାଗରେ ବିଭକ୍ତ କରାଯାଇଛି:</p>
+
+  <h3>୧. ଆଭ୍ୟନ୍ତରୀଣ ବଳ (Endogenetic Forces - Constructive Forces)</h3>
+  <p>ପୃଥିବୀ ଅଭ୍ୟନ୍ତରରୁ ସୃଷ୍ଟି ହେଉଥିବା ବଳ, ଯାହା ଭୂପୃଷ୍ଠରେ ନୂତନ ଭୂ-ଆକୃତି (ପର୍ବତ, ମାଳଭୂମି, ସମତଳ ଭୂମି) ସୃଷ୍ଟି କରେ। ଏହା ଦୁଇ ପ୍ରକାରର:</p>
+  <ul>
+    <li><b>(କ) ଆକସ୍ମିକ ବଳ (Sudden Forces):</b> ଯେପରିକି <mark class="imp">ଭୂକମ୍ପ (Earthquake)</mark> ଏବଂ <mark class="imp">ଆଗ୍ନେୟଗିରି ଉଦ୍‌ଗିରଣ (Volcanic Eruption)</mark>। ଏଗୁଡ଼ିକ ଅତି କମ୍ ସମୟ ମଧ୍ୟରେ ବିରାଟ ପରିବର୍ତ୍ତନ ଘଟାନ୍ତି।</li>
+    <li><b>(ଖ) ପଟଳ ବିରୂପଣୀ ବଳ (Diastrophic Forces):</b> ଅତି ଧୀର ଗତିରେ କାର୍ଯ୍ୟ କରୁଥିବା ବଳ। ଏହା ଦୁଇ ପ୍ରକାରର:
+      <ol>
+        <li><b>ଭୂଲମ୍ବ ଗତି (Vertical Movement / Epeirogenic):</b> ମହାଦେଶ ବା ଉପକୂଳ ଅଞ୍ଚଳ ଉପରକୁ ଉଠିବା (<mark class="imp">ଉତ୍‌ଥାନ / Emergence / Upliftment</mark>) କିମ୍ବା ସମୁଦ୍ର ପତ୍ତନ ତଳକୁ ଦବିଯିବା (<mark class="imp">ନିମଜ୍ଜନ / Submergence / Subsidence</mark>)।</li>
+        <li><b>ଅନୁଭୂମିକ ଗତି (Horizontal Movement / Orogenic):</b> ଏହା ଦୁଇ ପ୍ରକାରର:
+          <ul>
+            <li><i>ବିପରୀତ ଦିଗରେ ଟାଣ (Tensional / Divergent Force):</i> ଏହାଦ୍ୱାରା ଭୂତ୍ୱକ୍‌ରେ ଫାଟ ବା ଚ୍ୟୁତି (<mark class="imp">Faults, Rupture, Cracks</mark>) ସୃଷ୍ଟି ହୁଏ।</li>
+            <li><i>ପରସ୍ପର ଆଡ଼କୁ ଚାପ (Compressional / Convergent Force):</i> ଏହାଦ୍ୱାରା ଶିଳାସ୍ତର ମୋଡ଼ି ହୋଇ <mark class="imp">ଭଙ୍ଗିଳ (Folding / Warping)</mark> ସୃଷ୍ଟି ହୁଏ (ଯଥା: ହିମାଳୟ, ଆଲ୍ପସ୍, ଆଣ୍ଡିଜ୍, ରକିଜ୍)।</li>
+          </ul>
+        </li>
+      </ol>
+    </li>
+  </ul>
+
+  <div class="easy-box">
+    <span class="easy-title">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Folding (ଭଙ୍ଗିଳ) ଓ Faulting (ଚ୍ୟୁତି) ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ</span>
+    <ul>
+      <li><b>Folding (ଭଙ୍ଗିଳ):</b> ଗୋଟିଏ ନରମ କାଗଜ ବା କପଡ଼ାକୁ ଦୁଇପଟୁ ଭିତରକୁ ଠେଲିଲେ (Compression) ତାହା ଉପର-ତଳ ହୋଇ ଲହରୀ ଭଳି ମୋଡ଼ି ହୋଇଯିବ। ଉପରକୁ ଉଠିଥିବା ଅଂଶକୁ <b>Anticline (ଉର୍ଦ୍ଧ୍ୱଭଙ୍ଗ)</b> ଏବଂ ତଳକୁ ଦବିଥିବା ଅଂଶକୁ <b>Syncline (ଅଧୋଭଙ୍ଗ)</b> କୁହାଯାଏ।</li>
+      <li><b>Faulting (ଚ୍ୟୁତି):</b> ଗୋଟିଏ ଶୁଖିଲା ବିସ୍କୁଟ୍ ବା କାଠ ଖଣ୍ଡକୁ ଦୁଇପଟୁ ବାହାରକୁ ଟାଣିଲେ (Tension) ତାହା ମଝିରୁ ଭାଙ୍ଗି ଫାଟିଯିବ। ଏହାକୁ <b>Faulting</b> କୁହାଯାଏ।</li>
+    </ul>
+  </div>
+
+  <h4>ଭଙ୍ଗିଳର ଜ୍ୟାମିତି ଓ ପ୍ରକାରଭେଦ (Geometry &amp; Types of Folds):</h4>
+  <ul>
+    <li><b>ଲିମ୍ବ (Limbs):</b> ଭଙ୍ଗିଳର ଦୁଇ ପାର୍ଶ୍ୱ ବା ଢାଲୁ ଅଂଶ।</li>
+    <li><b>ହିଞ୍ଜ୍ (Hinge):</b> ଯେଉଁ ସର୍ବାଧିକ ମୋଡ଼ି ହୋଇଥିବା ବିନ୍ଦୁରେ ଦୁଇଟି ଲିମ୍ବ ମିଶନ୍ତି।</li>
+    <li><b>ଫୋଲ୍ଡ ଆକ୍ସିସ୍ (Fold Axis):</b> ହିଞ୍ଜ୍‌ର ସମସ୍ତ ବିନ୍ଦୁକୁ ସଂଯୋଗ କରୁଥିବା ରେଖା। ଏହା ଭୂସମାନ୍ତର ନହୋଇ ଢଳି ରହିଲେ ତାହାକୁ <mark class="imp">ପ୍ଲଞ୍ଜିଂ ଫୋଲ୍ଡ (Plunging Fold)</mark> କୁହାଯାଏ।</li>
+    <li><b>ଆକ୍ସିଆଲ୍ ପ୍ଲେନ୍ (Axial Plane):</b> ଯେଉଁ କାଳ୍ପନିକ ସମତଳ ଭଙ୍ଗିଳକୁ ଦୁଇ ସମାନ ଭାଗରେ ବିଭକ୍ତ କରେ।</li>
+    <li><b>ଭଙ୍ଗିଳର ପ୍ରକାର:</b>
+      <ol>
+        <li><b>ଆଣ୍ଟିକ୍ଲାଇନ୍ (Anticline - Up fold):</b> ଉପରକୁ ଉଠିଥିବା ଭଙ୍ଗିଳ; ଉପର ଅଂଶ କ୍ଷୟ ହେଲେ <mark class="vvimp">କେନ୍ଦ୍ରରେ ସବୁଠାରୁ ପୁରୁଣା ଶିଳା (Oldest rocks in centre)</mark> ଏବଂ ପାର୍ଶ୍ୱରେ ନୂଆ ଶିଳା ଦେଖାଯାଏ।</li>
+        <li><b>ସିନକ୍ଲାଇନ୍ (Syncline - Down fold):</b> ତଳକୁ ଦବିଥିବା ଭଙ୍ଗିଳ; ଉପର ଅଂଶ କ୍ଷୟ ହେଲେ <mark class="vvimp">କେନ୍ଦ୍ରରେ ସବୁଠାରୁ ନୂଆ ଶିଳା (Youngest rocks in centre)</mark> ଏବଂ ପାର୍ଶ୍ୱରେ ପୁରୁଣା ଶିଳା ଦେଖାଯାଏ।</li>
+        <li><b>ମୋନୋକ୍ଲାଇନ୍ (Monocline):</b> ସମତଳ ଶିଳାସ୍ତରରେ ଗୋଟିଏ ପଟକୁ ସାମାନ୍ୟ ବଙ୍କା ହେବା।</li>
+        <li><b>ଆଇସୋକ୍ଲିନାଲ୍ ଫୋଲ୍ଡ (Isoclinal Fold):</b> ଅତ୍ୟଧିକ ଚାପ ଯୋଗୁଁ ଦୁଇଟି ଲିମ୍ବ ପରସ୍ପର ସହିତ ସମାନ୍ତରାଳ ହୋଇଯିବା।</li>
+        <li><b>ଓଭରଟର୍ଣ୍ଣଡ୍ ଫୋଲ୍ଡ (Overturned Fold):</b> ଗୋଟିଏ ଲିମ୍ବ ଓଲଟି ପଡ଼ି ଅନ୍ୟ ଲିମ୍ବ ଉପରେ ଚଢ଼ିଯିବା (ଉଭୟ ଲିମ୍ବ ଗୋଟିଏ ଦିଗକୁ ଢଳି ରହନ୍ତି)।</li>
+        <li><b>ରିକମ୍ବେଣ୍ଟ୍ ଫୋଲ୍ଡ (Recumbent Fold):</b> ପ୍ରଚଣ୍ଡ ଚାପ ଯୋଗୁଁ ଭଙ୍ଗିଳ ସମ୍ପୂର୍ଣ୍ଣ ଶୋଇଯିବା (ଲିମ୍ବଗୁଡ଼ିକ ଭୂସମାନ୍ତର / Horizontal ହୋଇଯାଆନ୍ତି)।</li>
+        <li><b>ଚେଭ୍ରନ୍ ଫୋଲ୍ଡ (Chevron Fold):</b> ତୀକ୍ଷ୍ଣ କୋଣିଆ (Angular) ଭଙ୍ଗିଳ, ଯାହାର ଲିମ୍ବ ସିଧା ଏବଂ ହିଞ୍ଜ୍ ଛୋଟ ଥାଏ।</li>
+      </ol>
+    </li>
+  </ul>
+
+  <h4>ଚ୍ୟୁତି ଦ୍ୱାରା ସୃଷ୍ଟି ୪ଟି ପ୍ରମୁଖ ଭୂ-ଆକୃତି (4 Landforms of Faulting <span class="exam-badge">VERY IMP</span>):</h4>
+  <ol>
+    <li><b>ଗ୍ରସ୍ତ ଉପତ୍ୟକା (Rift Valley / Graben):</b> ଦୁଇଟି ସମାନ୍ତରାଳ ଚ୍ୟୁତି ରେଖା ମଧ୍ୟବର୍ତ୍ତୀ ଅଂଶ ତଳକୁ ଦବିଗଲେ (Subsidence of central column) ସୃଷ୍ଟି ହୁଏ। ଉଦାହରଣ: <mark class="vvimp">ଦାମୋଦର ଉପତ୍ୟକା (Damodar Valley), ନର୍ମଦା ଓ ତାପ୍ତୀ ଉପତ୍ୟକା, ପୂର୍ବ ଆଫ୍ରିକୀୟ ଗ୍ରସ୍ତ ଉପତ୍ୟକା</mark>।</li>
+    <li><b>ରାମ୍ପ ଉପତ୍ୟକା (Ramp Valley):</b> ମଧ୍ୟବର୍ତ୍ତୀ ଅଂଶ ସ୍ଥିର ରହି ଦୁଇ ପାର୍ଶ୍ୱର ଅଂଶ ଉପରକୁ ଉଠିଗଲେ ସୃଷ୍ଟି ହୁଏ। ଉଦାହରଣ: <mark class="vvimp">ବ୍ରହ୍ମପୁତ୍ର ଉପତ୍ୟକା (Brahmaputra Valley)</mark>।</li>
+    <li><b>ସ୍ତୂପ ପର୍ବତ (Block Mountain):</b> ଦୁଇ ପାର୍ଶ୍ୱର ଅଂଶ ତଳକୁ ଦବିଗଲେ ମଧ୍ୟବର୍ତ୍ତୀ ଅଂଶ ଉଚ୍ଚ ପର୍ବତ ଭଳି ଦେଖାଯାଏ। ଉଦାହରଣ: <mark class="vvimp">ସାତପୁରା ପର୍ବତ (Satpura Hills), ବିନ୍ଧ୍ୟ ପର୍ବତ</mark>।</li>
+    <li><b>ହର୍ଷ୍ଟ (Horst):</b> ଦୁଇ ପାର୍ଶ୍ୱ ସ୍ଥିର ରହି ତଳୁ ଉର୍ଦ୍ଧ୍ୱମୁଖୀ ଚାପ ଯୋଗୁଁ ମଧ୍ୟବର୍ତ୍ତୀ ଅଂଶ ଉପରକୁ ଉଠିଗଲେ ସୃଷ୍ଟି ହୁଏ। ଉଦାହରଣ: <mark class="vvimp">ଜର୍ମାନୀର ହାର୍ଜ ପର୍ବତ (Harz Mountain)</mark>।</li>
+  </ol>
+
+  <h3>୨. ବାହ୍ୟ ବଳ (Exogenetic Forces - Destructive / Planation Forces)</h3>
+  <p>ଭୂପୃଷ୍ଠ ଉପରେ କାର୍ଯ୍ୟ କରୁଥିବା ବାହ୍ୟ ଶକ୍ତି — ଯେପରିକି ନଦୀ (Running water), ଭୂତଳ ଜଳ (Ground water), ହିମବାହ (Glaciers), ସମୁଦ୍ର ତରଙ୍ଗ (Sea waves), ପବନ, ପାଣିପାଗ କ୍ଷୟ (Weathering) ଏବଂ ମୃତ୍ତିକା କ୍ଷୟ (Erosion)। ଏଗୁଡ଼ିକ ଉଚ୍ଚ ଭୂମିକୁ କ୍ଷୟ କରି ସମତଳ କରନ୍ତି, ତେଣୁ ଏମାନଙ୍କୁ <mark class="imp">ସମତଳୀକରଣ ବା ବିନାଶକାରୀ ବଳ (Planation / Denudational Forces)</mark> କୁହାଯାଏ।</p>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 4: VOLCANOES -->
+  <!-- ========================================================= -->
+  <h2>୪. ଆଗ୍ନେୟଗିରି (Volcanoes)</h2>
+
+  <p><b>ଆଗ୍ନେୟଗିରି (Volcano) କ'ଣ?</b> ପୃଥିବୀ ପୃଷ୍ଠରେ ଥିବା ଏକ ଗୋଲାକାର ଛିଦ୍ର ବା ଫାଟ (<mark class="imp">Vent or Opening</mark>), ଯାହା ଦେଇ ଭୂଗର୍ଭରୁ ଉତ୍ତପ୍ତ ଗ୍ୟାସ୍, ଜଳୀୟବାଷ୍ପ, ତରଳ ଲାଭା ଏବଂ ଶିଳାଖଣ୍ଡ ବାହାରକୁ ନିର୍ଗତ ହୁଏ।</p>
+  <ul>
+    <li><b>ମାଗ୍ମା (Magma) ବନାମ ଲାଭା (Lava):</b> ଭୂଗର୍ଭ ଭିତରେ ଥିବା ତରଳ ଶିଳାକୁ <mark class="vvimp">ମାଗ୍ମା (Magma)</mark> କୁହାଯାଏ, ଏବଂ ଭୂପୃଷ୍ଠକୁ ବାହାରି ଆସିଲେ ତାହାକୁ <mark class="vvimp">ଲାଭା (Lava)</mark> କୁହାଯାଏ।</li>
+    <li><b>ଆଗ୍ନେୟଗିରିରୁ ବାହାରୁଥିବା ପଦାର୍ଥ:</b> ପାଉଁଶ (Ash), ସିଣ୍ଡର୍ (Cinders - ଲାଭାର ଛୋଟ ଖଣ୍ଡ), ଏବଂ <mark class="vvimp">ପ୍ୟୁମିସ୍ (Pumice)</mark> — ବାୟୁ ଫୋଟକା ଥିବା ଅତି ହାଲୁକା ପଥର ଯାହା <mark class="imp">ପାଣିରେ ଭାସିପାରେ (Can float on water)</mark>। <span class="exam-badge">EXAM IMP</span></li>
+    <li><b>ଉଦ୍‌ଗିରଣର କାରଣ:</b> ଭୂଗର୍ଭରେ ପ୍ରତି <mark class="fact">୩୨ ମିଟର ଗଭୀରତାରେ 1°C</mark> ତାପମାତ୍ରା ବୃଦ୍ଧି (ରେଡିଓଆକ୍ଟିଭ୍ ମୌଳିକର ବିଘଟନ ଯୋଗୁଁ), ପ୍ଲେଟ୍ ଫାଟିବା ଦ୍ୱାରା ଚାପ କମିବା ଓ ଶିଳା ତରଳିବା, ଏବଂ ଜଳୀୟବାଷ୍ପ ଓ ଗ୍ୟାସ୍‌ର ପ୍ରଚଣ୍ଡ ଚାପ।</li>
+  </ul>
+
+  <h3>ଆଗ୍ନେୟଗିରିର ଶ୍ରେଣୀବିଭାଗ (Classification of Volcanoes)</h3>
+  <ol>
+    <li><b>ଉଦ୍‌ଗିରଣର ସମୟାନୁବର୍ତ୍ତିତା ଅନୁସାରେ (On the basis of Periodicity):</b>
+      <ul>
+        <li><b>ଜାଗ୍ରତ ଆଗ୍ନେୟଗିରି (Active Volcano):</b> ଯେଉଁଥିରୁ ନିୟମିତ ଉଦ୍‌ଗିରଣ ହେଉଥାଏ — ଉଦାହରଣ: <mark class="vvimp">ମାଉଣ୍ଟ ଏଟନା (Etna - ଇଟାଲୀ), ଷ୍ଟ୍ରୋମ୍ବୋଲି (Stromboli - "ଭୂମଧ୍ୟସାଗରର ଆଲୋକସ୍ତମ୍ଭ"), ପିନାଟୁବୋ (Pinatubo - ଫିଲିପାଇନ୍ସ)</mark>।</li>
+        <li><b>ସୁପ୍ତ ଆଗ୍ନେୟଗିରି (Dormant Volcano):</b> ଯାହା ବହୁ ଦିନ ଧରି ଶାନ୍ତ ଅଛି କିନ୍ତୁ ଭବିଷ୍ୟତରେ ଫାଟିବାର ସମ୍ଭାବନା ଅଛି — ଉଦାହରଣ: <mark class="vvimp">ଭେସୁଭିୟସ୍ (Vesuvius - ଇଟାଲୀ), ନାର୍କୋଣ୍ଡାମ୍ (Narcondam - ଆଣ୍ଡାମାନ)</mark>। <i>(ନୋଟ୍: ଦିଆଯାଇଥିବା ବହିରେ Barren Island କୁ Dormant ଲେଖାଯାଇଛି, କିନ୍ତୁ <mark class="vvimp">Barren Island ହେଉଛି ଭାରତର ଏକମାତ୍ର ଜାଗ୍ରତ (Active) ଆଗ୍ନେୟଗିରି</mark> — Page 13 Point 6 ରେ ମଧ୍ୟ ଏହା ଠିକ୍ ଭାବେ ଦିଆଯାଇଛି)।</i></li>
+        <li><b>ମୃତ ଆଗ୍ନେୟଗିରି (Extinct Volcano):</b> ଯାହା ଭବିଷ୍ୟତରେ ଫାଟିବାର କୌଣସି ସମ୍ଭାବନା ନାହିଁ — ଉଦାହରଣ: ମାଉଣ୍ଟ କିଲିମାଞ୍ଜାରୋ (Kilimanjaro), ମାଉଣ୍ଟ ପୋପା (Popa)।</li>
+      </ul>
+    </li>
+    <li><b>ଉଦ୍‌ଗିରଣର ପ୍ରଣାଳୀ ଅନୁସାରେ (On the basis of Mode of Eruption):</b>
+      <ul>
+        <li><b>(A) କେନ୍ଦ୍ରୀୟ ଉଦ୍‌ଗିରଣ (Central Eruption Type - ବିସ୍ଫୋରକ):</b> ଗୋଟିଏ ସରୁ ନଳୀ (Central pipe) ଦେଇ ପ୍ରଚଣ୍ଡ ବିସ୍ଫୋରଣ ସହିତ ଉଦ୍‌ଗିରଣ ହୁଏ। ଏହା ୫ ପ୍ରକାରର (ଶାନ୍ତରୁ ଅତି ଭୟଙ୍କର କ୍ରମରେ):
+          <ol>
+            <li><i>ହାୱାଇୟାନ୍ (Hawaiian Type):</i> ସବୁଠାରୁ ଶାନ୍ତ (ଲାଭା ପତଳା / Less viscous)। ଏଥିରୁ ବାହାରୁଥିବା ଲାଲ ତରଳ ଲାଭାର ସୂତା ଭଳି ଅଂଶକୁ <mark class="vvimp">ପିଲ୍‌ସ ହେୟାର୍ (Pele's Hair)</mark> କୁହାଯାଏ।</li>
+            <li><i>ଷ୍ଟ୍ରୋମ୍ବୋଲିଆନ୍ (Strombolian Type):</i> ନିୟମିତ ବ୍ୟବଧାନରେ ଉଦ୍‌ଗିରଣ ହୁଏ (ଯଥା: ଲିପାରୀ ଦ୍ୱୀପର ଷ୍ଟ୍ରୋମ୍ବୋଲି)।</li>
+            <li><i>ଭଲକାନିଆନ୍ (Vulcanian Type):</i> ଲାଭା ଅତ୍ୟନ୍ତ ବହଳିଆ (Viscous) ଓ ଅଠାଳିଆ ହୋଇଥିବାରୁ ଶୀଘ୍ର ଜମାଟ ବାନ୍ଧେ ଓ ପ୍ରବଳ ବିସ୍ଫୋରଣ ହୁଏ।</li>
+            <li><i>ପିଲିଆନ୍ (Pelean Type):</i> <mark class="vvimp">ସବୁଠାରୁ ଭୟଙ୍କର ଏବଂ ବିସ୍ଫୋରକ (Most violent &amp; explosive)</mark>। ଏଥିରୁ ଉଜ୍ଜ୍ୱଳ ଗ୍ୟାସ୍ ମେଘ ବାହାରେ ଯାହାକୁ <mark class="vvimp">ନ୍ୟୁଇ ଆର୍ଡେଣ୍ଟେ (Nuee Ardente / Glowing Cloud)</mark> କୁହାଯାଏ (ଯଥା: ମାର୍ଟିନିକ୍ ଦ୍ୱୀପର Mt. Pelee, ସୁନ୍ଦା ପ୍ରଣାଳୀର Krakatau)।</li>
+            <li><i>ଭେସୁଭିଆନ୍ / ପ୍ଲିନିଆନ୍ (Vesuvian / Plinian Type):</i> ଅତ୍ୟଧିକ ଗ୍ୟାସ୍ ଓ ପାଉଁଶ ଆକାଶକୁ ଉଠି <mark class="vvimp">ଫୁଲକୋବି (Cauliflower)</mark> ଆକୃତିର ମେଘ ସୃଷ୍ଟି କରେ।</li>
+          </ol>
+        </li>
+        <li><b>(B) ବିଦାରଣ ଉଦ୍‌ଗିରଣ (Fissure Eruption / Quiet Type):</b> ଲମ୍ବା ଫାଟ ଦେଇ ଶାନ୍ତ ଭାବେ ବିପୁଳ ପରିମାଣର ଲାଭା ବାହାରି ବିସ୍ତୃତ <mark class="imp">ଲାଭା ମାଳଭୂମି (Lava Plateau)</mark> ସୃଷ୍ଟି କରେ — ଉଦାହରଣ: <mark class="vvimp">ଭାରତର ଦାକ୍ଷିଣାତ୍ୟ ମାଳଭୂମି (Deccan Plateau)</mark>, ଆମେରିକାର Columbia Snake Plateau, ଦକ୍ଷିଣ ଆଫ୍ରିକାର Drakensberg, ଅଷ୍ଟ୍ରେଲିଆର Victoria &amp; Kimberley, ଜାଭା ଦ୍ୱୀପ।</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>ପ୍ଲେଟ୍ ଟେକ୍ଟୋନିକ୍ସ, ହଟସ୍ପଟ୍ ଏବଂ ଆଗ୍ନେୟଗିରି ଭୂ-ଆକୃତି</h3>
+  <ul>
+    <li><b>ଅପସାରୀ ସୀମା (Divergent Boundary):</b> ମଧ୍ୟ-ମହାସାଗରୀୟ ଶୈଳଶିରା (Mid-oceanic ridges) ରେ ନୂତନ ମହାସାଗରୀୟ ଭୂତ୍ୱକ୍ ସୃଷ୍ଟି ହୁଏ (ଯଥା: <mark class="imp">ଆଇସଲ୍ୟାଣ୍ଡ / Iceland</mark>, ଗଭୀର ସମୁଦ୍ରରେ <mark class="imp">Black Smokers</mark>)।</li>
+    <li><b>ଅଭିସାରୀ ସୀମା (Convergent Boundary):</b> ସବଡକସନ୍ ଜୋନ୍ (Subduction zone) ରେ ସମୁଦ୍ର ଖାତ (Trench) ଓ ଆଗ୍ନେୟଗିରି ସୃଷ୍ଟି ହୁଏ (ଯଥା: Mount Etna, Pacific Ring of Fire)।</li>
+    <li><b>ହଟସ୍ପଟ୍ (Hotspots):</b> ପ୍ଲେଟ୍ ସୀମା ବାହାରେ ପ୍ରାବାର ପ୍ଲୁମ୍ (Mantle Plume) ଉପରେ ଥିବା ଉତ୍ତପ୍ତ ସ୍ଥାନ। ପ୍ଲେଟ୍ ଗତି କଲେ ମଧ୍ୟ ହଟସ୍ପଟ୍ ସ୍ଥିର ରହେ। ଉଦାହରଣ: <mark class="vvimp">ହାୱାଇ ଦ୍ୱୀପପୁଞ୍ଜ (Hawaiian Islands), ୟେଲୋଷ୍ଟୋନ୍ କାଲଡେରା (Yellowstone Caldera), ଏବଂ ଭାରତର ଦାକ୍ଷିଣାତ୍ୟ ମାଳଭୂମି (Reunion Hotspot ଯୋଗୁଁ ସୃଷ୍ଟି)</mark>। <span class="exam-badge">NCERT IMP</span></li>
+    <li><b>ଆଗ୍ନେୟଗିରି ଦ୍ୱାରା ସୃଷ୍ଟି ଭୂ-ଆକୃତି (Volcanic Topography):</b>
+      <ul>
+        <li><i>ସିଣ୍ଡର ଶଙ୍କୁ (Cinder/Ash Cone):</i> ପାଉଁଶ ଓ ଧୂଳି ଜମା ହୋଇ ସୃଷ୍ଟି କମ୍ ଉଚ୍ଚତା ବିଶିଷ୍ଟ ଶଙ୍କୁ।</li>
+        <li><i>ସିଲ୍ଡ ଆଗ୍ନେୟଗିରି (Shield Volcano):</i> ପତଳା ଲାଭା (Low viscosity) ବହୁ ଦୂର ପର୍ଯ୍ୟନ୍ତ ବ୍ୟାପି ଚଉଡ଼ା ଢାଲ ଭଳି ଆକୃତି ସୃଷ୍ଟି କରେ (ଯଥା: ହାୱାଇ ଦ୍ୱୀପ)।</li>
+        <li><i>ମିଶ୍ରିତ ଶଙ୍କୁ (Composite Cone):</i> ଲାଭା ଓ ପାଉଁଶର ପର୍ଯ୍ୟାୟକ୍ରମେ ସ୍ତର ଜମା ହୋଇ ସୃଷ୍ଟି।</li>
+        <li><i>ପାରାସାଇଟ୍ ଶଙ୍କୁ (Parasite Cone):</i> ମୁଖ୍ୟ ନଳୀରୁ ବାହାରିଥିବା ଛୋଟ ଶାଖା ନଳୀରୁ ସୃଷ୍ଟି।</li>
+        <li><i>ଜ୍ୱାଳାମୁଖ (Crater) ଓ କାଲଡେରା (Caldera):</i> ଆଗ୍ନେୟଗିରି ମୁଖର ଖାଲୁଆ ଅଂଶକୁ <b>Crater</b> କୁହାଯାଏ (ଏଥିରେ ପାଣି ଜମିଲେ <b>Crater Lake</b> ହୁଏ — ଯଥା: <mark class="vvimp">ମହାରାଷ୍ଟ୍ରର ଲୋନାର ହ୍ରଦ / Lake Lonar</mark>)। ଜ୍ୱାଳାମୁଖ ଧସିଯାଇ ବିଶାଳ ଆକାର ଧାରଣ କଲେ ତାହାକୁ <mark class="vvimp">କାଲଡେରା (Caldera)</mark> କୁହାଯାଏ।</li>
+        <li><i>ଗିଜର୍ (Geysers) ଓ ଫ୍ୟୁମାରୋଲ୍ସ (Fumaroles):</i> ଯେଉଁ ଉଷ୍ଣ ପ୍ରସ୍ରବଣରୁ ନିୟମିତ ବ୍ୟବଧାନରେ ଗରମ ପାଣି ଓ ବାଷ୍ପ ଛିଟିକି ବାହାରେ ତାହାକୁ <mark class="imp">Geysers</mark> ଏବଂ ଯେଉଁ ଛିଦ୍ରରୁ କେବଳ ଗ୍ୟାସ୍ ଓ ଜଳୀୟବାଷ୍ପ ବାହାରେ ତାହାକୁ <mark class="imp">Fumaroles</mark> କୁହାଯାଏ।</li>
+        <li><i>କ୍ରିପ୍ଟୋଡୋମ୍ (Cryptodomes):</i> ବହଳିଆ ଲାଭା ବାହାରକୁ ନବାହାରି ପର୍ବତ ଭିତରେ ଫୁଲି ଉଠିବା (ଯଥା: 1980 ରେ Mount St. Helens)।</li>
+        <li><i>ସୁପରଭଲକାନୋ (Supervolcano):</i> ବିଶାଳ କାଲଡେରା ଥିବା ଅତି ଭୟଙ୍କର ଆଗ୍ନେୟଗିରି — ଉଦାହରଣ: Yellowstone Caldera (USA), Lake Taupo (New Zealand), <mark class="imp">Lake Toba (Sumatra)</mark>, Ngorongoro Crater (Tanzania)।</li>
+      </ul>
+    </li>
+    <li><b>ଆଗ୍ନେୟଗିରିର ବିତରଣ (Distribution):</b> <mark class="vvimp">ଅଷ୍ଟ୍ରେଲିଆ ମହାଦେଶରେ କୌଣସି ଜାଗ୍ରତ ଆଗ୍ନେୟଗିରି ନାହିଁ (No active volcanoes in Australia)</mark>। ପ୍ରଶାନ୍ତ ମହାସାଗରୀୟ ଉପକୂଳରେ ସର୍ବାଧିକ ଆଗ୍ନେୟଗିରି ଥିବାରୁ ଏହାକୁ <mark class="vvimp">"ଅଗ୍ନି ବଳୟ" (Pacific Ring of Fire)</mark> କୁହାଯାଏ। <span class="exam-badge">MOST ASKED</span></li>
+  </ul>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 5: EARTHQUAKES -->
+  <!-- ========================================================= -->
+  <h2>୫. ଭୂକମ୍ପ (Earthquakes)</h2>
+
+  <p>ଭୂଗର୍ଭରେ ଶିଳାସ୍ତରର ହଠାତ୍ ସନ୍ତୁଳନ ବିଗିଡ଼ିବା ଯୋଗୁଁ ଭୂପୃଷ୍ଠରେ ହେଉଥିବା କମ୍ପନକୁ <mark class="imp">ଭୂକମ୍ପ (Earthquake)</mark> କୁହାଯାଏ।</p>
+
+  <ul>
+    <li><b>ଉତ୍ପତ୍ତି କେନ୍ଦ୍ର (Focus / Hypocentre):</b> ଭୂଗର୍ଭ ଭିତରେ ଯେଉଁ ସ୍ଥାନରୁ ଭୂକମ୍ପ ଆରମ୍ଭ ହୁଏ, ତାହାକୁ <mark class="vvimp">ଫୋକସ୍ (Focus)</mark> କୁହାଯାଏ।</li>
+    <li><b>ଉପକେନ୍ଦ୍ର (Epicentre):</b> ଭୂପୃଷ୍ଠ ଉପରେ ଫୋକସ୍‌ର ଠିକ୍ ଲମ୍ବ (Perpendicular) ଭାବରେ ଥିବା ସ୍ଥାନକୁ <mark class="vvimp">ଏପିସେଣ୍ଟର୍ (Epicentre)</mark> କୁହାଯାଏ (ଏଠାରେ ପ୍ରଥମେ ଭୂକମ୍ପ ଅନୁଭୂତ ହୁଏ ଓ ସର୍ବାଧିକ କ୍ଷତି ହୁଏ)।</li>
+    <li><b>ଯନ୍ତ୍ର ଓ ସ୍କେଲ୍:</b> ଭୂକମ୍ପ ତରଙ୍ଗ ମାପିବା ଯନ୍ତ୍ରର ନାମ <mark class="vvimp">ସିସ୍ମୋଗ୍ରାଫ୍ (Seismograph)</mark>। ଭୂକମ୍ପର ତୀବ୍ରତା ବା ଶକ୍ତି (Magnitude) ମାପିବା ପାଇଁ <mark class="vvimp">ରିକ୍ଟର ସ୍କେଲ୍ (Richter Scale)</mark> ଏବଂ କ୍ଷୟକ୍ଷତି (Intensity) ମାପିବା ପାଇଁ <mark class="imp">ମର୍କାଲି ସ୍କେଲ୍ (Mercalli Scale)</mark> ବ୍ୟବହୃତ ହୁଏ।</li>
+    <li><b>ଆଇସୋସିସ୍ମାଲ୍ ଲାଇନ୍ (Isoseismal Line):</b> ସମାନ ଭୂକମ୍ପ ତୀବ୍ରତା (Equal intensity) ଅନୁଭବ କରୁଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖା।</li>
+    <li><b>ହୋମୋସିସ୍ମାଲ୍ ଲାଇନ୍ (Homoseismal Line):</b> <mark class="vvimp">ଏକା ସମୟରେ (At the same time)</mark> ଭୂକମ୍ପ ଅନୁଭବ କରୁଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖା। <span class="exam-badge">CONFUSING PAIR</span></li>
+    <li><b>ଭୂକମ୍ପ ତରଙ୍ଗ (Seismic Waves - NCERT Class 11):</b>
+      <ol>
+        <li><b>P-Waves (Primary):</b> ସବୁଠାରୁ ଦ୍ରୁତତମ; କଠିନ, ତରଳ ଓ ଗ୍ୟାସ୍ ତିନୋଟି ମାଧ୍ୟମ ଦେଇ ଗତି କରିପାରେ।</li>
+        <li><b>S-Waves (Secondary):</b> କେବଳ <mark class="vvimp">କଠିନ (Solid)</mark> ମାଧ୍ୟମ ଦେଇ ଗତି କରିପାରେ (ତରଳ ବାହ୍ୟ କେନ୍ଦ୍ରମଣ୍ଡଳ ଦେଇ ଯାଇପାରେ ନାହିଁ)।</li>
+        <li><b>L-Waves (Long / Surface Waves):</b> ଭୂପୃଷ୍ଠରେ ଗତି କରେ ଏବଂ <mark class="vvimp">ସର୍ବାଧିକ ଧ୍ୱଂସଲିଳା (Maximum destruction)</mark> ଘଟାଏ।</li>
+      </ol>
+    </li>
+    <li><b>ଭୂକମ୍ପର ପ୍ରକାରଭେଦ:</b>
+      <ul>
+        <li><i>ପ୍ରାକୃତିକ ଭୂକମ୍ପ:</i> (i) ଆଗ୍ନେୟ ଭୂକମ୍ପ (Volcanic — Krakatau 1813, Etna 1968), (ii) ଟେକ୍ଟୋନିକ୍ ଭୂକମ୍ପ (Tectonic — California 1906, Sangami Bay Japan 1923 — ଏହାଦ୍ୱାରା <mark class="imp">ସୁନାମି / Tsunami</mark> ସୃଷ୍ଟି ହୁଏ), (iii) ଆଇସୋଷ୍ଟାଟିକ୍ ଭୂକମ୍ପ (Isostatic — ପର୍ବତ ଗଠନ ଅଞ୍ଚଳରେ), (iv) ପ୍ଲୁଟୋନିକ୍ ଭୂକମ୍ପ (Plutonic — <mark class="fact">240 ରୁ 670 km</mark> ଗଭୀରତାରେ)।</li>
+        <li><i>କୃତ୍ରିମ ଭୂକମ୍ପ (Artificial / Anthropogenic):</i> ବଡ଼ ବନ୍ଧ (Dam) ନିର୍ମାଣ, ଖଣି ଖନନ, ପରମାଣୁ ବିସ୍ଫୋରଣ ଯୋଗୁଁ — ଉଦାହରଣ: <mark class="vvimp">ମହାରାଷ୍ଟ୍ରର କୋୟନା ଭୂକମ୍ପ (Koyna Earthquake, 1967)</mark> ଏବଂ ଆମେରିକାର Hoover Dam ଭୂକମ୍ପ (1936)। <span class="exam-badge">EXAM IMP</span></li>
+      </ul>
+    </li>
+    <li><b>ଭୂକମ୍ପର ବିତରଣ:</b> ବିଶ୍ୱର <mark class="fact">୬୮%</mark> ଭୂକମ୍ପ <mark class="imp">ପ୍ରଶାନ୍ତ ମହାସାଗରୀୟ ଅଗ୍ନି ବଳୟ (Pacific Ring of Fire)</mark> ରେ ଏବଂ <mark class="fact">୨୧%</mark> <mark class="imp">ମଧ୍ୟ-ବିଶ୍ୱ ପର୍ବତ ବଳୟ (Mid-world Mountain Belt — ଆଲ୍ପସ୍ ରୁ ହିମାଳୟ)</mark> ରେ ଘଟେ।</li>
+  </ul>
+
+  <h3>ମନେରଖିବା ଯୋଗ୍ୟ ୮ଟି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ତଥ୍ୟ (Points to Remember - Page 13)</h3>
+  <ol>
+    <li>ଉଲ୍କାପିଣ୍ଡ ଦ୍ୱାରା ସୃଷ୍ଟି ବିଶ୍ୱର ସବୁଠାରୁ ବଡ଼ ଗର୍ତ୍ତ (Crater) ହେଉଛି ଆମେରିକାର <mark class="imp">କୁନ୍ ବୁଟ୍ ବା ବାରିଙ୍ଗର୍ କ୍ରେଟର୍ (Coon Butte / Barringer Crater, USA)</mark>। ଭାରତର ସବୁଠାରୁ ବଡ଼ ଉଲ୍କାଜନିତ କ୍ରେଟର୍ ହ୍ରଦ ହେଉଛି <mark class="vvimp">ମହାରାଷ୍ଟ୍ରର ଲୋନାର ହ୍ରଦ (Lonar Lake)</mark>।</li>
+    <li>ବିଷୁବ ରେଖାରେ ପୃଥିବୀର ଆବର୍ତ୍ତନ ବେଗ (Rotational velocity) ହେଉଛି <mark class="fact">୧୬୯୦ କି.ମି./ଘଣ୍ଟା (1690 km/hr)</mark>।</li>
+    <li><mark class="vvimp">ଇଲାଷ୍ଟିକ୍ ରିବାଉଣ୍ଡ ତତ୍ତ୍ୱ (Elastic Rebound Theory - H.F. Reid)</mark> ଭୂକମ୍ପ (Anthropogenic/Tectonic earthquake) ର କାରଣ ବୁଝାଏ।</li>
+    <li>ପୃଥିବୀର ଚୁମ୍ବକୀୟ ଉତ୍ତର ମେରୁ (Magnetic North Pole) କାନାଡାର <mark class="imp">ପ୍ରିନ୍ସ ଅଫ୍ ୱେଲ୍ସ ଦ୍ୱୀପ (Prince of Wales Island)</mark> ରେ ଏବଂ ଚୁମ୍ବକୀୟ ଦକ୍ଷିଣ ମେରୁ ଆଣ୍ଟାର୍କଟିକାର <mark class="imp">ସାଉଥ୍ ଭିକ୍ଟୋରିଆ ଦ୍ୱୀପ (South Victoria Island)</mark> ରେ ଅବସ୍ଥିତ।</li>
+    <li><mark class="imp">ହୋମୋସିସ୍ମାଲ୍ ଲାଇନ୍ (Homoseismal line)</mark> ଏକା ସମୟରେ ଭୂକମ୍ପ ଅନୁଭବ କରୁଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରେ।</li>
+    <li>ଭାରତର ଏକମାତ୍ର ଜାଗ୍ରତ ଆଗ୍ନେୟଗିରି ହେଉଛି ଆଣ୍ଡାମାନ-ନିକୋବର ଦ୍ୱୀପପୁଞ୍ଜର <mark class="vvimp">ବାରେନ୍ ଦ୍ୱୀପ (Barren Island)</mark>।</li>
+    <li><mark class="vvimp">'L' ତରଙ୍ଗ ବା ଦୀର୍ଘ ତରଙ୍ଗ (Long waves)</mark> ଭୂକମ୍ପ ସମୟରେ ସର୍ବାଧିକ କ୍ଷୟକ୍ଷତି ଘଟାଏ।</li>
+    <li>ଭୂକମ୍ପର ତୀବ୍ରତା <mark class="vvimp">ରିକ୍ଟର ସ୍କେଲ୍ (Richter Scale)</mark> ରେ ମପାଯାଏ।</li>
+  </ol>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 6: ATMOSPHERE -->
+  <!-- ========================================================= -->
+  <h2>୬. ବାୟୁମଣ୍ଡଳ (Atmosphere)</h2>
+
+  <h3>ବାୟୁମଣ୍ଡଳର ଗଠନ (Composition of Atmosphere)</h3>
+  <p>ବାୟୁମଣ୍ଡଳ ବିଭିନ୍ନ ଗ୍ୟାସ୍, ଜଳୀୟବାଷ୍ପ ଏବଂ ଧୂଳିକଣାର ଏକ ମିଶ୍ରଣ ଅଟେ:</p>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 45%;">ଗ୍ୟାସ୍ (Gas)</th>
+          <th style="width: 55%;">ପ୍ରତିଶତ ଭାଗ (%) <span class="exam-badge">NCERT EXACT DATA</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>ଯବକ୍ଷାରଜାନ (Nitrogen - N₂)</b></td>
+          <td><mark class="vvimp">78% (78.08%)</mark></td>
+        </tr>
+        <tr>
+          <td><b>ଅମ୍ଳଜାନ (Oxygen - O₂)</b></td>
+          <td><mark class="vvimp">21% (20.95%)</mark> (N₂ + O₂ ମିଶି ଶୁଷ୍କ ବାୟୁର 99% ଗଠନ କରନ୍ତି)</td>
+        </tr>
+        <tr>
+          <td><b>ଆର୍ଗନ୍ (Argon - Ar)</b></td>
+          <td><mark class="vvimp">0.93%</mark> (ସର୍ବାଧିକ ମିଳୁଥିବା ନିଷ୍କ୍ରିୟ ଗ୍ୟାସ୍ / Inert gas)</td>
+        </tr>
+        <tr>
+          <td><b>ଅଙ୍ଗାରକାମ୍ଳ (Carbon Dioxide - CO₂)</b></td>
+          <td><mark class="vvimp">0.03% (0.036%)</mark> (ସବୁଜ କୋଠରୀ ପ୍ରଭାବ / Greenhouse effect ପାଇଁ ଦାୟୀ)</td>
+        </tr>
+        <tr>
+          <td>ଅନ୍ୟାନ୍ୟ (Neon, Helium, Ozone, Hydrogen)</td>
+          <td>ଅତି ସୂକ୍ଷ୍ମ ପରିମାଣରେ</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><b>ହୋମୋସ୍ଫିୟର ଓ ହେଟେରୋସ୍ଫିୟର (Homosphere &amp; Heterosphere):</b> ଭୂପୃଷ୍ଠରୁ ପ୍ରାୟ <mark class="fact">୮୦-୯୦ କି.ମି.</mark> ଉଚ୍ଚତା ପର୍ଯ୍ୟନ୍ତ ଗ୍ୟାସ୍‌ଗୁଡ଼ିକର ଅନୁପାତ ସମାନ ରହେ, ଏହାକୁ <mark class="vvimp">ହୋମୋସ୍ଫିୟର (Homosphere)</mark> କୁହାଯାଏ। ତା'ଉପରକୁ ଗ୍ୟାସ୍‌ଗୁଡ଼ିକର ରାସାୟନିକ ସଂରଚନା ବଦଳିଯାଏ, ଏହାକୁ <mark class="vvimp">ହେଟେରୋସ୍ଫିୟର (Heterosphere)</mark> କୁହାଯାଏ।</li>
+  </ul>
+
+  <h3>ବାୟୁମଣ୍ଡଳର ସ୍ତର (Structure / Layers of the Atmosphere)</h3>
+
+  <div class="easy-box">
+    <span class="easy-title">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ବାୟୁମଣ୍ଡଳର ୫ଟି ସ୍ତରରେ ତାପମାତ୍ରା କାହିଁକି ବଢ଼େ ଓ କମେ?</span>
+    ଭୂପୃଷ୍ଠରୁ ଉପରକୁ ଗଲେ ତାପମାତ୍ରା ସବୁବେଳେ କମେ ନାହିଁ — ଏହା <b>Zig-Zag (କମେ → ବଢ଼େ → କମେ → ବଢ଼େ)</b> ହୁଏ:
+    <ol>
+      <li><b>କ୍ଷୋଭମଣ୍ଡଳ (Troposphere):</b> ଉପରକୁ ଗଲେ ତାପମାତ୍ରା <b>କମେ</b> (କାରଣ ପୃଥିବୀ ପୃଷ୍ଠରୁ ବିକିରିତ ତାପରୁ ଦୂରେଇ ଯାଉ)।</li>
+      <li><b>ସମତାପ ମଣ୍ଡଳ (Stratosphere):</b> ଉପରକୁ ଗଲେ ତାପମାତ୍ରା <b>ବଢ଼େ</b> (କାରଣ ଏଠାରେ ଥିବା <b>ଓଜୋନ୍ ସ୍ତର</b> ସୂର୍ଯ୍ୟର UV ରଶ୍ମି ଶୋଷଣ କରେ)।</li>
+      <li><b>ମଧ୍ୟମଣ୍ଡଳ (Mesosphere):</b> ଉପରକୁ ଗଲେ ତାପମାତ୍ରା ପୁଣି <b>କମେ</b> (-100°C ପର୍ଯ୍ୟନ୍ତ, ସବୁଠାରୁ ଥଣ୍ଡା ସ୍ତର)।</li>
+      <li><b>ଆୟନମଣ୍ଡଳ / ତାପମଣ୍ଡଳ (Ionosphere / Thermosphere):</b> ଉପରକୁ ଗଲେ ତାପମାତ୍ରା ଦ୍ରୁତ ଗତିରେ <b>ବଢ଼େ</b> (ସୂର୍ଯ୍ୟର X-ray ଓ UV ବିକିରଣ ଯୋଗୁଁ)।</li>
+    </ol>
+  </div>
+
+  <ol>
+    <li><b>(A) କ୍ଷୋଭମଣ୍ଡଳ (Troposphere):</b>
+      <ul>
+        <li>ବାୟୁମଣ୍ଡଳର ସର୍ବନିମ୍ନ ସ୍ତର। ଏହାର ହାରାହାରି ଉଚ୍ଚତା <mark class="fact">୧୦–୧୩ କି.ମି.</mark> (<mark class="vvimp">ବିଷୁବ ରେଖା ଉପରେ ୧୮ କି.ମି. ଏବଂ ମେରୁ ଉପରେ ୮ କି.ମି.</mark>)।</li>
+        <li>ସମସ୍ତ <mark class="vvimp">ପାଣିପାଗ ସମ୍ବନ୍ଧୀୟ ଘଟଣା (Weather phenomena — ମେଘ, ବର୍ଷା, ଝଡ଼, ବଜ୍ରପାତ)</mark> ଏହି ସ୍ତରରେ ଘଟେ। ବାୟୁମଣ୍ଡଳର ମୋଟ ବସ୍ତୁତ୍ୱର <mark class="fact">୭୫%</mark> ଏଠାରେ ଥାଏ।</li>
+        <li><b>Normal Lapse Rate:</b> ପ୍ରତି <mark class="vvimp">୧ କି.ମି. ଉଚ୍ଚତାକୁ ଗଲେ ତାପମାତ୍ରା 6°C (6.5°C / ପ୍ରତି ୧୬୫ ମିଟରରେ 1°C)</mark> ହାରରେ ହ୍ରାସ ପାଏ।</li>
+        <li>ଏହାର ଉପରିସ୍ଥ ସୀମାକୁ <mark class="vvimp">ଟ୍ରୋପୋପଜ୍ (Tropopause)</mark> କୁହାଯାଏ (ଏଠାରେ ତାପମାତ୍ରା ପ୍ରାୟ -80°C)।</li>
+      </ul>
+    </li>
+    <li><b>(B) ସମତାପ ମଣ୍ଡଳ (Stratosphere):</b>
+      <ul>
+        <li>ଟ୍ରୋପୋପଜ୍ ଉପରୁ <mark class="fact">୫୦ କି.ମି.</mark> ଉଚ୍ଚତା ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ।</li>
+        <li>ଏଠାରେ <mark class="vvimp">ଓଜୋନ୍ ସ୍ତର (Ozone Layer - 15 ରୁ 35 km ମଧ୍ୟରେ)</mark> ରହିଛି, ଯାହା ସୂର୍ଯ୍ୟର କ୍ଷତିକାରକ ଅତିବାଇଗଣୀ ରଶ୍ମି (UV rays) କୁ ଶୋଷଣ କରେ।</li>
+        <li>ମେଘ ଓ ଝଡ଼ ନଥିବାରୁ ଏହା <mark class="vvimp">ଜେଟ୍ ବିମାନ ଚଳାଚଳ (Flying aeroplanes)</mark> ପାଇଁ ସର୍ବୋତ୍ତମ ସ୍ତର।</li>
+        <li>କେବେକେବେ ନିମ୍ନ ସମତାପ ମଣ୍ଡଳରେ <mark class="imp">ସିରସ୍ ମେଘ (Cirrus clouds)</mark> ଦେଖାଯାଏ, ଯାହାକୁ <mark class="vvimp">"ମଦର ଅଫ୍ ପର୍ଲ କ୍ଲାଉଡ୍ସ" (Mother of Pearl Clouds / Nacreous Clouds)</mark> କୁହାଯାଏ।</li>
+        <li>ଏହାର ଉପରିସ୍ଥ ସୀମାକୁ <mark class="imp">ଷ୍ଟ୍ରାଟୋପଜ୍ (Stratopause)</mark> କୁହାଯାଏ।</li>
+      </ul>
+    </li>
+    <li><b>(C) ମଧ୍ୟମଣ୍ଡଳ (Mesosphere):</b>
+      <ul>
+        <li><mark class="fact">୫୦ ରୁ ୮୦ କି.ମି.</mark> ଉଚ୍ଚତା ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ।</li>
+        <li>ଏଠାରେ ତାପମାତ୍ରା ହ୍ରାସ ପାଇ <mark class="vvimp">-100°C</mark> ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚେ (ବାୟୁମଣ୍ଡଳର <mark class="imp">ସବୁଠାରୁ ଥଣ୍ଡା ସ୍ତର</mark>)।</li>
+        <li>ଅଧିକାଂଶ <mark class="vvimp">ଉଲ୍କାପିଣ୍ଡ (Meteors)</mark> ଏହି ସ୍ତରରେ ଜଳି ନଷ୍ଟ ହୋଇଯାଆନ୍ତି।</li>
+        <li>ଅଧିକ ରାସାୟନିକ ପ୍ରକ୍ରିୟା ଯୋଗୁଁ ଏହାକୁ <mark class="vvimp">'କେମୋସ୍ଫିୟର' (Chemosphere)</mark> ମଧ୍ୟ କୁହାଯାଏ। <span class="exam-badge">RARE &amp; IMP</span></li>
+      </ul>
+    </li>
+    <li><b>(D) ଆୟନମଣ୍ଡଳ (Ionosphere / Thermosphere):</b>
+      <ul>
+        <li><mark class="fact">୮୦ ରୁ ୪୦୦ କି.ମି.</mark> ଉଚ୍ଚତା ମଧ୍ୟରେ ଅବସ୍ଥିତ।</li>
+        <li>ଏହା ଏକ ବିଦ୍ୟୁତ୍ ଚାର୍ଜଯୁକ୍ତ ସ୍ତର (Electrically charged layer — Ions ଥାଏ)। ପୃଥିବୀରୁ ପ୍ରେରିତ <mark class="vvimp">ରେଡିଓ ତରଙ୍ଗ (Radio waves)</mark> ଏହି ସ୍ତରରୁ ପ୍ରତିଫଳିତ ହୋଇ ପୃଥିବୀକୁ ଫେରିଆସେ (ବେତାର ଯୋଗାଯୋଗ ପାଇଁ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ)। <i>(NCERT: ମେରୁଜ୍ୟୋତି ବା Aurora Borealis ଓ Aurora Australis ଏଠାରେ ଦେଖାଯାଏ)।</i></li>
+      </ul>
+    </li>
+    <li><b>(E) ବହିର୍ମଣ୍ଡଳ (Exosphere - NCERT):</b> <mark class="fact">୪୦୦ କି.ମି. ଉପରକୁ</mark> ଥିବା ସର୍ବୋଚ୍ଚ ସ୍ତର, ଯେଉଁଠାରେ ହାଲୁକା ଗ୍ୟାସ୍ (Hydrogen, Helium) ମହାକାଶରେ ମିଶିଯାଆନ୍ତି।</li>
+  </ol>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 7: ONE-LINER QUESTIONS & ANSWERS -->
+  <!-- ========================================================= -->
+  <h2>୭. ପରୀକ୍ଷା ଉପଯୋଗୀ ୪୧ଟି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନ ଓ ଉତ୍ତର (Important One-Liner Q&amp;A for TGT / DSSSB)</h2>
+
+  <div class="qa-section">
+    <div class="qa-item"><span class="q-text">୧. ଭୂତ୍ୱକ୍‌ର ପ୍ରାୟ ଅଧା ଅଂଶ (୫୦%) କେଉଁ ଖଣିଜ ଦ୍ୱାରା ଗଠିତ ଏବଂ ଏହା କେଉଁ ଶିଳ୍ପରେ ବ୍ୟବହୃତ ହୁଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଫେଲ୍ଡସ୍ପାର୍ (Feldspar)</mark>; ଏହା ସିରାମିକ୍ (Ceramics) ଏବଂ କାଚ ଶିଳ୍ପରେ ବ୍ୟବହୃତ ହୁଏ।</span></div>
+    <div class="qa-item"><span class="q-text">୨. ରେଡିଓ ଏବଂ ରାଡାର୍ (Radio and Radar) ରେ କେଉଁ ଖଣିଜ ବ୍ୟବହୃତ ହୁଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">କ୍ୱାର୍ଟଜ୍ (Quartz)</mark> (ଏହା ସିଲିକାରେ ଗଠିତ ଏବଂ ଜଳରେ ଅଦ୍ରବଣୀୟ)।</span></div>
+    <div class="qa-item"><span class="q-text">୩. ଆସବେଷ୍ଟସ୍ ଶିଳ୍ପ (Asbestos industry) ଏବଂ ବୈଦ୍ୟୁତିକ ଉପକରଣ (Electrical instruments) ରେ ଯଥାକ୍ରମେ କେଉଁ ଖଣିଜ ବ୍ୟବହୃତ ହୁଏ?</span><span class="a-text">ଉତ୍ତର: ଆସବେଷ୍ଟସ୍ ଶିଳ୍ପରେ <mark class="imp">ଆମ୍ଫିବୋଲ୍ (Amphibole - 7%)</mark> ଏବଂ ବୈଦ୍ୟୁତିକ ଉପକରଣରେ <mark class="imp">ଅଭ୍ର (Mica - 4%)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୪. ଉଲ୍କାପିଣ୍ଡ (Meteorites) ରେ ସାଧାରଣତଃ କେଉଁ ଖଣିଜ ମିଳେ?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ପାଇରୋକ୍ସିନ୍ (Pyroxene - ଭୂତ୍ୱକ୍‌ର 10%)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୫. ସିମେଣ୍ଟ (Cement) କେଉଁ ପ୍ରକାରର ଖଣିଜ ଅଟେ?</span><span class="a-text">ଉତ୍ତର: ଏହା <mark class="imp">ଅଧାତବ ଖଣିଜ (Non-metallic minerals)</mark> ର ଏକ ମିଶ୍ରଣ ଅଟେ।</span></div>
+    <div class="qa-item"><span class="q-text">୬. କେଉଁ ଶିଳାକୁ 'ପ୍ରାଥମିକ ଶିଳା' (Primary Rocks) କୁହାଯାଏ ଏବଂ କାହିଁକି?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଆଗ୍ନେୟ ଶିଳା (Igneous Rocks)</mark>, କାରଣ ଏହା ମାଗ୍ମା ଓ ଲାଭାରୁ ସର୍ବପ୍ରଥମେ ସୃଷ୍ଟି ହୋଇଛି ଏବଂ ଅନ୍ୟ ଶିଳା ଏଥିରୁ ସୃଷ୍ଟି ହୁଅନ୍ତି।</span></div>
+    <div class="qa-item"><span class="q-text">୭. କେଉଁ ଶିଳାରେ କୌଣସି ସ୍ତର (Strata) କିମ୍ବା ଜୀବାଶ୍ମ (Fossils) ନଥାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଆଗ୍ନେୟ ଶିଳା (Igneous Rocks)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୮. ଗ୍ରାନାଇଟ୍ (Granite) ଏବଂ ବାସାଲ୍ଟ (Basalt) କେଉଁ ପ୍ରକାର ଆଗ୍ନେୟ ଶିଳାର ଉଦାହରଣ?</span><span class="a-text">ଉତ୍ତର: ଗ୍ରାନାଇଟ୍ - <mark class="imp">ଅନ୍ତର୍ବେଧୀ / ପ୍ଲୁଟୋନିକ୍ ଓ ଅମ୍ଳୀୟ (Intrusive/Plutonic &amp; Acidic)</mark>; ବାସାଲ୍ଟ - <mark class="imp">ବହିର୍ବେଧୀ ଓ କ୍ଷାରୀୟ (Extrusive &amp; Basic)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୯. ବାଥୋଲିଥ୍, ଲାକୋଲିଥ୍, ଫାକୋଲିଥ୍, ଲାପୋଲିଥ୍, ସିଲ୍ ଏବଂ ଡାଇକ୍ କେଉଁ ଶିଳାର ରୂପ ଅଟନ୍ତି?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ହାଇପାବାଇସାଲ୍ ଅନ୍ତର୍ବେଧୀ ଆଗ୍ନେୟ ଶିଳା (Hypabyssal Intrusive Igneous Rocks)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୦. ପଟୁମାଟି ଚାପି ହୋଇ କଠିନ ଶିଳାରେ ପରିଣତ ହେବା ପ୍ରକ୍ରିୟାକୁ କ'ଣ କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଲିଥିଫିକେସନ୍ (Lithification)</mark> (ଏବଂ ସ୍ତର ଗଠନକୁ Stratification କୁହାଯାଏ)।</span></div>
+    <div class="qa-item"><span class="q-text">୧୧. ଅବକ୍ଷିପ୍ତ ଶିଳା (Sedimentary Rocks) ପୃଥିବୀ ପୃଷ୍ଠର କେତେ ପ୍ରତିଶତ କ୍ଷେତ୍ରଫଳ ଏବଂ ଭୂତ୍ୱକ୍‌ର କେତେ ପ୍ରତିଶତ ଆୟତନ ଅଧିକାର କରିଛି?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">୭୫% କ୍ଷେତ୍ରଫଳ (Surface area)</mark> ଏବଂ <mark class="vvimp">୫% ଆୟତନ (Volume of crust)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୨. କୋଇଲା, ଚୂନ ପଥର ଏବଂ ଜିପସମ୍ କେଉଁ ପ୍ରକାର ଅବକ୍ଷିପ୍ତ ଶିଳା ଅଟନ୍ତି?</span><span class="a-text">ଉତ୍ତର: କୋଇଲା ଓ ଚୂନ ପଥର - <mark class="imp">ଜୈବିକ (Organically formed)</mark>; ଜିପସମ୍ - <mark class="imp">ରାସାୟନିକ (Chemically formed)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୩. ଗ୍ରାନାଇଟ୍, ଚୂନ ପଥର, ବାଲୁକା ପଥର ଏବଂ ସେଲ୍ ରୂପାନ୍ତରିତ ହୋଇ କେଉଁ ଶିଳାରେ ପରିଣତ ହୁଅନ୍ତି?</span><span class="a-text">ଉତ୍ତର: ଗ୍ରାନାଇଟ୍ → <mark class="vvimp">ନିସ୍ (Gneiss)</mark>; ଚୂନ ପଥର → <mark class="vvimp">ମାର୍ବଲ୍ (Marble)</mark>; ବାଲୁକା ପଥର → <mark class="vvimp">କ୍ୱାର୍ଟଜାଇଟ୍ (Quartzite)</mark>; ସେଲ୍ → <mark class="vvimp">ସ୍ଲେଟ୍ (Slate)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୪. ରୂପାନ୍ତରିତ ଶିଳାରେ ହାଲୁକା ଓ ଗାଢ଼ ରଙ୍ଗର ସ୍ତର ସୃଷ୍ଟି ହେବାକୁ କ'ଣ କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ବ୍ୟାଣ୍ଡିଂ (Banding)</mark> (ଏବଂ ଖଣିଜ ଦାନା ଧାଡ଼ିରେ ସଜ୍ଜିତ ହେବାକୁ Foliation କୁହାଯାଏ)।</span></div>
+    <div class="qa-item"><span class="q-text">୧୫. ଆଣ୍ଟିକ୍ଲାଇନ୍ (Anticline) ଏବଂ ସିନକ୍ଲାଇନ୍ (Syncline) ର ଉପର ଅଂଶ କ୍ଷୟ ହେଲେ କେନ୍ଦ୍ରରେ କେଉଁ ଶିଳା ଦେଖାଯାଏ?</span><span class="a-text">ଉତ୍ତର: ଆଣ୍ଟିକ୍ଲାଇନ୍ କେନ୍ଦ୍ରରେ <mark class="vvimp">ସବୁଠାରୁ ପୁରୁଣା ଶିଳା (Oldest rocks)</mark> ଏବଂ ସିନକ୍ଲାଇନ୍ କେନ୍ଦ୍ରରେ <mark class="vvimp">ସବୁଠାରୁ ନୂଆ ଶିଳା (Youngest rocks)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୬. କେଉଁ ଭଙ୍ଗିଳରେ ଲିମ୍ବଗୁଡ଼ିକ ସମ୍ପୂର୍ଣ୍ଣ ଭୂସମାନ୍ତର (Horizontal) ହୋଇଯାଆନ୍ତି?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ରିକମ୍ବେଣ୍ଟ୍ ଫୋଲ୍ଡ (Recumbent Fold)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୭. ଦାମୋଦର ଉପତ୍ୟକା, ବ୍ରହ୍ମପୁତ୍ର ଉପତ୍ୟକା, ସାତପୁରା ପର୍ବତ ଏବଂ ଜର୍ମାନୀର ହାର୍ଜ ପର୍ବତ କେଉଁ ଭୂ-ଆକୃତିର ଉଦାହରଣ?</span><span class="a-text">ଉତ୍ତର: ଦାମୋଦର - <mark class="imp">Rift Valley</mark>; ବ୍ରହ୍ମପୁତ୍ର - <mark class="imp">Ramp Valley</mark>; ସାତପୁରା - <mark class="imp">Block Mountain</mark>; ହାର୍ଜ ପର୍ବତ - <mark class="imp">Horst</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୮. ଭୂଗର୍ଭ ଭିତରେ ତରଳ ଶିଳାକୁ କ'ଣ କୁହାଯାଏ ଏବଂ ଭୂପୃଷ୍ଠକୁ ବାହାରିଲେ କ'ଣ କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: ଭୂଗର୍ଭ ଭିତରେ <mark class="imp">ମାଗ୍ମା (Magma)</mark> ଏବଂ ଭୂପୃଷ୍ଠ ଉପରେ <mark class="imp">ଲାଭା (Lava)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୧୯. କେଉଁ ଆଗ୍ନେୟ ଶିଳା ଅତ୍ୟନ୍ତ ହାଲୁକା ଏବଂ ପାଣିରେ ଭାସିପାରେ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ପ୍ୟୁମିସ୍ (Pumice)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୦. 'ପିଲ୍‌ସ ହେୟାର୍' (Pele's Hair) ଏବଂ 'ନ୍ୟୁଇ ଆର୍ଡେଣ୍ଟେ' (Nuee Ardente) କେଉଁ ପ୍ରକାର ଆଗ୍ନେୟଗିରି ସହିତ ଜଡ଼ିତ?</span><span class="a-text">ଉତ୍ତର: Pele's Hair - <mark class="imp">ହାୱାଇୟାନ୍ (Hawaiian)</mark>; Nuee Ardente - <mark class="imp">ପିଲିଆନ୍ (Pelean - ସବୁଠାରୁ ବିସ୍ଫୋରକ)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୧. କେଉଁ ଆଗ୍ନେୟଗିରି ଉଦ୍‌ଗିରଣରେ ଫୁଲକୋବି (Cauliflower) ଆକୃତିର ମେଘ ସୃଷ୍ଟି ହୁଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ଭେସୁଭିଆନ୍ ବା ପ୍ଲିନିଆନ୍ ପ୍ରକାର (Vesuvian / Plinian type)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୨. ଭାରତର ଦାକ୍ଷିଣାତ୍ୟ ମାଳଭୂମି (Deccan Plateau) କେଉଁ ପ୍ରକାର ଉଦ୍‌ଗିରଣ ଓ ହଟସ୍ପଟ୍ ଯୋଗୁଁ ସୃଷ୍ଟି ହୋଇଛି?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ବିଦାରଣ ଉଦ୍‌ଗିରଣ (Fissure eruption)</mark> ଏବଂ <mark class="vvimp">ରିୟୁନିଅନ୍ ହଟସ୍ପଟ୍ (Reunion Hotspot)</mark> ଯୋଗୁଁ।</span></div>
+    <div class="qa-item"><span class="q-text">୨୩. କେଉଁ ମହାଦେଶରେ ଗୋଟିଏ ବି ଜାଗ୍ରତ ଆଗ୍ନେୟଗିରି ନାହିଁ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଅଷ୍ଟ୍ରେଲିଆ (Australia)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୪. ଭାରତର ଏକମାତ୍ର ଜାଗ୍ରତ ଆଗ୍ନେୟଗିରି (Active Volcano) କେଉଁଠାରେ ଅବସ୍ଥିତ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ବାରେନ୍ ଦ୍ୱୀପ (Barren Island - ଆଣ୍ଡାମାନ ଓ ନିକୋବର ଦ୍ୱୀପପୁଞ୍ଜ)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୫. ମହାରାଷ୍ଟ୍ରର ଲୋନାର ହ୍ରଦ (Lake Lonar) କିପରି ସୃଷ୍ଟି ହୋଇଛି?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">କ୍ରେଟର୍ ହ୍ରଦ / ଉଲ୍କାପାତ ଜନିତ କ୍ରେଟର୍ ହ୍ରଦ (Crater / Meteoric Crater Lake)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୬. ଭୂକମ୍ପର ଉତ୍ପତ୍ତି ସ୍ଥଳ ଏବଂ ଭୂପୃଷ୍ଠ ଉପରେ ଠିକ୍ ତା'ଉପର ସ୍ଥାନକୁ କ'ଣ କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: ଉତ୍ପତ୍ତି ସ୍ଥଳ - <mark class="vvimp">ଫୋକସ୍ (Focus)</mark>; ଭୂପୃଷ୍ଠ ଉପର ସ୍ଥାନ - <mark class="vvimp">ଏପିସେଣ୍ଟର୍ (Epicentre)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୭. ଏକା ସମୟରେ (At the same time) ଭୂକମ୍ପ ଅନୁଭବ କରୁଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖାକୁ କ'ଣ କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ହୋମୋସିସ୍ମାଲ୍ ଲାଇନ୍ (Homoseismal line)</mark> (ଏବଂ ସମାନ ତୀବ୍ରତା ରେଖାକୁ Isoseismal line କୁହାଯାଏ)।</span></div>
+    <div class="qa-item"><span class="q-text">୨୮. ଭୂକମ୍ପ ତରଙ୍ଗ ମାପିବା ଯନ୍ତ୍ର ଏବଂ ତୀବ୍ରତା ମାପିବା ସ୍କେଲ୍‌ର ନାମ କ'ଣ?</span><span class="a-text">ଉତ୍ତର: ଯନ୍ତ୍ର - <mark class="vvimp">ସିସ୍ମୋଗ୍ରାଫ୍ (Seismograph)</mark>; ସ୍କେଲ୍ - <mark class="vvimp">ରିକ୍ଟର ସ୍କେଲ୍ (Richter Scale)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୨୯. କେଉଁ ଭୂକମ୍ପ ତରଙ୍ଗ ସର୍ବାଧିକ ଧ୍ୱଂସଲିଳା (Maximum destruction) ଘଟାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">'L' ତରଙ୍ଗ ବା ଦୀର୍ଘ ତରଙ୍ଗ (Long / Surface Waves)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୦. ୧୯୬୭ ମସିହାର ମହାରାଷ୍ଟ୍ରର କୋୟନା ଭୂକମ୍ପ (Koyna Earthquake) କେଉଁ ପ୍ରକାର ଭୂକମ୍ପର ଉଦାହରଣ?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">କୃତ୍ରିମ ଭୂକମ୍ପ (Artificial / Reservoir-induced earthquake)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୧. ଇଲାଷ୍ଟିକ୍ ରିବାଉଣ୍ଡ ତତ୍ତ୍ୱ (Elastic Rebound Theory) କ'ଣ ବୁଝାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="imp">ଭୂକମ୍ପ (Earthquake)</mark> ର ଉତ୍ପତ୍ତି।</span></div>
+    <div class="qa-item"><span class="q-text">୩୨. ବିଷୁବ ରେଖାରେ ପୃଥିବୀର ଆବର୍ତ୍ତନ ବେଗ କେତେ?</span><span class="a-text">ଉତ୍ତର: <mark class="fact">୧୬୯୦ କି.ମି./ଘଣ୍ଟା (1690 km/hr)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୩. ପୃଥିବୀର ଚୁମ୍ବକୀୟ ଉତ୍ତର ମେରୁ ଏବଂ ଚୁମ୍ବକୀୟ ଦକ୍ଷିଣ ମେରୁ କେଉଁଠାରେ ଅବସ୍ଥିତ?</span><span class="a-text">ଉତ୍ତର: ଉତ୍ତର ମେରୁ - <mark class="imp">Prince of Wales Island (Canada)</mark>; ଦକ୍ଷିଣ ମେରୁ - <mark class="imp">South Victoria Island (Antarctica)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୪. ବାୟୁମଣ୍ଡଳରେ ଆର୍ଗନ୍ (Argon) ଏବଂ ଅଙ୍ଗାରକାମ୍ଳ (CO₂) ର ପରିମାଣ କେତେ ପ୍ରତିଶତ?</span><span class="a-text">ଉତ୍ତର: ଆର୍ଗନ୍ - <mark class="fact">0.93%</mark>; ଅଙ୍ଗାରକାମ୍ଳ - <mark class="fact">0.03%</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୫. ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରରେ ଗ୍ୟାସ୍‌ଗୁଡ଼ିକର ଅନୁପାତ ସମାନ ରହେ ଏବଂ କେଉଁ ସ୍ତରରେ ବଦଳିଯାଏ?</span><span class="a-text">ଉତ୍ତର: ସମାନ ରହେ - <mark class="imp">ହୋମୋସ୍ଫିୟର (Homosphere)</mark>; ବଦଳିଯାଏ - <mark class="imp">ହେଟେରୋସ୍ଫିୟର (Heterosphere)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୬. କ୍ଷୋଭମଣ୍ଡଳ (Troposphere) ର ଉଚ୍ଚତା ବିଷୁବ ରେଖା ଏବଂ ମେରୁ ଉପରେ କେତେ?</span><span class="a-text">ଉତ୍ତର: ବିଷୁବ ରେଖା ଉପରେ <mark class="fact">୧୮ କି.ମି.</mark> ଏବଂ ମେରୁ ଉପରେ <mark class="fact">୮ କି.ମି.</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୭. କ୍ଷୋଭମଣ୍ଡଳରେ ଉଚ୍ଚତା ବଢ଼ିବା ସହିତ ତାପମାତ୍ରା କେଉଁ ହାରରେ ହ୍ରାସ ପାଏ?</span><span class="a-text">ଉତ୍ତର: ପ୍ରତି <mark class="fact">୧ କି.ମି. ରେ 6°C (6.5°C)</mark> ହାରରେ।</span></div>
+    <div class="qa-item"><span class="q-text">୩୮. ଓଜୋନ୍ ସ୍ତର (Ozone Layer) ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରରେ ଅବସ୍ଥିତ ଏବଂ ଜେଟ୍ ବିମାନ କେଉଁ ସ୍ତରରେ ଉଡ଼େ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ସମତାପ ମଣ୍ଡଳ (Stratosphere)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୩୯. କେଉଁ ମେଘକୁ 'ମଦର ଅଫ୍ ପର୍ଲ କ୍ଲାଉଡ୍ସ' (Mother of Pearl Clouds) କୁହାଯାଏ?</span><span class="a-text">ଉତ୍ତର: ନିମ୍ନ ସମତାପ ମଣ୍ଡଳରେ ଦେଖାଯାଉଥିବା <mark class="imp">ସିରସ୍ ମେଘ (Cirrus clouds)</mark>।</span></div>
+    <div class="qa-item"><span class="q-text">୪୦. ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରକୁ 'କେମୋସ୍ଫିୟର' (Chemosphere) କୁହାଯାଏ ଏବଂ କେଉଁ ସ୍ତରରେ ଉଲ୍କାପିଣ୍ଡ ଜଳିଯାଏ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ମଧ୍ୟମଣ୍ଡଳ (Mesosphere)</mark> (ଏଠାରେ ତାପମାତ୍ରା -100°C ପର୍ଯ୍ୟନ୍ତ କମିଯାଏ)।</span></div>
+    <div class="qa-item"><span class="q-text">୪୧. ପୃଥିବୀରୁ ପ୍ରେରିତ ରେଡିଓ ତରଙ୍ଗ (Radio waves) ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରରୁ ପ୍ରତିଫଳିତ ହୋଇ ଫେରିଆସେ?</span><span class="a-text">ଉତ୍ତର: <mark class="vvimp">ଆୟନମଣ୍ଡଳ (Ionosphere - 80 ରୁ 400 km)</mark>।</span></div>
+  </div>
+
+</div>
+</body>
+</html>
