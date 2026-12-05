@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1e3a8a">
-<title>Political Science – OAVS Notes</title>
+<meta name="theme-color" content="#065f46">
+<title>World History – OAVS Notes</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f6ff;--card:#fff;--ink:#0f1d45;--muted:#586894;--line:#d7e2ff;--gold:#fbbf24}
-@media(prefers-color-scheme:dark){:root{--bg:#091124;--card:#131f3d;--ink:#eef3ff;--muted:#9fb0db;--line:#263866}}
+:root{--bg:#f2fbf7;--card:#fff;--ink:#0b2e23;--muted:#4d786a;--line:#cdece0;--gold:#fbbf24}
+@media(prefers-color-scheme:dark){:root{--bg:#071b14;--card:#102b22;--ink:#ebfff8;--muted:#93c4b3;--line:#1e4738}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Oriya",system-ui,sans-serif;line-height:1.55;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
-header{background:linear-gradient(135deg,#172554,#1d4ed8 55%,#0284c7);color:#fff;padding:calc(18px + env(safe-area-inset-top,0px)) 18px 34px;border-bottom:5px solid var(--gold);border-radius:0 0 28px 28px}
+header{background:linear-gradient(135deg,#064e3b,#047857 55%,#0d9488);color:#fff;padding:calc(18px + env(safe-area-inset-top,0px)) 18px 34px;border-bottom:5px solid var(--gold);border-radius:0 0 28px 28px}
 .back{display:inline-block;color:#fde68a;text-decoration:none;font-weight:700;font-size:14px;padding:6px 0}
 h1{margin:6px 0 0;font-size:clamp(24px,6.5vw,30px);line-height:1.25}
-h1 small{display:block;font-size:.52em;font-weight:600;color:#dbeafe;margin-top:2px}
+h1 small{display:block;font-size:.52em;font-weight:600;color:#ccfbf1;margin-top:2px}
 main{max-width:720px;margin:-18px auto 0;padding:0 14px}
 .count{margin:0 4px 10px;color:var(--muted);font-size:14px;font-weight:600}
 .list{display:grid;gap:10px}
-.note{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid #2563eb;border-radius:14px;padding:14px;text-decoration:none;color:var(--ink);font-weight:600;word-break:break-word}
+.note{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid #059669;border-radius:14px;padding:14px;text-decoration:none;color:var(--ink);font-weight:600;word-break:break-word}
 .note:active{transform:scale(.98)}
 .note:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .note span{font-size:22px}
@@ -28,7 +28,7 @@ main{max-width:720px;margin:-18px auto 0;padding:0 14px}
 <body>
 <header>
   <a class="back" href="../../index.html">← ସବୁ ବିଷୟ</a>
-  <h1>ରାଜନୀତି ବିଜ୍ଞାନ<small>Political Science</small></h1>
+  <h1>ବିଶ୍ୱ ଇତିହାସ<small>World History</small></h1>
 </header>
 <main>
   <div class="count" id="count"></div>
@@ -54,7 +54,7 @@ main{max-width:720px;margin:-18px auto 0;padding:0 14px}
       list.innerHTML="";
       notes.forEach(function(n){
         var a=document.createElement("a");a.className="note";a.href=encodeURIComponent(n.name);
-        var s=document.createElement("span");s.textContent="⚖️";
+        var s=document.createElement("span");s.textContent="🌍";
         var t=document.createElement("div");t.textContent=pretty(n.name);
         a.appendChild(s);a.appendChild(t);list.appendChild(a);
       });
