@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ନାଗରିକ ବିଜ୍ଞାନ (Civics) - କ୍ଷମତା ଅଂଶୀଦାରୀ (Power-Sharing) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ନାଗରିକ ବିଜ୍ଞାନ (Civics): କ୍ଷମତା ଅଂଶୀଦାରୀ (Power-Sharing)</h1>
+    <p>ସମ୍ପୂର୍ଣ୍ଣ ନୋଟ୍ସ + NCERT Class 10 &amp; 11 + ସହଜ ଉଦାହରଣ + ବହିର ୩୮ଟି MCQ + One-Liners | TGT / DSSSB Social Studies</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ପ୍ରତିଶତ / ବର୍ଷ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2>୧. ପରିଚୟ: କ୍ଷମତା ଅଂଶୀଦାରୀ କ'ଣ? (Overview of Power-Sharing)</h2>
+
+  <p>ଗଣତାନ୍ତ୍ରିକ ଶାସନ ବ୍ୟବସ୍ଥାରେ <mark class="imp">ବିଧାନପାଳିକା (Legislature), କାର୍ଯ୍ୟପାଳିକା (Executive) ଏବଂ ନ୍ୟାୟପାଳିକା (Judiciary)</mark> ମଧ୍ୟରେ କ୍ଷମତାର ସଠିକ୍ ବଣ୍ଟନ ବା ଅଂଶୀଦାରୀ (Power-Sharing) ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ। ବେଲଜିୟମ୍ (Belgium) ଏବଂ ଶ୍ରୀଲଙ୍କା (Sri Lanka) ର ଉଦାହରଣରୁ ଜଣାଯାଏ ଯେ ଗଣତନ୍ତ୍ରରେ କ୍ଷମତା ଅଂଶୀଦାରୀର ଦାବିକୁ କିପରି ପରିଚାଳନା କରାଯାଏ ଏବଂ କ୍ଷମତା ବାଣ୍ଟିବା କାହିଁକି ଆବଶ୍ୟକ।</p>
+
+  <!-- SECTION 2 -->
+  <h2>୨. ବେଲଜିୟମ୍ ଏବଂ ଶ୍ରୀଲଙ୍କାର ଭୌଗୋଳିକ ଓ ସାମାଜିକ ସ୍ଥିତି (Belgium &amp; Sri Lanka)</h2>
+
+  <h3>କ. ବେଲଜିୟମ୍ (Belgium) ର ସ୍ଥିତି</h3>
+  <ul>
+    <li>ବେଲଜିୟମ୍ ୟୁରୋପର ଏକ ଛୋଟ ଦେଶ, ଯାହାର କ୍ଷେତ୍ରଫଳ ଭାରତର <mark class="vvimp">ହରିଆଣା (Haryana)</mark> ରାଜ୍ୟଠାରୁ ମଧ୍ୟ ଛୋଟ। ଏହାର ସୀମା <mark class="imp">ଫ୍ରାନ୍ସ, ନେଦରଲ୍ୟାଣ୍ଡ୍ସ, ଜର୍ମାନୀ ଏବଂ ଲକ୍ସେମବର୍ଗ</mark> ସହିତ ଲାଗିଛି।</li>
+    <li>ଏହାର ଜନସଂଖ୍ୟା <mark class="fact">ଏକ କୋଟିରୁ ସାମାନ୍ୟ ଅଧିକ (A little over one crore)</mark> — ପ୍ରାୟ ହରିଆଣାର ଅଧା।</li>
+    <li><b>ଭାଷାଭିତ୍ତିକ ବଣ୍ଟନ (Ethnic Composition):</b>
+      <ul>
+        <li><mark class="vvimp">୫୯% (59%)</mark> ଲୋକ ଫ୍ଲେମିସ୍ ଅଞ୍ଚଳ (Flemish region) ରେ ରହନ୍ତି ଏବଂ <mark class="imp">ଡଚ୍ (Dutch)</mark> ଭାଷା କୁହନ୍ତି।</li>
+        <li><mark class="vvimp">୪୦% (40%)</mark> ଲୋକ ୱାଲୋନିଆ ଅଞ୍ଚଳ (Wallonia region) ରେ ରହନ୍ତି ଏବଂ <mark class="imp">ଫରାସୀ (French)</mark> ଭାଷା କୁହନ୍ତି।</li>
+        <li>ବାକି <mark class="fact">୧% (1%)</mark> ଲୋକ <mark class="imp">ଜର୍ମାନ (German)</mark> ଭାଷା କୁହନ୍ତି।</li>
+      </ul>
+    </li>
+    <li><b>ରାଜଧାନୀ ବ୍ରସେଲ୍ସ (Brussels):</b> ଏଠାରେ <mark class="vvimp">୮୦% ଲୋକ ଫରାସୀ (French)</mark> ଏବଂ <mark class="vvimp">୨୦% ଲୋକ ଡଚ୍ (Dutch)</mark> ଭାଷା କୁହନ୍ତି।</li>
+    <li><b>ଉତ୍ତେଜନାର କାରଣ:</b> ସଂଖ୍ୟାଲଘୁ ଫରାସୀଭାଷୀ ଲୋକ ତୁଳନାତ୍ମକ ଭାବେ ଅଧିକ ଧନୀ ଓ ଶକ୍ତିଶାଳୀ ଥିଲେ, ଯାହାକୁ ସଂଖ୍ୟାଗରିଷ୍ଠ ଡଚ୍‌ଭାଷୀମାନେ ଅପସନ୍ଦ କରୁଥିଲେ (କାରଣ ଡଚ୍‌ଭାଷୀମାନେ ବହୁ ପରେ ଆର୍ଥିକ ବିକାଶ ଓ ଶିକ୍ଷାର ସୁବିଧା ପାଇଥିଲେ)। ୧୯୫୦ ଓ ୧୯୬୦ ଦଶକରେ ଉଭୟ ସମ୍ପ୍ରଦାୟ ମଧ୍ୟରେ ଉତ୍ତେଜନା ବଢ଼ିଥିଲା — ବିଶେଷକରି ବ୍ରସେଲ୍ସରେ, କାରଣ <mark class="vvimp">ଡଚ୍‌ଭାଷୀମାନେ ସମଗ୍ର ଦେଶରେ ସଂଖ୍ୟାଗରିଷ୍ଠ (Majority) ଥିଲେ ମଧ୍ୟ ରାଜଧାନୀ ବ୍ରସେଲ୍ସରେ ସଂଖ୍ୟାଲଘୁ (Minority) ଥିଲେ</mark>। <span class="badge">MOST ASKED</span></li>
+  </ul>
+
+  <h3>ଖ. ଶ୍ରୀଲଙ୍କା (Sri Lanka) ର ସ୍ଥିତି</h3>
+  <ul>
+    <li>ଶ୍ରୀଲଙ୍କା ଏକ ଦ୍ୱୀପରାଷ୍ଟ୍ର (Island nation), ଯାହାର ଜନସଂଖ୍ୟା ପ୍ରାୟ <mark class="fact">୨ କୋଟି (2 crores — ହରିଆଣା ସହିତ ପ୍ରାୟ ସମାନ)</mark>।</li>
+    <li><b>ପ୍ରମୁଖ ସାମାଜିକ ଗୋଷ୍ଠୀ:</b> <mark class="vvimp">ସିଂହଳୀଭାଷୀ (Sinhala-speakers - 74%)</mark> ଏବଂ <mark class="vvimp">ତାମିଲ୍‌ଭାଷୀ (Tamil-speakers - 18%)</mark>। <span class="badge">EXAM IMP</span></li>
+    <li><b>ତାମିଲ୍‌ଭାଷୀଙ୍କ ଦୁଇଟି ଉପ-ଗୋଷ୍ଠୀ:</b>
+      <ul>
+        <li><mark class="fact">୧୩% (13%)</mark> ହେଉଛନ୍ତି ମୂଳ ଶ୍ରୀଲଙ୍କା ତାମିଲ୍ (<mark class="imp">Sri Lankan Tamils</mark>)।</li>
+        <li>ବାକି <mark class="fact">୫% (5%)</mark> ହେଉଛନ୍ତି <mark class="imp">ଭାରତୀୟ ତାମିଲ୍ (Indian Tamils)</mark>, ଯେଉଁମାନଙ୍କ ପୂର୍ବପୁରୁଷ ଔପନିବେଶିକ ସମୟରେ ଚା ବଗିଚା ଶ୍ରମିକ ଭାବେ ଭାରତରୁ ଯାଇଥିଲେ।</li>
+      </ul>
+    </li>
+    <li><b>ଧର୍ମ:</b> ଅଧିକାଂଶ ସିଂହଳୀ <mark class="imp">ବୌଦ୍ଧ ଧର୍ମାବଲମ୍ବୀ (Buddhists)</mark>, ଅଧିକାଂଶ ତାମିଲ୍ <mark class="imp">ହିନ୍ଦୁ ବା ମୁସଲମାନ (Hindus or Muslims)</mark>, ଏବଂ ପ୍ରାୟ <mark class="fact">୭% (7%)</mark> <mark class="imp">ଖ୍ରୀଷ୍ଟିଆନ୍ (Christians)</mark> (ଉଭୟ ତାମିଲ୍ ଓ ସିଂହଳୀ)।</li>
+  </ul>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ତୁଳନାତ୍ମକ ବିଷୟ</th>
+          <th style="width: 38%;">ବେଲଜିୟମ୍ (Belgium)</th>
+          <th style="width: 38%;">ଶ୍ରୀଲଙ୍କା (Sri Lanka)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>ଜନସଂଖ୍ୟା</b></td>
+          <td>୧ କୋଟିରୁ ସାମାନ୍ୟ ଅଧିକ</td>
+          <td>ପ୍ରାୟ ୨ କୋଟି</td>
+        </tr>
+        <tr>
+          <td><b>ମୁଖ୍ୟ ଗୋଷ୍ଠୀ</b></td>
+          <td>Dutch (59%), French (40%), German (1%)</td>
+          <td>Sinhala (74%), Tamil (18% — Sri Lankan 13% + Indian 5%)</td>
+        </tr>
+        <tr>
+          <td><b>କ୍ଷମତା ଅଂଶୀଦାରୀ ଆଭିମୁଖ୍ୟ</b></td>
+          <td>ସମ୍ବିଧାନ ସଂଶୋଧନ କରି <mark class="imp">ସମସ୍ତଙ୍କୁ ସମାନ କ୍ଷମତା (Accommodation)</mark></td>
+          <td>ସଂଖ୍ୟାଗରିଷ୍ଠ ସିଂହଳୀଙ୍କ <mark class="vvimp">ଆଧିପତ୍ୟ (Majoritarianism)</mark> → ଗୃହଯୁଦ୍ଧ</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 3 -->
+  <h2>୩. ଶ୍ରୀଲଙ୍କାରେ ସଂଖ୍ୟାଗରିଷ୍ଠବାଦ ଓ ଗୃହଯୁଦ୍ଧ (Majoritarianism in Sri Lanka)</h2>
+
+  <ul>
+    <li>ଶ୍ରୀଲଙ୍କା <mark class="fact">୧୯୪୮</mark> ମସିହାରେ ସ୍ୱାଧୀନ ହେଲା। ସଂଖ୍ୟାଗରିଷ୍ଠ ସିଂହଳୀ ନେତାମାନେ ନିଜ ସଂଖ୍ୟାଗରିଷ୍ଠତା ବଳରେ ସରକାର ଉପରେ ଏକଚାଟିଆ ପ୍ରାଧାନ୍ୟ ବିସ୍ତାର କରିବାକୁ ଚାହିଁଲେ ଏବଂ <mark class="vvimp">ସଂଖ୍ୟାଗରିଷ୍ଠବାଦ (Majoritarianism)</mark> ପଦକ୍ଷେପ ଗ୍ରହଣ କଲେ।</li>
+    <li><mark class="vvimp">୧୯୫୬ ମସିହାରେ ଏକ ଆଇନ (Act of 1956)</mark> ପାସ୍ କରାଯାଇ <mark class="vvimp">ସିଂହଳୀକୁ ଏକମାତ୍ର ସରକାରୀ ଭାଷା (Only official language)</mark> ଭାବେ ଘୋଷଣା କରାଗଲା, ତାମିଲ୍ ଭାଷାକୁ ଅଣଦେଖା କରାଗଲା। <span class="badge">MOST ASKED</span></li>
+    <li>ବିଶ୍ୱବିଦ୍ୟାଳୟ ସ୍ଥାନ ଓ ସରକାରୀ ଚାକିରିରେ ସିଂହଳୀ ପ୍ରାର୍ଥୀଙ୍କୁ ଅଗ୍ରାଧିକାର (Preferential policies) ଦିଆଗଲା ଏବଂ ନୂତନ ସମ୍ବିଧାନରେ <mark class="imp">ବୌଦ୍ଧ ଧର୍ମକୁ ରାଜ୍ୟ ଦ୍ୱାରା ସୁରକ୍ଷା ଓ ପ୍ରୋତ୍ସାହନ (Protect and foster Buddhism)</mark> ଦେବାର ବ୍ୟବସ୍ଥା ରହିଲା।</li>
+    <li>ଏହାଦ୍ୱାରା ଶ୍ରୀଲଙ୍କା ତାମିଲ୍‌ମାନଙ୍କ ମନରେ <mark class="vvimp">ବିଚ୍ଛିନ୍ନତା ବା ଅଲଗା ହେବାର ଭାବନା (Feeling of alienation)</mark> ସୃଷ୍ଟି ହେଲା। ସେମାନେ ସମାନ ରାଜନୈତିକ ଅଧିକାର ଓ ଭାଷା-ସ୍ୱାୟତ୍ତତା ଦାବି କଲେ।</li>
+    <li>୧୯୮୦ ଦଶକରେ ଉତ୍ତର ଓ ପୂର୍ବ ଶ୍ରୀଲଙ୍କାରେ ସ୍ୱାଧୀନ <mark class="vvimp">'ତାମିଲ୍ ଇଲମ୍' (Independent Tamil Eelam)</mark> ରାଷ୍ଟ୍ର ଗଠନ ପାଇଁ ସଙ୍ଗଠନ ସୃଷ୍ଟି ହେଲା। ଉଭୟ ସମ୍ପ୍ରଦାୟ ମଧ୍ୟରେ ଅବିଶ୍ୱାସ ବଢ଼ି <mark class="vvimp">ଗୃହଯୁଦ୍ଧ (Civil War)</mark> ରେ ପରିଣତ ହେଲା, ଯାହା ଦେଶର ସାମାଜିକ, ସାଂସ୍କୃତିକ ଓ ଆର୍ଥିକ ଜୀବନକୁ ବିପର୍ଯ୍ୟସ୍ତ କଲା।</li>
+  </ul>
+
+  <!-- SECTION 4 -->
+  <h2>୪. ବେଲଜିୟମ୍‌ର ସମାଧାନ ବ୍ୟବସ୍ଥା (Accommodation in Belgium)</h2>
+
+  <p>ବେଲଜିୟମ୍ ନେତାମାନେ ଭିନ୍ନ ପଥ ବାଛିଲେ। <mark class="fact">୧୯୭୦ ରୁ ୧୯୯୩</mark> ମଧ୍ୟରେ ସେମାନେ <mark class="vvimp">ଚାରିଥର ସମ୍ବିଧାନ ସଂଶୋଧନ (Amended constitution four times)</mark> କଲେ। ଯେତେବେଳେ ଅନେକ ୟୁରୋପୀୟ ଦେଶ ଏକତ୍ରିତ ହୋଇ <mark class="imp">ୟୁରୋପୀୟ ସଂଘ (European Union)</mark> ଗଠନ କଲେ, <mark class="vvimp">ବ୍ରସେଲ୍ସ (Brussels) କୁ ଏହାର ମୁଖ୍ୟାଳୟ (Headquarters)</mark> ଭାବେ ମନୋନୀତ କରାଗଲା।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ବେଲଜିୟମ୍ ମଡେଲ୍‌ର ୪ଟି ମୁଖ୍ୟ ସ୍ତମ୍ଭ</div>
+    <ol>
+      <li><b>କେନ୍ଦ୍ର ସରକାରରେ ସମାନ ମନ୍ତ୍ରୀ:</b> ସମ୍ବିଧାନ ଅନୁସାରେ କେନ୍ଦ୍ର ସରକାରରେ <mark class="vvimp">ଡଚ୍ ଏବଂ ଫରାସୀଭାଷୀ ମନ୍ତ୍ରୀଙ୍କ ସଂଖ୍ୟା ସମାନ (Equal number of Dutch and French-speaking ministers)</mark> ରହିବ। କୌଣସି ଗୋଟିଏ ସମ୍ପ୍ରଦାୟ ଏକପାଖିଆ ନିଷ୍ପତ୍ତି ନେଇପାରିବେ ନାହିଁ।</li>
+      <li><b>ରାଜ୍ୟ ସରକାରଙ୍କୁ ଅଧିକ କ୍ଷମତା:</b> କେନ୍ଦ୍ର ସରକାରଙ୍କ ଅନେକ କ୍ଷମତା ଆଞ୍ଚଳିକ ରାଜ୍ୟ ସରକାରଙ୍କୁ ଦିଆଯାଇଛି; ରାଜ୍ୟ ସରକାର କେନ୍ଦ୍ର ଅଧୀନସ୍ଥ (Subordinate) ନୁହଁନ୍ତି।</li>
+      <li><b>ବ୍ରସେଲ୍ସରେ ପୃଥକ୍ ସରକାର ଓ ସମାନ ପ୍ରତିନିଧିତ୍ୱ:</b> ବ୍ରସେଲ୍ସରେ ଏକ ପୃଥକ୍ ସରକାର ଅଛି ଯେଉଁଥିରେ ଉଭୟ ଡଚ୍ ଓ ଫରାସୀ ସମ୍ପ୍ରଦାୟର ସମାନ ପ୍ରତିନିଧିତ୍ୱ ଅଛି (ଫରାସୀମାନେ ବ୍ରସେଲ୍ସରେ ସମାନ ପ୍ରତିନିଧିତ୍ୱ ମାନିଲେ, କାରଣ ଡଚ୍‌ମାନେ କେନ୍ଦ୍ର ସରକାରରେ ସମାନ ପ୍ରତିନିଧିତ୍ୱ ଦେଇଥିଲେ)।</li>
+      <li><b>ତୃତୀୟ ସ୍ତର — ସମ୍ପ୍ରଦାୟ ସରକାର (Community Government):</b> କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ସରକାର ବ୍ୟତୀତ <mark class="vvimp">ଡଚ୍, ଫରାସୀ ଏବଂ ଜର୍ମାନ ଭାଷାଭାଷୀ ଲୋକଙ୍କ ଦ୍ୱାରା ନିର୍ବାଚିତ 'ସମ୍ପ୍ରଦାୟ ସରକାର' (Community Government)</mark> ଅଛି, ଯାହା <mark class="imp">ସାଂସ୍କୃତିକ, ଶିକ୍ଷାଗତ ଏବଂ ଭାଷାଗତ (Cultural, educational and language-related)</mark> ବିଷୟରେ ନିଷ୍ପତ୍ତି ନିଏ। <span class="badge">VERY IMP</span></li>
+    </ol>
+  </div>
+
+  <!-- SECTION 5 -->
+  <h2>୫. କ୍ଷମତା ଅଂଶୀଦାରୀର କାରଣ ଓ ରୂପ (Reasons &amp; Forms of Power-Sharing)</h2>
+
+  <h3>କ. କ୍ଷମତା ଅଂଶୀଦାରୀ କାହିଁକି ଆବଶ୍ୟକ? (Two Sets of Reasons)</h3>
+  <ul>
+    <li><b>୧. ବିଚକ୍ଷଣ ବା ଉପଯୋଗିତାବାଦୀ କାରଣ (Prudential Reasons):</b> ଏହା ସାମାଜିକ ଗୋଷ୍ଠୀ ମଧ୍ୟରେ ସଂଘର୍ଷ ଓ ହିଂସାର ସମ୍ଭାବନା କମାଏ ଏବଂ <mark class="vvimp">ରାଜନୈତିକ ସ୍ଥିରତା (Stability of political order)</mark> ଆଣେ। ସଂଖ୍ୟାଗରିଷ୍ଠଙ୍କ ଆଧିପତ୍ୟ (Tyranny of majority) ଦୀର୍ଘକାଳୀନ ଭାବେ ଦେଶର ଏକତା ନଷ୍ଟ କରେ।</li>
+    <li><b>୨. ନୈତିକ କାରଣ (Moral Reasons):</b> କ୍ଷମତା ଅଂଶୀଦାରୀ ହେଉଛି <mark class="vvimp">ଗଣତନ୍ତ୍ରର ଆତ୍ମା (Very spirit of democracy)</mark>। ଗଣତନ୍ତ୍ରରେ ନାଗରିକମାନେ କ୍ଷମତାର ଉତ୍ସ (Source of all political power) ଏବଂ ଶାସନ ବ୍ୟବସ୍ଥାରେ ଅଂଶଗ୍ରହଣ କରିବାର ଅଧିକାର ରଖନ୍ତି।</li>
+  </ul>
+
+  <h3>ଖ. କ୍ଷମତା ଅଂଶୀଦାରୀର ୪ଟି ପ୍ରମୁଖ ରୂପ (Forms of Power-Sharing)</h3>
+  <ol>
+    <li><b>ସମାନ୍ତରାଳ ବଣ୍ଟନ (Horizontal Distribution of Power):</b> <mark class="vvimp">ବିଧାନପାଳିକା (Legislature), କାର୍ଯ୍ୟପାଳିକା (Executive) ଏବଂ ନ୍ୟାୟପାଳିକା (Judiciary)</mark> ମଧ୍ୟରେ ସମାନ ସ୍ତରରେ କ୍ଷମତା ବଣ୍ଟନ। କୌଣସି ଅଙ୍ଗ ଅସୀମ କ୍ଷମତା ଭୋଗ କରେ ନାହିଁ ଏବଂ ପରସ୍ପରକୁ ନିୟନ୍ତ୍ରଣ କରନ୍ତି — ଏହାକୁ <mark class="vvimp">'ଚେକ୍ସ ଆଣ୍ଡ ବାଲାନ୍ସେସ୍' (System of Checks and Balances)</mark> ବ୍ୟବସ୍ଥା କୁହାଯାଏ। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଭୂଲମ୍ବ ବା ସ୍ତରୀୟ ବଣ୍ଟନ (Vertical Division of Power / Federal Division):</b> ଉଚ୍ଚ ଓ ନିମ୍ନ ସ୍ତରର ସରକାର ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନ — ଯଥା: <mark class="imp">କେନ୍ଦ୍ର/ସଂଘୀୟ ସରକାର (Central/Federal Government) → ରାଜ୍ୟ ସରକାର (State Governments) → ସ୍ଥାନୀୟ ସରକାର (Municipality &amp; Panchayat)</mark>। ଭାରତ ଓ ବେଲଜିୟମ୍‌ରେ ଏହା ଅଛି, କିନ୍ତୁ ଶ୍ରୀଲଙ୍କାରେ ନାହିଁ।</li>
+    <li><b>ବିଭିନ୍ନ ସାମାଜିକ ଗୋଷ୍ଠୀ ମଧ୍ୟରେ ବଣ୍ଟନ (Power-sharing among Social Groups):</b> ଧାର୍ମିକ ଓ ଭାଷାଗତ ଗୋଷ୍ଠୀ (ଯଥା: ବେଲଜିୟମ୍‌ର <mark class="imp">Community Government</mark>) ଏବଂ ଭାରତରେ <mark class="vvimp">ସଂରକ୍ଷିତ ନିର୍ବାଚନ ମଣ୍ଡଳୀ (Reserved Constituencies)</mark> ମାଧ୍ୟମରେ ଦୁର୍ବଳ ବର୍ଗ, ସଂଖ୍ୟାଲଘୁ ଓ ମହିଳାଙ୍କୁ ପ୍ରତିନିଧିତ୍ୱ ଦେବା।</li>
+    <li><b>ରାଜନୈତିକ ଦଳ, ଚାପଗୋଷ୍ଠୀ ଓ ଆନ୍ଦୋଳନ ମଧ୍ୟରେ ବଣ୍ଟନ:</b> ବିଭିନ୍ନ ରାଜନୈତିକ ଦଳ (ମହାମେଣ୍ଟ/Alliance ବା <mark class="imp">ମେଣ୍ଟ ସରକାର / Coalition Government</mark> ମାଧ୍ୟମରେ) ଏବଂ ବ୍ୟବସାୟୀ, କୃଷକ, ଶ୍ରମିକ ଭଳି ସ୍ୱାର୍ଥଗୋଷ୍ଠୀ (Interest/Pressure groups) କ୍ଷମତା ଓ ନିଷ୍ପତ୍ତି ପ୍ରକ୍ରିୟାରେ ଭାଗୀଦାର ହୁଅନ୍ତି।</li>
+  </ol>
+
+  <!-- SECTION 6 -->
+  <h2>୬. ବହିର ସମସ୍ତ ୩୮ଟି MCQ ଉତ୍ତର (Complete Answer Key - Pages 5 to 7)</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. Belgium belongs to: (a) Asia (b) Africa (c) Europe (d) North America</div><div class="qa-a">ଉତ୍ତର: (c) Europe।</div></div>
+    <div class="qa-card"><div class="qa-q">2. What is the population of Belgium? (a) Two crores (b) A little over than one crore (c) A little over two crores (d) Three crores</div><div class="qa-a">ଉତ୍ତର: (b) A little over than one crore।</div></div>
+    <div class="qa-card"><div class="qa-q">3. Belgium is compared with which state of India? (a) Uttar Pradesh (b) Kerala (c) Haryana (d) West Bengal</div><div class="qa-a">ଉତ୍ତର: (c) Haryana।</div></div>
+    <div class="qa-card"><div class="qa-q">4. What percentage of people in Belgium speak Dutch? (a) 72 (b) 62 (c) 4 (d) 59</div><div class="qa-a">ଉତ୍ତର: (d) 59%।</div></div>
+    <div class="qa-card"><div class="qa-q">5. What percentage of people in Belgium speak French? (a) 40 (b) 50 (c) 30 (d) 43</div><div class="qa-a">ଉତ୍ତର: (a) 40%।</div></div>
+    <div class="qa-card"><div class="qa-q">6. What percentage of people in Belgium speak German? (a) 3% (b) 4% (c) 2% (d) 1%</div><div class="qa-a">ଉତ୍ତର: (d) 1%।</div></div>
+    <div class="qa-card"><div class="qa-q">7. Which among the following is the capital of Belgium? (a) Budapest (b) Cairo (c) Brussels (d) Paris</div><div class="qa-a">ଉତ୍ତର: (c) Brussels।</div></div>
+    <div class="qa-card"><div class="qa-q">8. What percentage of people in the capital Brussels speak French? (a) 80% (b) 70% (c) 60% (d) 65%</div><div class="qa-a">ଉତ୍ତର: (a) 80%।</div></div>
+    <div class="qa-card"><div class="qa-q">9. What percentage of people in the capital Brussels speak Dutch? (a) 30% (b) 25% (c) 10% (d) 20%</div><div class="qa-a">ଉତ୍ତର: (b) 25% <i>(ବହିର Answer Key ଅନୁସାରେ (b); ପାଠ୍ୟରେ 20% ଉଲ୍ଲେଖ ଅଛି)</i>।</div></div>
+    <div class="qa-card"><div class="qa-q">10. Which community in Belgium was relatively rich and powerful? (a) German speaking (b) French speaking (c) Dutch speaking (d) English speaking</div><div class="qa-a">ଉତ୍ତର: (b) French speaking।</div></div>
+    <div class="qa-card"><div class="qa-q">11. What was the issue between the Dutch-speaking and French-speaking communities in Belgium during the 1950s and 1960s?</div><div class="qa-a">ଉତ୍ତର: (b) The minority French-speaking were powerful and got the benefit of economic development and education in comparison to others।</div></div>
+    <div class="qa-card"><div class="qa-q">12. The tension between the Dutch-speaking and French-speaking was more acute in: (a) The country-side (b) in the capital Brussels (c) All over Belgium (d) All the above</div><div class="qa-a">ଉତ୍ତର: (b) in the capital Brussels।</div></div>
+    <div class="qa-card"><div class="qa-q">13. Brussels presented a special problem: What is that?</div><div class="qa-a">ଉତ୍ତର: (a) The Dutch-speaking people constituted a majority in the country, but a minority in the capital।</div></div>
+    <div class="qa-card"><div class="qa-q">14. Which region of Belgium is populated with Dutch speaking community? (a) Wallonia (b) Flemish (c) Brussels (d) Both (a) &amp; (b)</div><div class="qa-a">ଉତ୍ତର: (b) Flemish।</div></div>
+    <div class="qa-card"><div class="qa-q">15. Which region of Belgium is populated with French-speaking community? (a) Brussels (b) Flemish (c) Wallonia (d) Both (a) &amp; (b)</div><div class="qa-a">ଉତ୍ତର: (c) Wallonia।</div></div>
+    <div class="qa-card"><div class="qa-q">16. Which country in the text has been compared with Belgium? (a) Japan (b) Peru (c) Sri Lanka (d) Sweden</div><div class="qa-a">ଉତ୍ତର: (c) Sri Lanka।</div></div>
+    <div class="qa-card"><div class="qa-q">17. What is the population of Sri Lanka? (a) 2 crores (b) 4 crores (c) 3 crores (d) 6 crores</div><div class="qa-a">ଉତ୍ତର: (a) 2 crores।</div></div>
+    <div class="qa-card"><div class="qa-q">18. Sri Lanka has a diverse population. The major social groups are:</div><div class="qa-a">ଉତ୍ତର: (c) Sinhala-speakers।</div></div>
+    <div class="qa-card"><div class="qa-q">19. What is the percentage of sinhala speakers in Sri Lanka? (a) 64% (b) 74% (c) 54% (d) 44%</div><div class="qa-a">ଉତ୍ତର: (b) 74%।</div></div>
+    <div class="qa-card"><div class="qa-q">20. What is the percentage of Tamil speakers in Sri Lanka? (a) 24% (b) 34% (c) 18% (d) 14%</div><div class="qa-a">ଉତ୍ତର: (c) 18%।</div></div>
+    <div class="qa-card"><div class="qa-q">21. Tamil speakers in Sri Lanka is divided into two sub-groups, one is Sri Lankan Tamils and the other is:</div><div class="qa-a">ଉତ୍ତର: (d) Indian Tamils।</div></div>
+    <div class="qa-card"><div class="qa-q">22. What is the percentage of 'Sri Lankan Tamils'? (a) 14% (b) 18% (c) 16% (d) 13%</div><div class="qa-a">ଉତ୍ତର: (d) 13%।</div></div>
+    <div class="qa-card"><div class="qa-q">23. What is the percentage of Indian Tamils in Sri Lanka? (a) 14% (b) 7% (c) 5% (d) 4%</div><div class="qa-a">ଉତ୍ତର: (c) 5%।</div></div>
+    <div class="qa-card"><div class="qa-q">24. What is the percentage of Christians in Sri Lanka? (a) 12% (b) 9% (c) 11% (d) 7%</div><div class="qa-a">ଉତ୍ତର: (d) 7%।</div></div>
+    <div class="qa-card"><div class="qa-q">25. Most of the Sinhala speaking people belong to: (a) Hindus (b) Muslims (c) Christians (d) Buddhists</div><div class="qa-a">ଉତ୍ତର: (d) Buddhists।</div></div>
+    <div class="qa-card"><div class="qa-q">26. When did Sri Lanka become an independent country? (a) 1947 (b) 1948 (c) 1946 (d) 1949</div><div class="qa-a">ଉତ୍ତର: (b) 1948।</div></div>
+    <div class="qa-card"><div class="qa-q">27. The Sinhala community in Sri Lanka by virtue of their majority took measures to establish:</div><div class="qa-a">ଉତ୍ତର: (a) Sinhala Supremacy।</div></div>
+    <div class="qa-card"><div class="qa-q">28. When an act was passed to recognise Sinhala as the only official language, thus disregarding Tamil?</div><div class="qa-a">ଉତ୍ତର: (b) In 1956।</div></div>
+    <div class="qa-card"><div class="qa-q">29. The governments of Sri Lanka followed preferential policies that favoured Sinhala applicants for:</div><div class="qa-a">ଉତ୍ତର: (c) University positions and government jobs।</div></div>
+    <div class="qa-card"><div class="qa-q">30. All these government measures coming one after the other, gradually increased the feeling of alienation among the:</div><div class="qa-a">ଉତ୍ତର: (b) Sri Lankan Tamils।</div></div>
+    <div class="qa-card"><div class="qa-q">31. Why did the Sri Lankan Tamils fight?</div><div class="qa-a">ଉତ୍ତର: (a) recognition of Tamil as an official language।</div></div>
+    <div class="qa-card"><div class="qa-q">32. Being deprived of their demands repeatedly, the Tamils demanded to form:</div><div class="qa-a">ଉତ୍ତର: (a) Independent Tamil Eelam State।</div></div>
+    <div class="qa-card"><div class="qa-q">33. The distrust between the two communities turned into: (a) a conflict (b) a civil war (c) external aggression (d) social disorder</div><div class="qa-a">ଉତ୍ତର: (b) a civil war।</div></div>
+    <div class="qa-card"><div class="qa-q">34. But Belgium's case was different from Sri Lanka. What did Belgium do?</div><div class="qa-a">ଉତ୍ତର: (a) Belgium amended the Constitution to live together।</div></div>
+    <div class="qa-card"><div class="qa-q">35. One basic principle of democracy is that people are the ____ of all political power.</div><div class="qa-a">ଉତ୍ତର: (c) source।</div></div>
+    <div class="qa-card"><div class="qa-q">36. In a democracy, people rule themselves through institutions of:</div><div class="qa-a">ଉତ୍ତର: (b) Self-government।</div></div>
+    <div class="qa-card"><div class="qa-q">37. In a good democratic government, due respect is given to ____ that exist in a society.</div><div class="qa-a">ଉତ୍ତର: (a) diverse groups and views।</div></div>
+    <div class="qa-card"><div class="qa-q">38. What does we call the sharing of power among Legislature, executive and Judiciary?</div><div class="qa-a">ଉତ୍ତର: (b) horizontal distribution of power।</div></div>
+  </div>
+
+  <!-- SECTION 7 -->
+  <h2>୭. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ One-Liner ପ୍ରଶ୍ନ ଓ ଉତ୍ତର</h2>
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. ବିଧାନପାଳିକା, କାର୍ଯ୍ୟପାଳିକା ଓ ନ୍ୟାୟପାଳିକା ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନକୁ କ'ଣ କୁହାଯାଏ ଏବଂ ଏହା କେଉଁ ବ୍ୟବସ୍ଥା ସୃଷ୍ଟି କରେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସମାନ୍ତରାଳ ବଣ୍ଟନ (Horizontal Distribution of Power)</mark>; ଏହା <mark class="imp">'ଚେକ୍ସ ଆଣ୍ଡ ବାଲାନ୍ସେସ୍' (System of Checks and Balances)</mark> ବ୍ୟବସ୍ଥା ସୃଷ୍ଟି କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. କେନ୍ଦ୍ର, ରାଜ୍ୟ ଓ ସ୍ଥାନୀୟ ସରକାର ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନକୁ କେଉଁ ପ୍ରକାର ବଣ୍ଟନ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭୂଲମ୍ବ ବା ସ୍ତରୀୟ ବଣ୍ଟନ / ସଂଘୀୟ ବଣ୍ଟନ (Vertical / Federal Division of Power)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. ବେଲଜିୟମ୍ କେତେଥର ସମ୍ବିଧାନ ସଂଶୋଧନ କରିଥିଲା ଏବଂ କେଉଁ ସମୟ ମଧ୍ୟରେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୪ ଥର (Four times)</mark>, <mark class="fact">୧୯୭୦ ରୁ ୧୯୯୩</mark> ମଧ୍ୟରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ବେଲଜିୟମ୍‌ର 'ସମ୍ପ୍ରଦାୟ ସରକାର' (Community Government) କେଉଁ ବିଷୟରେ କ୍ଷମତା ରଖେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="imp">ସାଂସ୍କୃତିକ, ଶିକ୍ଷାଗତ ଏବଂ ଭାଷାଗତ (Cultural, educational and language-related)</mark> ବିଷୟରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ୟୁରୋପୀୟ ସଂଘ (European Union) ର ମୁଖ୍ୟାଳୟ କେଉଁଠାରେ ଅବସ୍ଥିତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ବ୍ରସେଲ୍ସ (Brussels, Belgium)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. କ୍ଷମତା ଅଂଶୀଦାରୀର 'ବିଚକ୍ଷଣ କାରଣ' (Prudential Reason) ଏବଂ 'ନୈତିକ କାରଣ' (Moral Reason) ମଧ୍ୟରେ ମୁଖ୍ୟ ପାର୍ଥକ୍ୟ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: Prudential reason <mark class="imp">ଭଲ ଫଳାଫଳ (Better outcomes — ସଂଘର୍ଷ କମାଇ ସ୍ଥିରତା ଆଣିବା)</mark> ଉପରେ ଗୁରୁତ୍ୱ ଦିଏ; Moral reason <mark class="imp">କ୍ଷମତା ଅଂଶୀଦାରୀ କାର୍ଯ୍ୟକୁ ହିଁ ମୂଲ୍ୟବାନ ଓ ଗଣତନ୍ତ୍ରର ଆତ୍ମା</mark> ବୋଲି ମାନେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. ଭାରତରେ ଦୁର୍ବଳ ବର୍ଗ, ସଂଖ୍ୟାଲଘୁ ଓ ମହିଳାଙ୍କୁ କ୍ଷମତାରେ ଅଂଶୀଦାର କରିବା ପାଇଁ କେଉଁ ବ୍ୟବସ୍ଥା ରହିଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସଂରକ୍ଷିତ ନିର୍ବାଚନ ମଣ୍ଡଳୀ (Reserved Constituencies)</mark> ଏବଂ ସ୍ଥାନୀୟ ସରକାରରେ ମହିଳା ସଂରକ୍ଷଣ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
