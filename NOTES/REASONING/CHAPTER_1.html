@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OAVS TGT Reasoning: Chapter 1 - Series (ସଂପୂର୍ଣ୍ଣ ଓଡ଼ିଆ ନୋଟ୍ସ)</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #1d4ed8;
+            --highlight: #d97706;
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --text: #1e293b;
+            --border: #cbd5e1;
+            --trick-bg: #fef3c7;
+            --ans-bg: #dcfce7;
+            --ans-border: #16a34a;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Nirmala UI', 'Kalinga', 'Segoe UI', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            padding: 16px;
+        }
+        .container { max-width: 920px; margin: 0 auto; }
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+            color: white;
+            padding: 30px 24px;
+            border-radius: 14px;
+            margin-bottom: 24px;
+            text-align: center;
+            box-shadow: 0 6px 18px rgba(29, 78, 216, 0.2);
+        }
+        header h1 { font-size: 1.85rem; margin-bottom: 8px; }
+        header p { font-size: 1.05rem; opacity: 0.95; }
+        .tag {
+            display: inline-block;
+            background: #f59e0b;
+            color: #0f172a;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            margin-top: 12px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        h2 {
+            color: #1e3a8a;
+            font-size: 1.4rem;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+        h3 {
+            color: #1d4ed8;
+            font-size: 1.18rem;
+            margin: 18px 0 10px 0;
+        }
+        .step-box {
+            background: #eff6ff;
+            border-left: 5px solid #2563eb;
+            padding: 15px 18px;
+            border-radius: 8px;
+            margin: 14px 0;
+        }
+        .trick-box {
+            background: var(--trick-bg);
+            border-left: 5px solid var(--highlight);
+            padding: 14px 18px;
+            border-radius: 8px;
+            margin: 14px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.96rem;
+        }
+        th, td {
+            border: 1px solid #94a3b8;
+            padding: 8px 10px;
+            text-align: center;
+        }
+        th { background: #1e3a8a; color: white; }
+        tr:nth-child(even) { background: #f8fafc; }
+        .q-box {
+            border: 1px solid #94a3b8;
+            border-left: 6px solid #1e3a8a;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 22px;
+            background: #ffffff;
+        }
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .q-level {
+            background: #e0e7ff;
+            color: #1e3a8a;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 12px;
+        }
+        .q-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+        .opts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .opt {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        .exp-box {
+            background: var(--ans-bg);
+            border: 1px solid var(--ans-border);
+            border-radius: 8px;
+            padding: 15px 18px;
+        }
+        .ans-badge {
+            display: inline-block;
+            background: #15803d;
+            color: white;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+        }
+        .logic-step {
+            margin-top: 6px;
+            padding-left: 10px;
+            border-left: 3px solid #16a34a;
+        }
+        ul, ol { margin-left: 24px; margin-bottom: 12px; }
+        li { margin-bottom: 6px; }
+        @media print {
+            body { background: white; padding: 0; }
+            .card, .q-box { box-shadow: none; break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>OAVS TGT Exam Special: Reasoning Notes</h1>
+        <p><strong>Chapter 1: Series (ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶ୍ରେଣୀ)</strong> — Zero ରୁ Hero ପର୍ଯ୍ୟନ୍ତ ସଂପୂର୍ଣ୍ଣ ଓଡ଼ିଆ ବୁଝାମଣା</p>
+        <span class="tag">Part-II (b): Reasoning (30 Marks) • OAVS TGT / PGT Target</span>
+    </header>
+
+    <!-- PART 1: OAVS STRATEGY -->
+    <div class="card">
+        <h2>୧. OAVS TGT ପରୀକ୍ଷାରେ Series ର ଗୁରୁତ୍ୱ ଓ ରଣନୀତି</h2>
+        <p>OAVS (Odisha Adarsha Vidyalaya Sangathan) TGT ପରୀକ୍ଷାର <strong>Part-II (b)</strong> ରେ Reasoning ରୁ ମୋଟ <strong>୩୦ ମାର୍କ (୩୦ଟି ପ୍ରଶ୍ନ)</strong> ଆସେ । ସେଥିମଧ୍ୟରୁ କେବଳ <strong>Series (ଶ୍ରେଣୀ)</strong> ଅଧ୍ୟାୟରୁ <strong>୩ ରୁ ୫ଟି ପ୍ରଶ୍ନ</strong> ଆସିଥାଏ ।</p>
+        
+        <div class="trick-box">
+            <strong>OAVS ପରୀକ୍ଷାରେ ପ୍ରଶ୍ନର ସ୍ତର (Exam Level):</strong><br>
+            OAVS ରେ ପ୍ରଶ୍ନଗୁଡ଼ିକ ବହୁତ କଠିନ ନୁହେଁ, ବରଂ <strong>Moderate (ମଧ୍ୟମ)</strong> ସ୍ତରର ହୋଇଥାଏ । କିନ୍ତୁ ସମୟ ବଞ୍ଚାଇବା ପାଇଁ ପ୍ରଶ୍ନ ଦେଖିବା ମାତ୍ରେ କେଉଁ ନିୟମ (Logic) ଲାଗିବ ତାହା ଜାଣିବା ନିହାତି ଜରୁରୀ ।
+        </div>
+    </div>
+
+    <!-- PART 2: STEP BY STEP MASTER METHOD -->
+    <div class="card">
+        <h2>୨. ପ୍ରଶ୍ନ ଦେଖିଲେ କେମିତି ଚିହ୍ନିବେ କେଉଁ Logic ଲାଗିବ? (Golden Rules)</h2>
+        <p>ପରୀକ୍ଷା ହଲ୍‌ରେ ଯେକୌଣସି Number Series ପ୍ରଶ୍ନ ଦେଖିଲେ ତଳେ ଦିଆଯାଇଥିବା <strong>୫ଟି Golden Step</strong> ଅନୁସାରେ ଚିନ୍ତା କରନ୍ତୁ:</p>
+
+        <div class="step-box">
+            <h3>Step 1: ସଂଖ୍ୟାଗୁଡ଼ିକ ଧୀରେ ଧୀରେ ବଢୁଛି କି କମୁଛି? (Difference Method)</h3>
+            <p>ଯଦି ପ୍ରଥମ ସଂଖ୍ୟା ଓ ଶେଷ ସଂଖ୍ୟା ମଧ୍ୟରେ ବେଶୀ ବ୍ୟବଧାନ ନଥାଏ (ଯେପରି: <code>12, 15, 20, 27, 36, ?</code>), ତେବେ ସବୁବେଳେ ଦୁଇଟି ପାଖାପାଖି ସଂଖ୍ୟାର <strong>ଅନ୍ତର (Difference)</strong> ବାହାର କରନ୍ତୁ ।</p>
+            <p><em>ଉଦାହରଣ:</em> +3, +5, +7, +9... (ଅଯୁଗ୍ମ ସଂଖ୍ୟା ବଢ଼ୁଛି) । ତେଣୁ ପରବର୍ତ୍ତୀ ଅନ୍ତର +11 ହେବ ।</p>
+        </div>
+
+        <div class="step-box">
+            <h3>Step 2: ସଂଖ୍ୟାଗୁଡ଼ିକ ହଠାତ୍ ବହୁତ ବଢ଼ିଯାଉଛି କି? (Multiplication Method)</h3>
+            <p>ଯଦି ପ୍ରଥମ ସଂଖ୍ୟା ଛୋଟ ଥାଇ ଶେଷ ସଂଖ୍ୟା ବହୁତ ବଡ଼ ହୋଇଯାଏ (ଯେପରି: <code>2, 6, 24, 120, ?</code>), ତେବେ ସେଠାରେ ନିଶ୍ଚିତ ଭାବରେ <strong>ଗୁଣନ (×)</strong> କିମ୍ବା <strong>ଗୁଣନ ସହ ଯୋଗ/ବିୟୋଗ (× n ± a)</strong> ନିୟମ ଲାଗିଛି ।</p>
+            <p><em>ଉଦାହରଣ:</em> 2×3=6, 6×4=24, 24×5=120, 120×6=720 ।</p>
+        </div>
+
+        <div class="step-box">
+            <h3>Step 3: ସଂଖ୍ୟାଗୁଡ଼ିକ କୌଣସି Square (ବର୍ଗ) କିମ୍ବା Cube (ଘନ) ପାଖାପାଖି ଅଛି କି?</h3>
+            <p>ଯଦି ସଂଖ୍ୟାଗୁଡ଼ିକ <code>0, 3, 8, 15, 24</code> କିମ୍ବା <code>2, 9, 28, 65</code> ଭଳି ଦେଖାଯାଏ, ତେବେ ମନେରଖନ୍ତୁ ଏହା <strong>Square ($n^2 \pm 1$)</strong> କିମ୍ବା <strong>Cube ($n^3 \pm 1$)</strong> ଉପରେ ଆଧାରିତ ।</p>
+            <ul>
+                <li>$1^2 - 1 = 0$, $2^2 - 1 = 3$, $3^2 - 1 = 8$, $4^2 - 1 = 15$</li>
+                <li>$1^3 + 1 = 2$, $2^3 + 1 = 9$, $3^3 + 1 = 28$, $4^3 + 1 = 65$</li>
+            </ul>
+        </div>
+
+        <div class="step-box">
+            <h3>Step 4: ସଂଖ୍ୟାଗୁଡ଼ିକ ଥରେ ବଢ଼ି ପୁଣି କମୁଛି କି? (Alternate / Zig-Zag Series)</h3>
+            <p>ଯଦି ଶ୍ରେଣୀଟି <code>5, 20, 10, 18, 15, 16, ?</code> ଭଳି ଥରେ ବଢ଼େ ଓ ଥରେ କମେ, ତେବେ ଜାଣିବେ ସେଥିରେ <strong>ଦୁଇଟି ଅଲଗା ଶ୍ରେଣୀ</strong> ମିଶି ରହିଛି । ଗୋଟିଏ ସଂଖ୍ୟା ଛାଡ଼ି ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା ସହ ସମ୍ପର୍କ ଖୋଜନ୍ତୁ (1st → 3rd → 5th → 7th) ।</p>
+        </div>
+
+        <div class="step-box">
+            <h3>Step 5: ପ୍ରଥମ ଥର Difference ବାହାର କଲେ କିଛି ବୁଝାପଡ଼ୁନି କି? (Double Difference)</h3>
+            <p>ଯଦି ପ୍ରଥମ Difference ରୁ କିଛି ନିୟମ ନ ମିଳେ, ତେବେ ସେହି Difference ଗୁଡ଼ିକର ପୁଣି ଥରେ Difference ବାହାର କରନ୍ତୁ । OAVS ପରୀକ୍ଷାରେ ଏହି ପ୍ରକାର ପ୍ରଶ୍ନ ବହୁତ ଆସେ ।</p>
+        </div>
+    </div>
+
+    <!-- PART 3: MEMORY TABLES -->
+    <div class="card">
+        <h2>୩. ପରୀକ୍ଷା ପୂର୍ବରୁ ମୁଖସ୍ଥ ରଖିବା ଜରୁରୀ ଚାର୍ଟ (Must Memorize)</h2>
+        
+        <h3>(A) Square (1 ରୁ 20) ଏବଂ Cube (1 ରୁ 12):</h3>
+        <table>
+            <tr>
+                <th>n</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th>
+            </tr>
+            <tr>
+                <td><strong>Square ($n^2$)</strong></td>
+                <td>1</td><td>4</td><td>9</td><td>16</td><td>25</td><td>36</td><td>49</td><td>64</td><td>81</td><td>100</td><td>121</td><td>144</td>
+            </tr>
+            <tr>
+                <td><strong>Cube ($n^3$)</strong></td>
+                <td>1</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>343</td><td>512</td><td>729</td><td>1000</td><td>1331</td><td>1728</td>
+            </tr>
+        </table>
+        <p><strong>13 ରୁ 20 Square:</strong> 13²=169 | 14²=196 | 15²=225 | 16²=256 | 17²=289 | 18²=324 | 19²=361 | 20²=400</p>
+
+        <h3>(B) Alphabet Series ପାଇଁ EJOTY ଓ Opposite Letter Trick:</h3>
+        <p>ଇଂରାଜୀ ଅକ୍ଷରର ସ୍ଥାନ ମନେରଖିବା ପାଇଁ <strong>EJOTY (5, 10, 15, 20, 25)</strong> ମନେରଖନ୍ତୁ । ଆଉ ବିପରୀତ ଅକ୍ଷର (Opposite Letter) ମନେରଖିବା ପାଇଁ ଏହି ଶବ୍ଦଗୁଡ଼ିକ ମନେରଖନ୍ତୁ:</p>
+        <div class="trick-box">
+            <strong>Opposite Letters ମନେରଖିବାର ମଜାଦାର ଶବ୍ଦ:</strong><br>
+            • <strong>AZ</strong>ad (A ↔ Z) &nbsp;|&nbsp; <strong>BY</strong> (B ↔ Y) &nbsp;|&nbsp; <strong>CX</strong> (C ↔ X) &nbsp;|&nbsp; <strong>DW</strong> (D ↔ W)<br>
+            • <strong>EV</strong>ening (E ↔ V) &nbsp;|&nbsp; <strong>FU</strong>ll (F ↔ U) &nbsp;|&nbsp; <strong>GT</strong> Road (G ↔ T) &nbsp;|&nbsp; <strong>HS</strong> - High School (H ↔ S)<br>
+            • <strong>IR</strong> - Indian Railway (I ↔ R) &nbsp;|&nbsp; <strong>JQ</strong> - Jungle Queen (J ↔ Q) &nbsp;|&nbsp; <strong>KP</strong> - Kala Pani (K ↔ P)<br>
+            • <strong>LO</strong>ve (L ↔ O) &nbsp;|&nbsp; <strong>MN</strong> - Man (M ↔ N)
+        </div>
+    </div>
+
+    <!-- PART 4: 15 EXAM LEVEL QUESTIONS WITH DEEP ODIA EXPLANATION -->
+    <div class="card">
+        <h2>୪. OAVS TGT Pattern Questions (English) & Deep Odia Explanations</h2>
+        <p style="margin-bottom:16px;">ତଳେ ୧୫ଟି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନ ଦିଆଯାଇଛି । ପ୍ରତ୍ୟେକ ପ୍ରଶ୍ନର <strong>"କେମିତି ଚିନ୍ତା କରିବେ (Thinking Process)"</strong> ଏବଂ <strong>"ସଂପୂର୍ଣ୍ଣ ସମାଧାନ"</strong> ଓଡ଼ିଆରେ ବୁଝାଯାଇଛି:</p>
+
+        <!-- Q1 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 1: Double Difference (OAVS Most Important)</span>
+            </div>
+            <div class="q-text">Q1. Find the next number in the series: 2, 5, 11, 20, 32, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 44</div>
+                <div class="opt">(B) 47</div>
+                <div class="opt">(C) 45</div>
+                <div class="opt">(D) 50</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) 47</span>
+                <div class="logic-step">
+                    <p><strong>କେମିତି ଚିନ୍ତା କରିବେ:</strong> ସଂଖ୍ୟାଗୁଡ଼ିକ ଧୀରେ ଧୀରେ ବଢ଼ୁଛି (2 ରୁ 32 ପର୍ଯ୍ୟନ୍ତ), ତେଣୁ ପ୍ରଥମେ ପାଖାପାଖି ସଂଖ୍ୟାର ପାର୍ଥକ୍ୟ (Difference) ବାହାର କରନ୍ତୁ:</p>
+                    <p>• 2 ରୁ 5 → <strong>+3</strong><br>
+                    • 5 ରୁ 11 → <strong>+6</strong><br>
+                    • 11 ରୁ 20 → <strong>+9</strong><br>
+                    • 20 ରୁ 32 → <strong>+12</strong></p>
+                    <p><strong>ନିୟମ (Pattern):</strong> ଏଠାରେ 3 ର ପଣିକିଆ (+3, +6, +9, +12) ଯୋଗ ହେଉଛି । ତେଣୁ ପରବର୍ତ୍ତୀ ପଦରେ <strong>+15</strong> ଯୋଗ ହେବ ।<br>
+                    ସମାଧାନ: 32 + 15 = <strong>47</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 2: Double Difference (2nd Layer)</span>
+            </div>
+            <div class="q-text">Q2. Find the missing term: 4, 6, 10, 18, 34, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 64</div>
+                <div class="opt">(B) 66</div>
+                <div class="opt">(C) 68</div>
+                <div class="opt">(D) 58</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) 66</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ପ୍ରଥମେ ଅନ୍ତର (Difference) ବାହାର କରନ୍ତୁ:<br>
+                    • 4 + <strong>2</strong> = 6<br>
+                    • 6 + <strong>4</strong> = 10<br>
+                    • 10 + <strong>8</strong> = 18<br>
+                    • 18 + <strong>16</strong> = 34</p>
+                    <p><strong>ନିୟମ (Pattern):</strong> ଏଠାରେ ଯୋଗ ହେଉଥିବା ସଂଖ୍ୟାଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ଥର ଦୁଇଗୁଣ (Double) ହେଉଛି (2, 4, 8, 16) । ତେଣୁ ପରବର୍ତ୍ତୀ ଥର 16 × 2 = <strong>32</strong> ଯୋଗ ହେବ ।<br>
+                    34 + 32 = <strong>66</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 3: Square Based Pattern</span>
+            </div>
+            <div class="q-text">Q3. What will come in place of question mark (?): 2, 5, 10, 17, 26, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 35</div>
+                <div class="opt">(B) 36</div>
+                <div class="opt">(C) 37</div>
+                <div class="opt">(D) 39</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (C) 37</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ଏହି ସଂଖ୍ୟାଗୁଡ଼ିକୁ ଭଲ ଭାବେ ଦେଖନ୍ତୁ—ଏଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ବର୍ଗ ସଂଖ୍ୟା (Square: 1, 4, 9, 16, 25) ଠାରୁ <strong>1 ଅଧିକ</strong> ଅଟେ:<br>
+                    • $1^2 + 1 = 1 + 1 = 2$<br>
+                    • $2^2 + 1 = 4 + 1 = 5$<br>
+                    • $3^2 + 1 = 9 + 1 = 10$<br>
+                    • $4^2 + 1 = 16 + 1 = 17$<br>
+                    • $5^2 + 1 = 25 + 1 = 26$</p>
+                    <p>ତେଣୁ ପରବର୍ତ୍ତୀ ସଂଖ୍ୟାଟି ହେବ: $6^2 + 1 = 36 + 1 =$ <strong>37</strong> ।<br>
+                    <em>(ବିକଳ୍ପ ଉପାୟ: Difference ବାହାର କଲେ +3, +5, +7, +9, +11 ହେବ → 26 + 11 = 37)</em> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 4: Cube Based Pattern</span>
+            </div>
+            <div class="q-text">Q4. Find the next number: 0, 7, 26, 63, 124, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 215</div>
+                <div class="opt">(B) 216</div>
+                <div class="opt">(C) 217</div>
+                <div class="opt">(D) 195</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (A) 215</span>
+                <div class="logic-step">
+                    <p><strong>କେମିତି ଚିହ୍ନିବେ:</strong> ଶ୍ରେଣୀରେ 0, 7, 26, 63, 124 ଅଛି । ଏଗୁଡ଼ିକ Cube ସଂଖ୍ୟା (1, 8, 27, 64, 125) ଠାରୁ ଠିକ୍ <strong>1 କମ୍ ($n^3 - 1$)</strong> ଅଟେ:<br>
+                    • $1^3 - 1 = 1 - 1 = 0$<br>
+                    • $2^3 - 1 = 8 - 1 = 7$<br>
+                    • $3^3 - 1 = 27 - 1 = 26$<br>
+                    • $4^3 - 1 = 64 - 1 = 63$<br>
+                    • $5^3 - 1 = 125 - 1 = 124$</p>
+                    <p>ତେଣୁ ପରବର୍ତ୍ତୀ ପଦ ହେବ: $6^3 - 1 = 216 - 1 =$ <strong>215</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 5: Multiplication + Addition</span>
+            </div>
+            <div class="q-text">Q5. Complete the series: 3, 7, 15, 31, 63, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 125</div>
+                <div class="opt">(B) 126</div>
+                <div class="opt">(C) 127</div>
+                <div class="opt">(D) 129</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (C) 127</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ପ୍ରତ୍ୟେକ ସଂଖ୍ୟା ତା’ର ପୂର୍ବ ସଂଖ୍ୟାର ଦୁଇଗୁଣ ଠାରୁ 1 ଅଧିକ ଅଟେ <strong>(× 2 + 1)</strong>:<br>
+                    • 3 × 2 + 1 = 7<br>
+                    • 7 × 2 + 1 = 15<br>
+                    • 15 × 2 + 1 = 31<br>
+                    • 31 × 2 + 1 = 63<br>
+                    • 63 × 2 + 1 = 126 + 1 = <strong>127</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 6: Increasing Multiplication</span>
+            </div>
+            <div class="q-text">Q6. Find the missing number: 5, 6, 14, 45, 184, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 920</div>
+                <div class="opt">(B) 925</div>
+                <div class="opt">(C) 740</div>
+                <div class="opt">(D) 825</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) 925</span>
+                <div class="logic-step">
+                    <p><strong>କେମିତି ଚିହ୍ନିବେ:</strong> 5 ରୁ ଆରମ୍ଭ ହୋଇ 4ତମ ପଦରେ 184 ରେ ପହଞ୍ଚିଗଲା । ଯେହେତୁ ସଂଖ୍ୟା ବହୁତ ଶୀଘ୍ର ବଢ଼ୁଛି, ଏଠାରେ ଗୁଣନ ନିୟମ ଲାଗିଛି:<br>
+                    • 5 × 1 + 1 = 6<br>
+                    • 6 × 2 + 2 = 14<br>
+                    • 14 × 3 + 3 = 45<br>
+                    • 45 × 4 + 4 = 184</p>
+                    <p>ଏଠାରେ ଯେତିକି ଗୁଣ ହେଉଛି, ସେତିକି ଯୋଗ ହେଉଛି (×1+1, ×2+2, ×3+3, ×4+4) । ତେଣୁ ପରବର୍ତ୍ତୀ ପଦ:<br>
+                    184 × 5 + 5 = 920 + 5 = <strong>925</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 7: Prime Number Series</span>
+            </div>
+            <div class="q-text">Q7. Find the next number: 11, 13, 17, 19, 23, 29, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 31</div>
+                <div class="opt">(B) 33</div>
+                <div class="opt">(C) 35</div>
+                <div class="opt">(D) 37</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (A) 31</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ଏଗୁଡ଼ିକ କ୍ରମାନ୍ୱୟରେ ଥିବା <strong>Prime Numbers (ମୌଳିକ ସଂଖ୍ୟା)</strong> ଅଟେ । 11, 13, 17, 19, 23, 29 ପରେ ଆସୁଥିବା ପରବର୍ତ୍ତୀ ମୌଳିକ ସଂଖ୍ୟା ହେଉଛି <strong>31</strong> । (ଧ୍ୟାନ ଦିଅନ୍ତୁ: 25 ଓ 27 ମୌଳିକ ସଂଖ୍ୟା ନୁହଁନ୍ତି, ତେଣୁ ସେଗୁଡ଼ିକ ଏଥିରେ ନାହାନ୍ତି) ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 8: Alternate Series (ଦୁଇଟି ଶ୍ରେଣୀ ମିଶ୍ରଣ)</span>
+            </div>
+            <div class="q-text">Q8. Find the missing term: 8, 22, 12, 19, 16, 16, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 13</div>
+                <div class="opt">(B) 20</div>
+                <div class="opt">(C) 18</div>
+                <div class="opt">(D) 24</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) 20</span>
+                <div class="logic-step">
+                    <p><strong>କେମିତି ଚିହ୍ନିବେ:</strong> ଏଠାରେ ସଂଖ୍ୟା ଥରେ ବଢ଼ୁଛି (8 → 22), ପୁଣି କମୁଛି (22 → 12), ପୁଣି ବଢ଼ୁଛି (12 → 19) । ଏପରି ହେଲେ ଗୋଟିଏ ସଂଖ୍ୟା ଛାଡ଼ି ସମ୍ପର୍କ ଦେଖନ୍ତୁ:<br>
+                    • <strong>ପ୍ରଥମ ଶ୍ରେଣୀ (1st, 3rd, 5th, 7th):</strong> 8 → 12 → 16 → <strong>?</strong> (ଏଠାରେ +4 କରି ବଢ଼ୁଛି)<br>
+                    • <strong>ଦ୍ୱିତୀୟ ଶ୍ରେଣୀ (2nd, 4th, 6th):</strong> 22 → 19 → 16 (ଏଠାରେ -3 କରି କମୁଛି)</p>
+                    <p>ପ୍ରଶ୍ନବାଚୀ (?) 7ମ ସ୍ଥାନରେ ଅଛି, ଯାହା ପ୍ରଥମ ଶ୍ରେଣୀର ଅଂଶ । ତେଣୁ 16 + 4 = <strong>20</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q9 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 9: Wrong Number Series (ଭୁଲ୍ ସଂଖ୍ୟା ଖୋଜିବା)</span>
+            </div>
+            <div class="q-text">Q9. Find the wrong number in the given series: 3, 8, 15, 24, 34, 48, 63</div>
+            <div class="opts">
+                <div class="opt">(A) 15</div>
+                <div class="opt">(B) 24</div>
+                <div class="opt">(C) 34</div>
+                <div class="opt">(D) 48</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (C) 34</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ପ୍ରତ୍ୟେକ ସଂଖ୍ୟାକୁ Square ସହ ତୁଳନା କରନ୍ତୁ <strong>($n^2 - 1$)</strong>:<br>
+                    • $2^2 - 1 = 3$ (ଠିକ୍)<br>
+                    • $3^2 - 1 = 8$ (ଠିକ୍)<br>
+                    • $4^2 - 1 = 15$ (ଠିକ୍)<br>
+                    • $5^2 - 1 = 24$ (ଠିକ୍)<br>
+                    • $6^2 - 1 = 36 - 1 =$ <strong>35</strong> ହେବା କଥା, କିନ୍ତୁ ପ୍ରଶ୍ନରେ <strong>34</strong> ଅଛି ।<br>
+                    • $7^2 - 1 = 48$ (ଠିକ୍) ଏବଂ $8^2 - 1 = 63$ (ଠିକ୍) ।<br>
+                    ତେଣୁ ଶ୍ରେଣୀରେ ଥିବା ଭୁଲ୍ ସଂଖ୍ୟାଟି ହେଉଛି <strong>34</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 10: Decimal Series (ଦଶମିକ ଶ୍ରେଣୀ)</span>
+            </div>
+            <div class="q-text">Q10. Find the next number: 8, 4, 4, 6, 12, ?</div>
+            <div class="opts">
+                <div class="opt">(A) 24</div>
+                <div class="opt">(B) 30</div>
+                <div class="opt">(C) 18</div>
+                <div class="opt">(D) 36</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) 30</span>
+                <div class="logic-step">
+                    <p><strong>ବିଶେଷ ଟିପ୍ସ:</strong> ଯେତେବେଳେ ପ୍ରଥମ ସଂଖ୍ୟା ପରେ ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ତା’ର ଅଧା (Half) ହୋଇଯାଏ (ଯେପରି 8 ରୁ 4) ଏବଂ ତା’ପରେ ପୁଣି ବଢ଼ିବା ଆରମ୍ଭ କରେ, ସେତେବେଳେ ସେଥିରେ <strong>× 0.5, × 1, × 1.5, × 2, × 2.5</strong> ନିୟମ ଲାଗିଥାଏ:<br>
+                    • 8 × 0.5 = 4<br>
+                    • 4 × 1 = 4<br>
+                    • 4 × 1.5 = 6<br>
+                    • 6 × 2 = 12<br>
+                    • 12 × 2.5 = <strong>30</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q11 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 11: Alphabet Series (Single Letter)</span>
+            </div>
+            <div class="q-text">Q11. Find the next letter in the series: C, F, J, O, U, ?</div>
+            <div class="opts">
+                <div class="opt">(A) A</div>
+                <div class="opt">(B) B</div>
+                <div class="opt">(C) Z</div>
+                <div class="opt">(D) C</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) B</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ପ୍ରଥମେ ଅକ୍ଷରଗୁଡ଼ିକର ସ୍ଥାନ ସଂଖ୍ୟା (Position Value) ଲେଖନ୍ତୁ:<br>
+                    C = 3, F = 6, J = 10, O = 15, U = 21<br>
+                    • 3 + <strong>3</strong> = 6 (F)<br>
+                    • 6 + <strong>4</strong> = 10 (J)<br>
+                    • 10 + <strong>5</strong> = 15 (O)<br>
+                    • 15 + <strong>6</strong> = 21 (U)<br>
+                    • 21 + <strong>7</strong> = <strong>28</strong> ।</p>
+                    <p>ଯେହେତୁ ଇଂରାଜୀ ବର୍ଣ୍ଣମାଳାରେ 26ଟି ଅକ୍ଷର ଅଛି (Z=26), ତେଣୁ 28 - 26 = <strong>2</strong> । 2ୟ ଅକ୍ଷର ହେଉଛି <strong>B</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q12 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 12: Alphabet Cluster Series</span>
+            </div>
+            <div class="q-text">Q12. Complete the series: BDF, CFI, DHL, ?</div>
+            <div class="opts">
+                <div class="opt">(A) EJO</div>
+                <div class="opt">(B) EIM</div>
+                <div class="opt">(C) EJN</div>
+                <div class="opt">(D) FJO</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (A) EJO</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ଏପରି ପ୍ରଶ୍ନରେ ପ୍ରତ୍ୟେକ ଗ୍ରୁପ୍‌ର ପ୍ରଥମ, ଦ୍ୱିତୀୟ ଓ ତୃତୀୟ ଅକ୍ଷରକୁ ଅଲଗା ଅଲଗା ଦେଖନ୍ତୁ:<br>
+                    • <strong>ପ୍ରଥମ ଅକ୍ଷର:</strong> B → C → D → <strong>E</strong> (+1 ବଢ଼ୁଛି)<br>
+                    • <strong>ଦ୍ୱିତୀୟ ଅକ୍ଷର:</strong> D(4) → F(6) → H(8) → <strong>J(10)</strong> (+2 ବଢ଼ୁଛି)<br>
+                    • <strong>ତୃତୀୟ ଅକ୍ଷର:</strong> F(6) → I(9) → L(12) → <strong>O(15)</strong> (+3 ବଢ଼ୁଛି)<br>
+                    ତେଣୁ ଉତ୍ତର ହେବ <strong>EJO</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q13 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 13: Opposite Letter Series</span>
+            </div>
+            <div class="q-text">Q13. Find the missing term: BY, DW, GT, KP, ?</div>
+            <div class="opts">
+                <div class="opt">(A) MN</div>
+                <div class="opt">(B) LO</div>
+                <div class="opt">(C) PK</div>
+                <div class="opt">(D) JQ</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (C) PK</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ଏଠାରେ ପ୍ରଥମ ଅକ୍ଷର +2, +3, +4, +5 କ୍ରମରେ ବଢ଼ୁଛି ଏବଂ ଦ୍ୱିତୀୟ ଅକ୍ଷରଟି ତା’ର <strong>Opposite Letter</strong> ଅଟେ:<br>
+                    • B(2) + 2 = D(4) [Opposite: W]<br>
+                    • D(4) + 3 = G(7) [Opposite: T]<br>
+                    • G(7) + 4 = K(11) [Opposite: P]<br>
+                    • K(11) + 5 = <strong>P(16)</strong> । ଆଉ P ର Opposite Letter ହେଉଛି <strong>K</strong> (Kala Pani trick) ।<br>
+                    ତେଣୁ ଉତ୍ତର <strong>PK</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q14 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 14: Alpha-Numeric Series</span>
+            </div>
+            <div class="q-text">Q14. Find the next term: C3, F6, I9, L12, ?</div>
+            <div class="opts">
+                <div class="opt">(A) N14</div>
+                <div class="opt">(B) O15</div>
+                <div class="opt">(C) P16</div>
+                <div class="opt">(D) M13</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) O15</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ ବୁଝନ୍ତୁ:</strong> ଏଠାରେ ଅକ୍ଷରଗୁଡ଼ିକ +3 କ୍ରମରେ ବଢ଼ୁଛି ଏବଂ ପାଖରେ ତା’ର Position Number ଲେଖାଯାଇଛି:<br>
+                    • C (3ୟ ଅକ୍ଷର) → C3<br>
+                    • F (6ଷ୍ଠ ଅକ୍ଷର) → F6<br>
+                    • I (9ମ ଅକ୍ଷର) → I9<br>
+                    • L (12ତମ ଅକ୍ଷର) → L12<br>
+                    • 12 + 3 = 15ତମ ଅକ୍ଷର ହେଉଛି <strong>O</strong> । ତେଣୁ ଉତ୍ତର <strong>O15</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q15 -->
+        <div class="q-box">
+            <div class="q-header">
+                <span class="q-level">Type 15: Continuous Pattern Series (Repeated Letters)</span>
+            </div>
+            <div class="q-text">Q15. Complete the series: a b _ a _ b _ b a _ b _</div>
+            <div class="opts">
+                <div class="opt">(A) b, a, a, b, b</div>
+                <div class="opt">(B) b, b, a, a, b</div>
+                <div class="opt">(C) a, b, a, b, a</div>
+                <div class="opt">(D) b, a, b, a, b</div>
+            </div>
+            <div class="exp-box">
+                <span class="ans-badge">Correct Answer: (B) b, b, a, a, b</span>
+                <div class="logic-step">
+                    <p><strong>ସମାଧାନ କରିବାର ସହଜ ଉପାୟ:</strong> ପ୍ରଥମେ ଶୂନ୍ୟସ୍ଥାନ ସହ ମୋଟ ଅକ୍ଷର ଗଣନ୍ତୁ । ଏଠାରେ ମୋଟ <strong>12</strong>ଟି ସ୍ଥାନ ଅଛି । 12 କୁ 4ଟି ଲେଖାଏଁ ଅକ୍ଷରର 3ଟି Group ରେ ଭାଗ କରନ୍ତୁ (4 × 3 = 12):<br>
+                    <code>a b _ a</code> / <code>_ b _ b</code> / <code>a _ b _</code></p>
+                    <p>ଏବେ ତିନୋଟି ଯାକ ଗ୍ରୁପ୍‌କୁ ସମାନ କରନ୍ତୁ (ପ୍ରତ୍ୟେକ ଗ୍ରୁପ୍ <strong>a b b a</strong> କିମ୍ବା <strong>a b b b</strong> ହେଉଛି କି ଦେଖନ୍ତୁ):<br>
+                    • 1st Group: <code>a b <strong>b</strong> a</code> (ଯଦି ପ୍ରଥମ ଶୂନ୍ୟସ୍ଥାନରେ <strong>b</strong> ବସାଇବା)<br>
+                    • 2nd Group: <code><strong>b</strong> b <strong>a</strong> b</code> → ଟିକେ ଧ୍ୟାନ ଦିଅନ୍ତୁ! ଯଦି 3ଟି ଲେଖାଏଁ ଅକ୍ଷରର 4ଟି Group (3 × 4 = 12) କରିବା:<br>
+                    <code>a b _</code> / <code>a _ b</code> / <code>_ b a</code> / <code>_ b _</code><br>
+                    • 1st Group: <code>a b <strong>b</strong></code><br>
+                    • 2nd Group: <code>a <strong>b</strong> b</code><br>
+                    • 3rd Group: <code><strong>a</strong> b a</code> (ଏଠାରେ ଅଲଗା ହେଉଛି, ତେଣୁ ପୁଣି 4ଟି ଲେଖାଏଁ ଦେଖିବା):</p>
+                    <p>Option (B) <code>b, b, a, a, b</code> ବସାଇ ଦେଖନ୍ତୁ:<br>
+                    <code>a b <strong>b</strong> a</code> / <code><strong>b</strong> b <strong>a</strong> b</code> / <code>a <strong>a</strong> b <strong>b</strong></code> → ଏଠାରେ <code>a b b</code>, <code>a b b</code>, <code>a b a</code>, <code>a b b</code> ରିପିଟ୍ ହେଉଛି:<br>
+                    <code>a b <strong>b</strong></code> | <code>a <strong>b</strong> b</code> | <code><strong>a</strong> b a</code> (ନୁହେଁ) → <code>a b b a b b a b a a b b</code> (3 ଅକ୍ଷର: <code>abb</code>, <code>abb</code>, <code>aba</code>, <code>abb</code>) । ସଠିକ୍ ବିକଳ୍ପ ହେଉଛି <strong>(B) b, b, a, a, b</strong> ।</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
