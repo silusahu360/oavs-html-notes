@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ନାଗରିକ ବିଜ୍ଞାନ (Civics) - ରାଜନୈତିକ ଦଳ (Political Parties) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ନାଗରିକ ବିଜ୍ଞାନ (Civics): ରାଜନୈତିକ ଦଳ (Political Parties)</h1>
+    <p>ସମ୍ପୂର୍ଣ୍ଣ ନୋଟ୍ସ + NCERT Class 10 &amp; 12 + ସହଜ ଉଦାହରଣ + ବହିର ୩୩ଟି MCQ + One-Liners | TGT / DSSSB Social Studies</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ବର୍ଷ / ପ୍ରତିଶତ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2>୧. ରାଜନୈତିକ ଦଳର ଅର୍ଥ ଓ ୩ଟି ମୁଖ୍ୟ ଉପାଦାନ (Meaning &amp; Three Components)</h2>
+
+  <p><b>ରାଜନୈତିକ ଦଳ (Political Party) କ'ଣ?</b> ଏହା ହେଉଛି ଏପରି ଲୋକମାନଙ୍କର ଏକ ସମୂହ, ଯେଉଁମାନେ <mark class="imp">ନିର୍ବାଚନ ଲଢ଼ିବା (Contest elections) ଏବଂ ସରକାରରେ କ୍ଷମତା ଧାରଣ କରିବା (Hold power in government)</mark> ପାଇଁ ଏକତ୍ରିତ ହୁଅନ୍ତି। ସେମାନେ ସମାଜର ସାମୂହିକ ମଙ୍ଗଳ (Collective good) ଦୃଷ୍ଟିରୁ କିଛି ନୀତି ଓ କାର୍ଯ୍ୟକ୍ରମରେ ସହମତ ହୁଅନ୍ତି ଏବଂ ନିର୍ବାଚନରେ ଜନସମର୍ଥନ ପାଇ ତାହାକୁ କାର୍ଯ୍ୟକାରୀ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତି।</p>
+  <ul>
+    <li><b>ପକ୍ଷପାତିତା (Partisanship):</b> ଦଳ ସମାଜର ଏକ ଅଂଶକୁ ପ୍ରତିନିଧିତ୍ୱ କରେ, ତେଣୁ ଏଥିରେ <mark class="vvimp">ପକ୍ଷପାତିତା (Partisanship)</mark> ଥାଏ। ଗୋଟିଏ ଦଳ କେଉଁ ପକ୍ଷରେ ଅଛି, କେଉଁ ନୀତିକୁ ସମର୍ଥନ କରେ ଏବଂ କାହାର ସ୍ୱାର୍ଥ ରକ୍ଷା କରେ, ସେଥିରୁ ଦଳର ପରିଚୟ ଜଣାପଡ଼େ।</li>
+    <li><b>ରାଜନୈତିକ ଦଳର ୩ଟି ଉପାଦାନ (Three Components):</b> <mark class="vvimp">(୧) ନେତାଗଣ (The leaders)</mark>, <mark class="vvimp">(୨) ସକ୍ରିୟ ସଦସ୍ୟ (The active members)</mark>, ଏବଂ <mark class="vvimp">(୩) ଅନୁଗାମୀ ବା ସମର୍ଥକ (The followers)</mark>। <span class="badge">MOST ASKED</span></li>
+  </ul>
+
+  <!-- SECTION 2 -->
+  <h2>୨. ରାଜନୈତିକ ଦଳର କାର୍ଯ୍ୟ (Functions of Political Parties)</h2>
+
+  <ol>
+    <li><b>ନିର୍ବାଚନ ଲଢ଼ିବା (Contest Elections):</b> ଅଧିକାଂଶ ଗଣତନ୍ତ୍ରରେ ରାଜନୈତିକ ଦଳ ଦ୍ୱାରା ମନୋନୀତ ପ୍ରାର୍ଥୀଙ୍କ ମଧ୍ୟରେ ନିର୍ବାଚନ ହୁଏ। ଆମେରିକା (USA) ଭଳି ଦେଶରେ ଦଳର ସଦସ୍ୟ ଓ ସମର୍ଥକ ପ୍ରାର୍ଥୀ ବାଛନ୍ତି; କିନ୍ତୁ <mark class="imp">ଭାରତ ଭଳି ଦେଶରେ ଦଳର ଶୀର୍ଷ ନେତାମାନେ (Top party leaders)</mark> ପ୍ରାର୍ଥୀ ଚୟନ କରନ୍ତି।</li>
+    <li><b>ନୀତି ଓ କାର୍ଯ୍ୟକ୍ରମ ଉପସ୍ଥାପନ (Policies &amp; Programmes):</b> ଭିନ୍ନ ଭିନ୍ନ ଦଳ ଭିନ୍ନ ନୀତି ରଖନ୍ତି ଏବଂ ଭୋଟର ସେଥିରୁ ବାଛନ୍ତି। ଦଳ ବହୁବିଧ ମତକୁ ଏକତ୍ର କରି ଏକ ଦିଗ ନିର୍ଣ୍ଣୟ କରେ, ଯାହା ଉପରେ <mark class="imp">ଶାସକ ଦଳ (Ruling Party)</mark> ନିଜ ରାଜନୀତି ଆଧାର କରେ।</li>
+    <li><b>ଆଇନ ପ୍ରଣୟନରେ ନିର୍ଣ୍ଣାୟକ ଭୂମିକା (Making Laws):</b> ଆଇନସଭାରେ ଆଲୋଚନା ଓ ଗୃହୀତ ହେଉଥିଲେ ମଧ୍ୟ ଅଧିକାଂଶ ସଦସ୍ୟ ଦଳର ହୋଇଥିବାରୁ <mark class="imp">ଦଳୀୟ ନେତୃତ୍ୱର ନିର୍ଦ୍ଦେଶ (Direction of party leadership)</mark> ଅନୁଯାୟୀ ଭୋଟ୍ ଦିଅନ୍ତି।</li>
+    <li><b>ସରକାର ଗଠନ ଓ ପରିଚାଳନା (Form and Run Governments):</b> ରାଜନୈତିକ ଦଳ ନେତାଙ୍କୁ ଚୟନ ଓ ତାଲିମ୍ ଦେଇ ମନ୍ତ୍ରୀ କରନ୍ତି ଏବଂ ବଡ଼ ନୀତିଗତ ନିଷ୍ପତ୍ତି ନିଅନ୍ତି।</li>
+    <li><b>ବିରୋଧୀ ଦଳର ଭୂମିକା (Role of Opposition):</b> ନିର୍ବାଚନରେ ପରାଜିତ ଦଳଗୁଡ଼ିକ <mark class="vvimp">ବିରୋଧୀ ଦଳ (Opposition)</mark> ଭୂମିକା ନିଭାଏ — ଭିନ୍ନ ମତ ରଖେ, ସରକାରଙ୍କ ବିଫଳତା ବା ଭୁଲ୍ ନୀତିର ସମାଲୋଚନା କରେ ଏବଂ ସରକାର ବିରୋଧରେ ଜନମତ ସଂଗଠିତ କରେ।</li>
+    <li><b>ଜନମତ ଗଠନ (Shape Public Opinion):</b> ଦଳଗୁଡ଼ିକ ସମସ୍ୟା ଉଠାନ୍ତି, ଆନ୍ଦୋଳନ କରନ୍ତି। ଅନେକ <mark class="imp">ଚାପଗୋଷ୍ଠୀ (Pressure groups)</mark> ରାଜନୈତିକ ଦଳର ସମ୍ପ୍ରସାରିତ ରୂପ ହୋଇଥାନ୍ତି।</li>
+    <li><b>ସରକାରୀ ଯୋଜନା ଓ ପ୍ରଶାସନ ସହିତ ସଂଯୋଗ:</b> ସାଧାରଣ ନାଗରିକ ସରକାରୀ ଅଧିକାରୀଙ୍କ ଅପେକ୍ଷା ସ୍ଥାନୀୟ ଦଳୀୟ ନେତାଙ୍କ ପାଖରେ ସହଜରେ ପହଞ୍ଚି ପାରନ୍ତି। ଲୋକଙ୍କ ଆବଶ୍ୟକତା ଓ ଦାବି ପ୍ରତି ଦଳ ଉତ୍ତରଦାୟୀ ରହିବା ଜରୁରୀ, ନଚେତ୍ ପରବର୍ତ୍ତୀ ନିର୍ବାଚନରେ ଲୋକେ ଦଳକୁ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିପାରନ୍ତି।</li>
+  </ol>
+
+  <!-- SECTION 3 -->
+  <h2>୩. ରାଜନୈତିକ ଦଳର ଆବଶ୍ୟକତା ଓ ଦଳ ବ୍ୟବସ୍ଥା (Necessity &amp; Party Systems)</h2>
+
+  <p>ପ୍ରତିନିଧି ଗଣତନ୍ତ୍ର (Representative democracy) ପାଇଁ ରାଜନୈତିକ ଦଳ ଏକ <mark class="vvimp">ଅପରିହାର୍ଯ୍ୟ ସର୍ତ୍ତ (Necessary condition)</mark>। ଦଳ ନଥିଲେ ପ୍ରତ୍ୟେକ ପ୍ରାର୍ଥୀ ସ୍ୱାଧୀନ ହେବେ, କୌଣସି ବଡ଼ ନୀତି ପରିବର୍ତ୍ତନର ପ୍ରତିଶ୍ରୁତି ଦେଇପାରିବେ ନାହିଁ ଏବଂ ଦେଶ କିପରି ଚାଲିବ ସେଥିପାଇଁ କେହି ସାମୂହିକ ଭାବେ ଦାୟୀ ରହିବେ ନାହିଁ। ପଞ୍ଚାୟତ ନିର୍ବାଚନରେ ଦଳଗତ ଚିହ୍ନରେ ଲଢ଼ା ନଗଲେ ମଧ୍ୟ ଭିନ୍ନ ଭିନ୍ନ ଗୋଷ୍ଠୀ ନିଜ ପ୍ରାର୍ଥୀ ପ୍ୟାନେଲ୍ (Panel) ଦିଅନ୍ତି।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Comparison): ଏକ-ଦଳୀୟ, ଦ୍ୱି-ଦଳୀୟ ଓ ବହୁ-ଦଳୀୟ ବ୍ୟବସ୍ଥା</div>
+    <ul>
+      <li><b>ଏକ-ଦଳୀୟ ବ୍ୟବସ୍ଥା (One-party system):</b> କେବଳ ଗୋଟିଏ ଦଳକୁ ଶାସନ କରିବାର ଅନୁମତି ଥାଏ (ଏହା ଗଣତାନ୍ତ୍ରିକ ନୁହେଁ)।</li>
+      <li><b>ଦ୍ୱି-ଦଳୀୟ ବ୍ୟବସ୍ଥା (Two-party system):</b> କ୍ଷମତା ମୁଖ୍ୟତଃ ଦୁଇଟି ପ୍ରମୁଖ ଦଳ ମଧ୍ୟରେ ବଦଳେ — ଉଦାହରଣ: <mark class="vvimp">ଆମେରିକା (USA) ଏବଂ ଯୁକ୍ତରାଜ୍ୟ (UK)</mark>। <span class="badge">MOST ASKED</span></li>
+      <li><b>ବହୁ-ଦଳୀୟ ବ୍ୟବସ୍ଥା (Multiparty system):</b> ଅନେକ ଦଳ ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱିତା କରନ୍ତି ଏବଂ ଦୁଇରୁ ଅଧିକ ଦଳର ସରକାର ଗଢ଼ିବାର ସମ୍ଭାବନା ଥାଏ — ଉଦାହରଣ: <mark class="vvimp">ଭାରତ (India)</mark> (ସାମାଜିକ ଓ ଭୌଗୋଳିକ ବିବିଧତା ଯୋଗୁଁ ଏହା ବିକଶିତ ହୋଇଛି)।</li>
+      <li><b>ମହାମେଣ୍ଟ ବା ଫ୍ରଣ୍ଟ୍ (Alliance or Front):</b> ବହୁ-ଦଳୀୟ ବ୍ୟବସ୍ଥାରେ ନିର୍ବାଚନ ଲଢ଼ି କ୍ଷମତା ପାଇବା ପାଇଁ ଏକାଧିକ ଦଳ ଏକାଠି ହେଲେ ତାହାକୁ Alliance ବା Front କୁହାଯାଏ — ଯଥା: <mark class="imp">୨୦୦୪ ସଂସଦୀୟ ନିର୍ବାଚନର ୩ଟି ପ୍ରମୁଖ ମହାମେଣ୍ଟ — NDA (National Democratic Alliance), UPA (United Progressive Alliance) ଏବଂ Left Front</mark>।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 4 -->
+  <h2>୪. ଜନସାଧାରଣଙ୍କ ଅଂଶଗ୍ରହଣ ଓ ସ୍ୱୀକୃତିପ୍ରାପ୍ତ ଦଳ (Participation &amp; Recognized Parties)</h2>
+
+  <p>ଦକ୍ଷିଣ ଏସିଆ ଓ ବିଶ୍ୱର ଅନେକ ଗଣତନ୍ତ୍ରରେ ରାଜନୈତିକ ଦଳ ପ୍ରତି ଲୋକଙ୍କ ବିଶ୍ୱାସ କମ୍ ଥିଲେ ମଧ୍ୟ <mark class="imp">ଭାରତରେ ରାଜନୈତିକ ଦଳର କାର୍ଯ୍ୟକଳାପରେ ଲୋକଙ୍କ ଅଂଶଗ୍ରହଣ ଓ ଦଳୀୟ ସଦସ୍ୟତା କାନାଡା, ଜାପାନ, ସ୍ପେନ୍ ଓ ଦକ୍ଷିଣ କୋରିଆ ଭଳି ଅନେକ ବିକଶିତ ଦେଶ ଅପେକ୍ଷା ଅଧିକ</mark> ଏବଂ ଗତ ତିନି ଦଶକରେ ଏହା ବଢ଼ିଛି।</p>
+
+  <h3>କ. ନିର୍ବାଚନ କମିଶନ ଓ ସ୍ୱୀକୃତିର ମାନଦଣ୍ଡ (Election Commission Criteria)</h3>
+  <ul>
+    <li>ଭାରତର ନିର୍ବାଚନ କମିଶନ (Election Commission of India) ପାଖରେ <mark class="fact">୭୫୦ ରୁ ଅଧିକ ଦଳ</mark> ପଞ୍ଜୀକୃତ ହୋଇଛନ୍ତି। ସ୍ୱୀକୃତିପ୍ରାପ୍ତ ଦଳଙ୍କୁ ଏକ <mark class="vvimp">ନିର୍ଦ୍ଦିଷ୍ଟ ନିର୍ବାଚନ ଚିହ୍ନ (Unique election symbol)</mark> ମିଳେ, ଯାହା କେବଳ ସେହି ଦଳର ସରକାରୀ ପ୍ରାର୍ଥୀ ବ୍ୟବହାର କରିପାରନ୍ତି।</li>
+    <li><b>ରାଜ୍ୟ ଦଳ (State Party):</b> ରାଜ୍ୟ ବିଧାନସଭା ନିର୍ବାଚନରେ ମୋଟ ଭୋଟର <mark class="vvimp">ଅତିକମ୍‌ରେ ୬% (At least 6%)</mark> ଭୋଟ୍ ପାଇବା ସହିତ <mark class="vvimp">ଅତିକମ୍‌ରେ ୨ଟି ଆସନ (At least 2 seats)</mark> ଜିତିଲେ ରାଜ୍ୟ ଦଳ ଭାବେ ସ୍ୱୀକୃତି ମିଳେ। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଜାତୀୟ ଦଳ (National Party):</b> ଲୋକସଭା ନିର୍ବାଚନ କିମ୍ବା ୪ଟି ରାଜ୍ୟର ବିଧାନସଭା ନିର୍ବାଚନରେ ମୋଟ ଭୋଟର <mark class="vvimp">ଅତିକମ୍‌ରେ ୬% (At least 6%)</mark> ଭୋଟ୍ ପାଇବା ସହିତ <mark class="vvimp">ଲୋକସଭାରେ ଅତିକମ୍‌ରେ ୪ଟି ଆସନ (At least 4 seats in Lok Sabha)</mark> ଜିତିଲେ ଜାତୀୟ ଦଳ ଭାବେ ସ୍ୱୀକୃତି ମିଳେ। (୨୦୦୬ ଅନୁଯାୟୀ ୬ଟି ଜାତୀୟ ଦଳ ଥିଲା)। <span class="badge">MOST ASKED</span></li>
+  </ul>
+
+  <h3>ଖ. ପ୍ରମୁଖ ଜାତୀୟ ଓ ରାଜ୍ୟ ଦଳ (Major National &amp; State Parties)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 26%;">ଦଳର ନାମ</th>
+          <th style="width: 14%;">ଗଠନ ବର୍ଷ</th>
+          <th style="width: 60%;">ମୁଖ୍ୟ ନେତୃତ୍ୱ, ବିଚାରଧାରା ଓ ବୈଶିଷ୍ଟ୍ୟ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଭାରତୀୟ ଜାତୀୟ କଂଗ୍ରେସ (INC)</b></td>
+          <td><mark class="fact">୧୮୮୫</mark></td>
+          <td>ବିଶ୍ୱର ପୁରାତନ ଦଳ ମଧ୍ୟରୁ ଅନ୍ୟତମ। ଜବାହରଲାଲ ନେହେରୁଙ୍କ ନେତୃତ୍ୱରେ ଆଧୁନିକ ଧର୍ମନିରପେକ୍ଷ ଗଣତାନ୍ତ୍ରିକ ଗଣରାଜ୍ୟ ଗଠନ ପାଇଁ କାର୍ଯ୍ୟ। <mark class="imp">Centrist (ନା ଡାହାଣପନ୍ଥୀ ନା ବାମପନ୍ଥୀ)</mark>, ଧର୍ମନିରପେକ୍ଷତା ଓ ଦୁର୍ବଳ ବର୍ଗ/ସଂଖ୍ୟାଲଘୁଙ୍କ କଲ୍ୟାଣକୁ ସମର୍ଥନ। (୨୦୦୪ ଲୋକସଭାରେ ୧୪୫ ଆସନ ପାଇ ସର୍ବବୃହତ ଦଳ ଥିଲା)।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ଭାରତୀୟ ଜନତା ପାର୍ଟି (BJP)</b></td>
+          <td><mark class="fact">୧୯୮୦</mark></td>
+          <td>ପୂର୍ବତନ ଭାରତୀୟ ଜନସଂଘ (Bharatiya Jana Sangh) ରୁ ପୁନର୍ଜୀବିତ। ପ୍ରାଚୀନ ସଂସ୍କୃତି ଓ ମୂଲ୍ୟବୋଧରୁ ପ୍ରେରଣା; <mark class="vvimp">ସାଂସ୍କୃତିକ ଜାତୀୟତା ବା 'ହିନ୍ଦୁତ୍ୱ' (Cultural nationalism / Hindutva)</mark>, ଜମ୍ମୁ-କାଶ୍ମୀରର ସମ୍ପୂର୍ଣ୍ଣ ଏକୀକରଣ, ସମାନ ନାଗରିକ ସଂହିତା (Uniform Civil Code) ଓ ଧର୍ମାନ୍ତରୀକରଣ ନିଷେଧ। ୧୯୯୮ ରେ NDA ନେତୃତ୍ୱରେ କ୍ଷମତାକୁ ଆସିଥିଲା।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ବହୁଜନ ସମାଜ ପାର୍ଟି (BSP)</b></td>
+          <td><mark class="fact">୧୯୮୪</mark></td>
+          <td><mark class="vvimp">କାଂଶୀ ରାମ (Kanshi Ram)</mark> ଙ୍କ ନେତୃତ୍ୱରେ ଗଠିତ। ଦଳିତ, ଆଦିବାସୀ, OBC ଓ ଧାର୍ମିକ ସଂଖ୍ୟାଲଘୁ (ବହୁଜନ ସମାଜ) ଙ୍କ ପାଇଁ କ୍ଷମତା ହାସଲ ଲକ୍ଷ୍ୟ। ସାହୁ ମହାରାଜ, ମହାତ୍ମା ଫୁଲେ, ପେରିୟାର ରାମାସ୍ୱାମୀ ନାୟକର୍ ଓ <mark class="imp">ବାବାସାହେବ ଆମ୍ବେଦକର</mark> ଙ୍କ ଚିନ୍ତାଧାରାରୁ ପ୍ରେରିତ। ଉତ୍ତର ପ୍ରଦେଶରେ ମୁଖ୍ୟ ଆଧାର।</td>
+        </tr>
+        <tr>
+          <td><b>୪. CPI(M) (Communist Party of India - Marxist)</b></td>
+          <td><mark class="fact">୧୯୬୪</mark></td>
+          <td>ମାର୍କ୍ସବାଦ-ଲେନିନବାଦ (Marxism-Leninism) ରେ ବିଶ୍ୱାସ; ସମାଜବାଦ, ଧର୍ମନିରପେକ୍ଷତା ଓ ଗଣତନ୍ତ୍ରକୁ ସମର୍ଥନ ଏବଂ ସାମ୍ରାଜ୍ୟବାଦ ଓ ସାମ୍ପ୍ରଦାୟିକତାର ବିରୋଧୀ। ପଶ୍ଚିମବଙ୍ଗ (୩୦ ବର୍ଷ ନିରବଚ୍ଛିନ୍ନ ଶାସନ), କେରଳ ଓ ତ୍ରିପୁରାର ଶ୍ରମିକ, କୃଷକ ଓ ଗରିବଙ୍କ ମଧ୍ୟରେ ପ୍ରଭାବ।</td>
+        </tr>
+        <tr>
+          <td><b>୫. CPI (Communist Party of India)</b></td>
+          <td><mark class="fact">୧୯୨୫</mark></td>
+          <td>ମାର୍କ୍ସବାଦ-ଲେନିନବାଦ, ଧର୍ମନିରପେକ୍ଷତା ଓ ଗଣତନ୍ତ୍ରରେ ବିଶ୍ୱାସ। ୧୯୬୪ ରେ ବିଭାଜନ ହୋଇ CPI(M) ଗଠିତ ହେବା ପରେ ଦୁର୍ବଳ ହୋଇଥିଲା। କେରଳ, ପଶ୍ଚିମବଙ୍ଗ, ପଞ୍ଜାବ, ଆନ୍ଧ୍ରପ୍ରଦେଶ ଓ ତାମିଲନାଡୁରେ ଉପସ୍ଥିତି।</td>
+        </tr>
+        <tr>
+          <td><b>୬. NCP (Nationalist Congress Party)</b></td>
+          <td><mark class="fact">୧୯୯୯</mark></td>
+          <td>କଂଗ୍ରେସ ଦଳରୁ ବିଭାଜିତ ହୋଇ ଗଠିତ। ଗଣତନ୍ତ୍ର, ଗାନ୍ଧୀୟ ଧର୍ମନିରପେକ୍ଷତା, ସମାନତା, ସାମାଜିକ ନ୍ୟାୟ ଓ ସଂଘବାଦକୁ ସମର୍ଥନ। ମହାରାଷ୍ଟ୍ର, ମେଘାଳୟ ଓ ଆସାମରେ ପ୍ରଭାବ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ul>
+    <li><b>ରାଜ୍ୟ ଦଳ ଓ ସଂଘୀୟ ବ୍ୟବସ୍ଥା:</b> Samajwadi Party, Samata Party, Rashtriya Janata Dal ଭଳି ଦଳ ସହିତ <mark class="vvimp">ବିଜୁ ଜନତା ଦଳ (BJD - Odisha), Sikkim Democratic Front, Mizo National Front</mark> ଭଳି ଦଳ ରାଜ୍ୟ ଦଳ ଅଟନ୍ତି। <mark class="fact">୧୯୯୬ ପରେ</mark> ପ୍ରାୟ ପ୍ରତ୍ୟେକ ରାଜ୍ୟ ଦଳ ଜାତୀୟ ସ୍ତରୀୟ ମେଣ୍ଟ ସରକାରରେ ସାମିଲ୍ ହେବାର ସୁଯୋଗ ପାଇଛନ୍ତି, ଯାହା ଭାରତରେ ସଂଘବାଦ ଓ ଗଣତନ୍ତ୍ରକୁ ମଜବୁତ୍ କରିଛି।</li>
+  </ul>
+
+  <!-- SECTION 5 -->
+  <h2>୫. ରାଜନୈତିକ ଦଳର ୪ଟି ଚ୍ୟାଲେଞ୍ଜ ଓ ସଂସ୍କାର (4 Challenges &amp; Reforms)</h2>
+
+  <ol>
+    <li><b>ଆଭ୍ୟନ୍ତରୀଣ ଗଣତନ୍ତ୍ରର ଅଭାବ (Lack of Internal Democracy):</b> କ୍ଷମତା ଶୀର୍ଷର ଜଣେ ବା କିଛି ନେତାଙ୍କ ହାତରେ କେନ୍ଦ୍ରୀଭୂତ ରହେ; ସଦସ୍ୟ ତାଲିକା ବା ନିୟମିତ ଦଳୀୟ ନିର୍ବାଚନ ହୁଏ ନାହିଁ।</li>
+    <li><b>ବଂଶାନୁକ୍ରମିକ ଉତ୍ତରାଧିକାର (Dynastic Succession):</b> ସ୍ୱচ্ছ ପ୍ରକ୍ରିୟା ଅଭାବରୁ ଶୀର୍ଷ ପଦବୀ ପ୍ରାୟତଃ ଗୋଟିଏ ପରିବାରର ସଦସ୍ୟଙ୍କ ପାଖରେ ରହେ, ଯାହା ଦଳର ଅନ୍ୟ ଯୋଗ୍ୟ କର୍ମୀଙ୍କ ପାଇଁ ଅନ୍ୟାୟ।</li>
+    <li><b>ଅର୍ଥ ଓ ବାହୁବଳର ବଢ଼ୁଥିବା ଭୂମିକା (Money and Muscle Power):</b> ନିର୍ବାଚନ ଜିତିବା ପାଇଁ ଧନୀ ବ୍ୟକ୍ତି, ବଡ଼ କମ୍ପାନୀ ଓ ଅପରାଧୀ ପୃଷ୍ଠଭୂମି ଥିବା ପ୍ରାର୍ଥୀଙ୍କୁ ପ୍ରାର୍ଥୀ କରାଯାଏ।</li>
+    <li><b>ଅର୍ଥପୂର୍ଣ୍ଣ ବିକଳ୍ପର ଅଭାବ (Lack of Meaningful Choice):</b> ଅଧିକାଂଶ ଦଳର ଆର୍ଥିକ ନୀତିରେ ସମାନତା ବଢ଼ୁଥିବାରୁ (ଯଥା: ବ୍ରିଟେନ୍‌ର Labour Party ଓ Conservative Party ମଧ୍ୟରେ) ଭୋଟରଙ୍କ ପାଇଁ ପ୍ରକୃତ ଭିନ୍ନ ବିକଳ୍ପ କମ୍ ରହୁଛି, ଏବଂ ସମାନ ନେତା ବାରମ୍ବାର ଦଳ ବଦଳାଉଛନ୍ତି।</li>
+  </ol>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ହୋଇଥିବା ପଦକ୍ଷେପ ଓ ଦିଆଯାଇଥିବା ସଂସ୍କାର ପ୍ରସ୍ତାବ</div>
+    <ul>
+      <li><b>ଦଳବଦଳ ନିରୋଧୀ ବ୍ୟବସ୍ଥା (Anti-Defection Amendment):</b> ନିର୍ବାଚିତ MLA ବା MP ଦଳ ବଦଳାଇଲେ (Defection) ବିଧାନସଭା ବା ସଂସଦର ସଦସ୍ୟତା ହରାଇବେ।</li>
+      <li><b>ସୁପ୍ରିମ୍ କୋର୍ଟଙ୍କ ନିର୍ଦ୍ଦେଶ (Affidavit):</b> ନିର୍ବାଚନ ଲଢ଼ୁଥିବା ପ୍ରତ୍ୟେକ ପ୍ରାର୍ଥୀ ନିଜ ସମ୍ପତ୍ତି ଓ ବିଚାରାଧୀନ ଅପରାଧିକ ମାମଲାର ବିବରଣୀ ଦେଇ <mark class="vvimp">ସତ୍ୟପାଠ (AFFIDAVIT)</mark> ଦାଖଲ କରିବା ବାଧ୍ୟତାମୂଳକ।</li>
+      <li><b>ନିର୍ବାଚନ କମିଶନଙ୍କ ନିର୍ଦ୍ଦେଶ:</b> ଦଳଗୁଡ଼ିକ ସାଂଗଠନିକ ନିର୍ବାଚନ କରିବା ଏବଂ <mark class="imp">ଆୟକର ରିଟର୍ଣ୍ଣ (Income tax returns)</mark> ଦାଖଲ କରିବା ଜରୁରୀ।</li>
+      <li><b>ସଂସ୍କାର ପ୍ରସ୍ତାବ:</b> ଦଳର ଆଭ୍ୟନ୍ତରୀଣ କାର୍ଯ୍ୟ ପାଇଁ ଆଇନ, ମହିଳା ପ୍ରାର୍ଥୀଙ୍କୁ <mark class="fact">ପ୍ରାୟ ଏକ-ତୃତୀୟାଂଶ (One-third)</mark> ଟିକେଟ୍ ଓ ନିଷ୍ପତ୍ତି କମିଟିରେ କୋଟା, ଏବଂ <mark class="imp">ନିର୍ବାଚନର ରାଷ୍ଟ୍ରୀୟ ପାଣ୍ଠି (State funding of elections — ନଗଦ ବା ପେଟ୍ରୋଲ୍/କାଗଜ/ଟେଲିଫୋନ୍ ଆକାରରେ)</mark>। (ଅତ୍ୟଧିକ କଡ଼ା ଆଇନ କଲେ ଦଳଗୁଡ଼ିକ ଆଇନର ଗଳାବାଟ ଖୋଜିପାରନ୍ତି, ତେଣୁ ନାଗରିକ, ଆନ୍ଦୋଳନ ଓ ଗଣମାଧ୍ୟମର ସକ୍ରିୟ ଅଂଶଗ୍ରହଣ ଜରୁରୀ)।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 6 -->
+  <h2>୬. ବହିର ସମସ୍ତ ୩୩ଟି MCQ ଉତ୍ତର (Complete Answer Key - Pages 22 &amp; 23)</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. A group of people who come together to contest elections and hold power in the government have formed a:</div><div class="qa-a">ଉତ୍ତର: (a) political party।</div></div>
+    <div class="qa-card"><div class="qa-q">2. A political party has three components. The two of them are the leaders and active members. What is the third one?</div><div class="qa-a">ଉତ୍ତର: (c) the followers।</div></div>
+    <div class="qa-card"><div class="qa-q">3. What the parties do in a democracy to come to power?</div><div class="qa-a">ଉତ୍ତର: (c) contest elections।</div></div>
+    <div class="qa-card"><div class="qa-q">4. What do the political parties put forward and the voters choose from them?</div><div class="qa-a">ଉତ୍ତର: (b) policies and programmes।</div></div>
+    <div class="qa-card"><div class="qa-q">5. Political parties play a decisive role in making ____ for a country.</div><div class="qa-a">ଉତ୍ତର: (c) laws।</div></div>
+    <div class="qa-card"><div class="qa-q">6. After winning the elections political parties usually:</div><div class="qa-a">ଉତ୍ତର: (a) form and run governments।</div></div>
+    <div class="qa-card"><div class="qa-q">7. Political parties that lose in the elections play the role of ____:</div><div class="qa-a">ଉତ୍ତର: (c) opposition।</div></div>
+    <div class="qa-card"><div class="qa-q">8. Political party that runs the Government:</div><div class="qa-a">ଉତ୍ତର: (d) ruling party।</div></div>
+    <div class="qa-card"><div class="qa-q">9. What do the political parties do to raise and highlight issues?</div><div class="qa-a">ଉତ୍ତର: (b) shape public opinion।</div></div>
+    <div class="qa-card"><div class="qa-q">10. Modern democracies cannot exist without:</div><div class="qa-a">ଉତ୍ତର: (b) political parties।</div></div>
+    <div class="qa-card"><div class="qa-q">11. Political parties are a necessary condition for a:</div><div class="qa-a">ଉତ୍ତର: (b) democracy।</div></div>
+    <div class="qa-card"><div class="qa-q">12. How many political parties are registered with the Election Commission of India?</div><div class="qa-a">ଉତ୍ତର: (c) 750 (More than 750)।</div></div>
+    <div class="qa-card"><div class="qa-q">13. Any democratic system must allow at least ____ parties to compete in elections and provide a fair chance for the competing parties to come to power.</div><div class="qa-a">ଉତ୍ତର: (d) two।</div></div>
+    <div class="qa-card"><div class="qa-q">14. Which among the following countries have two-party system?</div><div class="qa-a">ଉତ୍ତର: (d) both a and c (U.S.A and U.K)।</div></div>
+    <div class="qa-card"><div class="qa-q">15. When several parties in a multi-party system join hands for the purpose of contesting elections and winning power, it is called:</div><div class="qa-a">ଉତ୍ତର: (c) a or b (an alliance or a front)।</div></div>
+    <div class="qa-card"><div class="qa-q">16. N.D.A in India is an alliance of:</div><div class="qa-a">ଉତ୍ତର: (b) B.J.P and its allies।</div></div>
+    <div class="qa-card"><div class="qa-q">17. The party in India which has unit in various states is called:</div><div class="qa-a">ଉତ୍ତର: (d) National party।</div></div>
+    <div class="qa-card"><div class="qa-q">18. Every political party is recognized by:</div><div class="qa-a">ଉତ୍ତର: (c) the Election Commission of India।</div></div>
+    <div class="qa-card"><div class="qa-q">19. Every political party has been given with a ____ by the E.C.I which the official candidate of that political party can use:</div><div class="qa-a">ଉତ୍ତର: (d) symbol।</div></div>
+    <div class="qa-card"><div class="qa-q">20. A party that secures at least six percent of the total votes in an election to the Legislative Assembly of a state and wins at least two seats is recognized as a:</div><div class="qa-a">ଉତ୍ତର: (c) State Party।</div></div>
+    <div class="qa-card"><div class="qa-q">21. A party that secures at least six percent of the total votes in Lok Sabha elections or Assembly elections in four states and wins at least four seats in the Lok Sabha is recognized as a:</div><div class="qa-a">ଉତ୍ତର: (b) National Party।</div></div>
+    <div class="qa-card"><div class="qa-q">22. How many national political parties are there in India? (According to book text/2006)</div><div class="qa-a">ଉତ୍ତର: (d) 6।</div></div>
+    <div class="qa-card"><div class="qa-q">23. When was Indian National Congress founded?</div><div class="qa-a">ଉତ୍ତର: (a) 1885।</div></div>
+    <div class="qa-card"><div class="qa-q">24. What is the symbol of Indian National Congress?</div><div class="qa-a">ଉତ୍ତର: (c) Palm (ହାତ ପାପୁଲି)।</div></div>
+    <div class="qa-card"><div class="qa-q">25. When was Bharatiya Janata Party founded?</div><div class="qa-a">ଉତ୍ତର: (b) 1980।</div></div>
+    <div class="qa-card"><div class="qa-q">26. Which among the following parties has raised the concept of 'Hindutva'?</div><div class="qa-a">ଉତ୍ତର: (d) Bharatiya Janata Party।</div></div>
+    <div class="qa-card"><div class="qa-q">27. Who was the founder of Bahujan Samaj Party (B.S.P)?</div><div class="qa-a">ଉତ୍ତର: (d) Kanshi Ram।</div></div>
+    <div class="qa-card"><div class="qa-q">28. When was the Communist Party of India (C.P.I.) formed?</div><div class="qa-a">ଉତ୍ତର: (d) 1925।</div></div>
+    <div class="qa-card"><div class="qa-q">29. When did the split in the Communist Party of India take place?</div><div class="qa-a">ଉତ୍ତର: (a) 1964।</div></div>
+    <div class="qa-card"><div class="qa-q">30. B.J.D. in Odisha is a:</div><div class="qa-a">ଉତ୍ତର: (c) State Party <i>(ବହିର Answer Key ଅନୁସାରେ (c) State Party; Regional party ମଧ୍ୟ କୁହାଯାଏ)</i>।</div></div>
+    <div class="qa-card"><div class="qa-q">31. The lack of internal democracy within the political parties most probably leads to:</div><div class="qa-a">ଉତ୍ତର: (a) concentration of power in one or few leaders at the top।</div></div>
+    <div class="qa-card"><div class="qa-q">32. Changing party allegiance from the party on which a person got elected to a different party is called:</div><div class="qa-a">ଉତ୍ତର: (c) defection।</div></div>
+    <div class="qa-card"><div class="qa-q">33. A signed document submitted to an officer, where a person makes a sworn statement regarding his personal information is called:</div><div class="qa-a">ଉତ୍ତର: (a) affidavit।</div></div>
+  </div>
+
+  <!-- SECTION 7 -->
+  <h2>୭. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ଅତିରିକ୍ତ ୧୦ଟି One-Liner ପ୍ରଶ୍ନ ଓ ଉତ୍ତର</h2>
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. ରାଜନୈତିକ ଦଳର ୩ଟି ମୁଖ୍ୟ ଉପାଦାନ (Components) କ'ଣ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ନେତାଗଣ (Leaders), ସକ୍ରିୟ ସଦସ୍ୟ (Active members) ଏବଂ ଅନୁଗାମୀ (Followers)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. 'Partisanship' (ପକ୍ଷପାତିତା) କ'ଣ ବୁଝାଏ?</div><div class="qa-a">ଉତ୍ତର: ଜଣେ ବ୍ୟକ୍ତି ଯେତେବେଳେ କୌଣସି ଦଳ, ଗୋଷ୍ଠୀ ବା ମତ ପ୍ରତି <mark class="imp">ଦୃଢ଼ ଭାବେ ପ୍ରତିବଦ୍ଧ (Strongly committed)</mark> ଥାଆନ୍ତି ଏବଂ ତାହାର ପକ୍ଷ ନିଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. କେଉଁ ଦୁଇଟି ଦେଶରେ ଦ୍ୱି-ଦଳୀୟ ବ୍ୟବସ୍ଥା (Two-party system) ଏବଂ କେଉଁ ଦେଶରେ ବହୁ-ଦଳୀୟ ବ୍ୟବସ୍ଥା (Multiparty system) ଅଛି?</div><div class="qa-a">ଉତ୍ତର: ଦ୍ୱି-ଦଳୀୟ - <mark class="imp">USA ଓ UK</mark>; ବହୁ-ଦଳୀୟ - <mark class="imp">ଭାରତ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ରାଜ୍ୟ ଦଳ (State Party) ଏବଂ ଜାତୀୟ ଦଳ (National Party) ହେବା ପାଇଁ ନିର୍ବାଚନ କମିଶନଙ୍କ ଭୋଟ୍ ଓ ଆସନର ସର୍ତ୍ତ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: ରାଜ୍ୟ ଦଳ - <mark class="fact">ବିଧାନସଭାରେ ଅତିକମ୍‌ରେ 6% ଭୋଟ୍ ଓ 2ଟି ଆସନ</mark>; ଜାତୀୟ ଦଳ - <mark class="fact">ଲୋକସଭା ବା 4ଟି ରାଜ୍ୟ ବିଧାନସଭାରେ ଅତିକମ୍‌ରେ 6% ଭୋଟ୍ ଓ ଲୋକସଭାରେ 4ଟି ଆସନ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. BSP କେଉଁ ମସିହାରେ ଏବଂ କାହା ନେତୃତ୍ୱରେ ଗଠିତ ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୧୯୮୪ ମସିହାରେ</mark>, <mark class="vvimp">କାଂଶୀ ରାମ (Kanshi Ram)</mark> ଙ୍କ ନେତୃତ୍ୱରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. CPI କେବେ ଗଠିତ ହୋଇଥିଲା ଏବଂ କେଉଁ ବର୍ଷ ବିଭାଜନ ହୋଇ CPI(M) ସୃଷ୍ଟି ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: CPI ଗଠନ - <mark class="fact">୧୯୨୫</mark>; ବିଭାଜନ ଓ CPI(M) ଗଠନ - <mark class="fact">୧୯୬୪</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. NCP (Nationalist Congress Party) କେଉଁ ମସିହାରେ ଗଠିତ ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୧୯୯୯ ମସିହାରେ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. ନିର୍ବାଚିତ MLA ବା MP ଦଳ ବଦଳାଇଲେ (Defection) କ'ଣ ହୁଏ?</div><div class="qa-a">ଉତ୍ତର: ସେ <mark class="vvimp">ବିଧାନସଭା ବା ସଂସଦର ସଦସ୍ୟତା (Seat in legislature) ହରାନ୍ତି</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୯. ପ୍ରାର୍ଥୀମାନେ ନିର୍ବାଚନ ସମୟରେ ନିଜ ସମ୍ପତ୍ତି ଓ ଅପରାଧିକ ମାମଲା ବିଷୟରେ କେଉଁ ଦସ୍ତାବିଜ୍ ଦାଖଲ କରନ୍ତି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସତ୍ୟପାଠ (Affidavit)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୦. ସଂସ୍କାର ପ୍ରସ୍ତାବ ଅନୁସାରେ ମହିଳା ପ୍ରାର୍ଥୀଙ୍କୁ ଦଳୀୟ ଟିକେଟ୍‌ରେ କେତେ ଅଂଶ ଦେବା କଥା କୁହାଯାଇଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">ପ୍ରାୟ ଏକ-ତୃତୀୟାଂଶ (About one-third)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
