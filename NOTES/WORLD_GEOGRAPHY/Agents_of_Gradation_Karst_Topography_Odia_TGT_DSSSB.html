@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>କ୍ଷୟୀଭବନ ବା ସମତଳୀକରଣର କାରକ (Agents of Gradation &amp; Karst Topography) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): କ୍ଷୟୀଭବନ ବା ସମତଳୀକରଣର କାରକ ଓ କାର୍ଷ୍ଟ ଭୂ-ଆକୃତି</h1>
+    <p>Agents of Gradation: Weathering, Mass Wasting, Running Water, Wind, Glaciers, Sea Waves &amp; Karst Topography | NCERT Class 6–12 + TGT / DSSSB</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ନାମ / ଉଦାହରଣ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 0: GRADATION -->
+  <h2>୦. ଗ୍ରେଡେସନ୍ ବା ସମତଳୀକରଣ କ'ଣ? (Concept of Gradation)</h2>
+
+  <p>ପୃଥିବୀ ପୃଷ୍ଠରେ ଥିବା ଉଚ୍ଚ ସ୍ଥାନଗୁଡ଼ିକ (ପର୍ବତ, ମାଳଭୂମି) ର <mark class="vvimp">କ୍ଷୟ (Degradation / Erosion)</mark> ଏବଂ ନିମ୍ନ ସ୍ଥାନଗୁଡ଼ିକର <mark class="vvimp">ପୂରଣ ବା ଜମା (Aggradation / Deposition)</mark> ମାଧ୍ୟମରେ ଭୂପୃଷ୍ଠକୁ ଏକ ସମାନ ସ୍ତରକୁ ଆଣିବା ପ୍ରକ୍ରିୟାକୁ <mark class="vvimp">ଗ୍ରେଡେସନ୍ (Gradation)</mark> କୁହାଯାଏ। ଏହା ଏକ <mark class="imp">ବାହ୍ୟ ପ୍ରକ୍ରିୟା (Exogenic Process)</mark> ଅଟେ।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Weathering, Erosion ଏବଂ Mass Wasting ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ</div>
+    <ul>
+      <li><b>୧. ଶିଳା ବିଚୂର୍ଣ୍ଣୀକରଣ (Weathering):</b> ନିଜ ସ୍ଥାନରେ (In-situ) ଶିଳା ଭାଙ୍ଗିବା ବା ଦୁର୍ବଳ ହେବା ପ୍ରକ୍ରିୟା। ଏଥିରେ କୌଣସି ବଡ଼ ପରିବହନକାରୀ ମାଧ୍ୟମ (ନଦୀ, ପବନ, ହିମବାହ) ର ଗତିଶୀଳ ପରିବହନ ନଥାଏ।</li>
+      <li><b>୨. ବୃହତ୍ ଖସଡ଼ା / ମାସ୍ ୱେଷ୍ଟିଂ (Mass Wasting / Mass Movement):</b> ଶିଳା ଓ ମାଟିର ଖଣ୍ଡଗୁଡ଼ିକ <mark class="vvimp">କେବଳ ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି (Gravity) ପ୍ରଭାବରେ</mark> ଢାଲ ତଳକୁ ଖସିବା ବା ଗଡ଼ିବା (ନଦୀ ବା ପବନ ବୋହି ନେଇ ନଥାଏ)।</li>
+      <li><b>୩. କ୍ଷୟ (Erosion):</b> ଭଙ୍ଗା ଶିଳା ଓ ମାଟିକୁ <mark class="imp">ଗତିଶୀଳ କାରକ (Running water, Wind, Glaciers, Sea waves)</mark> ଦ୍ୱାରା କାଟିବା ଓ ପରିବହନ କରିବା।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 1: WEATHERING -->
+  <h2>୧. ଶିଳା ବିଚୂର୍ଣ୍ଣୀକରଣ (Weathering - NCERT Class 11)</h2>
+
+  <p>ଭୂପୃଷ୍ଠରେ ବାୟୁମଣ୍ଡଳୀୟ, ଜଳୀୟ ଓ ଜୈବିକ ପ୍ରଭାବରେ ଶିଳାର ଯାନ୍ତ୍ରିକ ବିଭାଜନ (Mechanical disintegration) କିମ୍ବା ରାସାୟନିକ ବିଘଟନ (Chemical decomposition) କୁ <mark class="vvimp">ୱେଦରିଂ (Weathering)</mark> କୁହାଯାଏ। ଏହା <mark class="imp">ନିଜ ସ୍ଥାନରେ (In-situ)</mark> ଘଟେ।</p>
+
+  <ol>
+    <li><b>ଭୌତିକ ବା ଯାନ୍ତ୍ରିକ ବିଚୂର୍ଣ୍ଣୀକରଣ (Physical / Mechanical Weathering):</b> ରାସାୟନିକ ପରିବର୍ତ୍ତନ ବିନା ଶିଳା ଭାଙ୍ଗିବା।
+      <ul>
+        <li><b>ତାପମାତ୍ରା ପରିବର୍ତ୍ତନ ଓ ଏକ୍ସଫୋଲିଏସନ୍ (Thermal Expansion &amp; Exfoliation):</b> ମରୁଭୂମିରେ ଦିନରେ ପ୍ରବଳ ଗରମ ଓ ରାତିରେ ଥଣ୍ଡା ଯୋଗୁଁ ଶିଳା ପ୍ରସାରିତ ଓ ସଙ୍କୁଚିତ ହୋଇ ଫାଟେ। ପିଆଜର ଚୋପା ଛାଡ଼ିବା ଭଳି ଶିଳାର ଉପର ସ୍ତର ଖସିବାକୁ <mark class="vvimp">ଏକ୍ସଫୋଲିଏସନ୍ (Exfoliation)</mark> କୁହାଯାଏ।</li>
+        <li><b>ତୁଷାର କ୍ରିୟା (Frost Action / Freeze-Thaw):</b> ଶିଳା ଫାଟ ଭିତରେ ଥିବା ଜଳ ବରଫରେ ପରିଣତ ହେଲେ ଆୟତନ ପ୍ରାୟ <mark class="fact">୯% ବଢ଼େ</mark>, ଯାହା ପ୍ରଚଣ୍ଡ ଚାପ ସୃଷ୍ଟି କରି ଶିଳାକୁ ଭାଙ୍ଗି ଦିଏ।</li>
+        <li><b>ଲବଣ ବିସ୍ଫଟିକୀକରଣ (Salt Crystallisation):</b> ଶିଳା ଛିଦ୍ରରେ ଲବଣ ସ୍ଫଟିକ ବଢ଼ିଲେ ଚାପ ସୃଷ୍ଟି ହୋଇ ଶିଳା ଭାଙ୍ଗେ (ଉପକୂଳ ଓ ଶୁଷ୍କ ଅଞ୍ଚଳରେ ଅଧିକ ଦେଖାଯାଏ)।</li>
+      </ul>
+    </li>
+    <li><b>ରାସାୟନିକ ବିଚୂର୍ଣ୍ଣୀକରଣ (Chemical Weathering - NCERT Class 11):</b> ଜଳ, ଅମ୍ଳଜାନ, ଅଙ୍ଗାରକାମ୍ଳ ଓ ଏସିଡ୍ ପ୍ରଭାବରେ ଖଣିଜର ରାସାୟନିକ ପରିବର୍ତ୍ତନ।
+      <ul>
+        <li><b>ଦ୍ରବଣ (Solution):</b> ଜଳରେ ଖଣିଜ (ଯଥା: Rock salt, Gypsum) ଦ୍ରବୀଭୂତ ହେବା।</li>
+        <li><b>ଅଙ୍ଗାରକାମ୍ଳୀକରଣ (Carbonation):</b> ବର୍ଷାଜଳରେ CO₂ ମିଶି ଦୁର୍ବଳ କାର୍ବୋନିକ୍ ଏସିଡ୍ ସୃଷ୍ଟି ହୁଏ, ଯାହା <mark class="vvimp">ଚୂନ ପଥର (Limestone)</mark> କୁ ଦ୍ରବୀଭୂତ କରେ (କାର୍ଷ୍ଟ ଅଞ୍ଚଳରେ ମୁଖ୍ୟ ପ୍ରକ୍ରିୟା)।</li>
+        <li><b>ଜଳଯୋଜନ (Hydration):</b> ଖଣିଜ ସହିତ ଜଳ ରାସାୟନିକ ଭାବେ ଯୋଡ଼ି ହେବା (ଯଥା: Anhydrite → Gypsum; Red soil → Yellow soil)।</li>
+        <li><b>ଜାରଣ (Oxidation):</b> ଅମ୍ଳଜାନ ସହିତ ଖଣିଜ (ବିଶେଷକରି ଲୌହ / Iron) ମିଶିବା — ଫଳରେ ଲୁହା କଳଙ୍କି ଲାଗିବା ଭଳି ଶିଳା ଲାଲ ବା ବାଦାମୀ ରଙ୍ଗ ହୁଏ।</li>
+      </ul>
+    </li>
+    <li><b>ଜୈବିକ ବିଚୂର୍ଣ୍ଣୀକରଣ (Biological Weathering):</b> ଉଦ୍ଭିଦ ମୂଳ ବଢ଼ିବା, ମାଟି ଖୋଳୁଥିବା ପ୍ରାଣୀ (ଜିଆ, ମୂଷା, ୱିପୋକ) ଏବଂ ଲାଇକେନ୍/ମସ୍‌ର କ୍ରିୟା ଦ୍ୱାରା ଶିଳା ଭାଙ୍ଗିବା।</li>
+  </ol>
+
+  <!-- SECTION 2: MASS WASTING -->
+  <h2>୨. ମାସ୍ ୱେଷ୍ଟିଂ ବା ବୃହତ୍ ଖସଡ଼ା (Mass Wasting / Mass Movement)</h2>
+
+  <p>ଶିଳା, ମାଟି ଓ ଆବର୍ଜନାର ବଡ଼ ପରିମାଣ <mark class="vvimp">କେବଳ ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି (Gravity)</mark> ପ୍ରଭାବରେ ଢାଲ ତଳକୁ ଖସିବା ପ୍ରକ୍ରିୟାକୁ <mark class="vvimp">ମାସ୍ ୱେଷ୍ଟିଂ (Mass Wasting)</mark> କୁହାଯାଏ। ଏଥିରେ ଜଳ, ପବନ ବା ହିମବାହ ପରିବହନକାରୀ ମାଧ୍ୟମ ଭାବେ କାମ କରନ୍ତି ନାହିଁ (ଯଦିଓ ଜଳ ସ୍ନେହକ / Lubricant ଭାବେ ସାହାଯ୍ୟ କରିପାରେ)।</p>
+
+  <ul>
+    <li><b>ଧୀର ଗତି (Slow Movements):</b>
+      <ul>
+        <li><b>ସଏଲ୍ କ୍ରିପ୍ (Soil Creep):</b> ଅତି ଧୀର ଓ ଅଦୃଶ୍ୟ ଗତି; ଖଡ଼ା ଢାଲରେ ଗଛ, ଖୁଣ୍ଟ ଓ କାନ୍ଥ ଢଳିବା ଦେଖାଯାଏ।</li>
+        <li><b>ସୋଲିଫ୍ଲକ୍ସନ୍ (Solifluction):</b> ଶୀତଳ / ପର୍ମାଫ୍ରଷ୍ଟ (Permafrost) ଅଞ୍ଚଳରେ ଉପର ମାଟି ତରଳି ତଳ କଠିନ ବରଫ ଉପରେ ଧୀରେ ଖସିବା।</li>
+      </ul>
+    </li>
+    <li><b>ଦ୍ରୁତ ଗତି (Rapid Movements):</b>
+      <ul>
+        <li><b>ଭୂସ୍ଖଳନ (Landslide):</b> ପାର୍ବତ୍ୟ ଅଞ୍ଚଳରେ ଶିଳା ବା ମାଟିର ବଡ଼ ଅଂଶ ହଠାତ୍ ତଳକୁ ଖସିବା।</li>
+        <li><b>କାଦୁଅ ପ୍ରବାହ (Mudflow) ଓ ଡେବ୍ରିସ୍ ଆଭାଲାନ୍ସ (Debris Avalanche):</b> ପ୍ରବଳ ବର୍ଷା ବା ତୁଷାର ତରଳିବା ପରେ କାଦୁଅ, ପଥର ଓ ଆବର୍ଜନାର ଦ୍ରୁତ ପ୍ରବାହ।</li>
+        <li><b>ରକ୍ ଫଲ୍ (Rockfall):</b> ଖଡ଼ା ପଥର କାନ୍ଥରୁ ଶିଳାଖଣ୍ଡ ସିଧାସଳଖ ତଳକୁ ଖସିବା।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 3: RUNNING WATER -->
+  <h2>୩. ପ୍ରବାହିତ ଜଳ ବା ନଦୀ (Running Water / Fluvial Landforms)</h2>
+
+  <p>ପୃଥିବୀ ପୃଷ୍ଠରେ ସବୁଠାରୁ ପ୍ରଭାବଶାଳୀ କ୍ଷୟ ଓ ପରିବହନକାରୀ କାରକ ହେଉଛି <mark class="vvimp">ପ୍ରବାହିତ ଜଳ (Running Water — ନଦୀ)</mark>। ନଦୀର ଗତିପଥକୁ ସାଧାରଣତଃ ୩ଟି ଅବସ୍ଥାରେ ବିଭକ୍ତ କରାଯାଏ — <mark class="imp">ଯୁବାବସ୍ଥା (Youthful stage), ପ୍ରୌଢ଼ାବସ୍ଥା (Mature stage) ଏବଂ ବାର୍ଦ୍ଧକ୍ୟାବସ୍ଥା (Old stage)</mark>।</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">କ୍ଷୟଜନିତ ଭୂ-ଆକୃତି (Erosional)</th>
+          <th style="width: 26%;">ବିଶେଷତ୍ୱ / ଉଦାହରଣ</th>
+          <th style="width: 24%;">ଅବକ୍ଷେପଣଜନିତ (Depositional)</th>
+          <th style="width: 26%;">ବିଶେଷତ୍ୱ / ଉଦାହରଣ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>V-ଆକୃତି ଉପତ୍ୟକା, ଗର୍ଜ୍ (Gorge) ଓ କ୍ୟାନିଅନ୍ (Canyon)</b></td>
+          <td>ପାର୍ବତ୍ୟ ଅଞ୍ଚଳରେ ଭୂଲମ୍ବ କ୍ଷୟ (Vertical erosion); Grand Canyon (Colorado River) ।</td>
+          <td><b>ପର୍ବତପଦ ପଙ୍କ (Alluvial Fan &amp; Cone)</b></td>
+          <td>ପର୍ବତରୁ ସମତଳକୁ ଓହ୍ଲାଇବା ସ୍ଥାନରେ ପଟୁ ଜମା ହୋଇ ପଙ୍ଖା ଆକୃତି ସୃଷ୍ଟି।</td>
+        </tr>
+        <tr>
+          <td><b>ଜଳପ୍ରପାତ (Waterfall) ଓ ପଟ୍‌ହୋଲ୍ (Pothole)</b></td>
+          <td>କଠିନ ଓ ନରମ ଶିଳାର ସ୍ତରରେ Waterfall; ନଦୀଶଯ୍ୟାରେ ଗୋଲାକାର ଗର୍ତ୍ତ = Pothole ।</td>
+          <td><b>ପ୍ଲାବନ ଭୂମି (Floodplain) ଓ ନଦୀବନ୍ଧ (Levee)</b></td>
+          <td>ବନ୍ୟା ସମୟରେ ନଦୀକୂଳରେ ଉର୍ବର ପଟୁ ଜମା ହୋଇ Floodplain ଓ କୂଳରେ ଉଚ୍ଚ ବନ୍ଧ = Levee ।</td>
+        </tr>
+        <tr>
+          <td><b>ନଦୀ ବଙ୍କା (Meander) ଓ ଗୋଖୁର ହ୍ରଦ (Ox-bow Lake)</b></td>
+          <td>ପ୍ରୌଢ଼ାବସ୍ଥାରେ ସର୍ପାକାର ଗତି; ବଙ୍କା ଅଂଶ ମୁଖ୍ୟ ନଦୀରୁ କଟିଗଲେ <mark class="vvimp">Ox-bow Lake</mark> ।</td>
+          <td><b>ବ-ଦ୍ୱୀପ (Delta)</b></td>
+          <td>ନଦୀ ସମୁଦ୍ରରେ ମିଶିବା ପୂର୍ବରୁ ତ୍ରିକୋଣାକାର ପଟୁ ଜମା (ଯଥା: ଗଙ୍ଗା-ବ୍ରହ୍ମପୁତ୍ର ବ-ଦ୍ୱୀପ / Sundarbans) ।</td>
+        </tr>
+        <tr>
+          <td><b>ପେନିପ୍ଲେନ୍ (Peneplain)</b></td>
+          <td>ବାର୍ଦ୍ଧକ୍ୟାବସ୍ଥାରେ କ୍ଷୟ ହୋଇ ସୃଷ୍ଟି ପ୍ରାୟ ସମତଳ ଭୂମି (ମୋନାଡନକ୍ / Monadnock ଅବଶିଷ୍ଟ ଟିଲା) ।</td>
+          <td><b>ପଏଣ୍ଟ ବାର୍ (Point Bar)</b></td>
+          <td>Meander ର ଭିତର ଅବତଳ (Concave) କୂଳରେ ଜମା ହେଉଥିବା ପଟୁ ବାଲି ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 4: WIND -->
+  <h2>୪. ପବନ ବା ବାୟୁ (Wind / Aeolian Landforms)</h2>
+
+  <p>ମରୁଭୂମି ଏବଂ ଶୁଷ୍କ/ଅର୍ଦ୍ଧ-ଶୁଷ୍କ ଅଞ୍ଚଳରେ <mark class="vvimp">ପବନ (Wind)</mark> କ୍ଷୟ, ପରିବହନ ଏବଂ ଅବକ୍ଷେପଣର ମୁଖ୍ୟ କାରକ ଅଟେ। ପବନ <mark class="imp">ସସ୍ପେନସନ୍ (Suspension), ସାଲ୍ଟେସନ୍ (Saltation — ଡେଇଁ ଡେଇଁ ଗତି) ଏବଂ ସର୍ଫେସ୍ କ୍ରିପ୍ (Surface creep)</mark> ମାଧ୍ୟମରେ କଣିକା ପରିବହନ କରେ।</p>
+
+  <ul>
+    <li><b>କ୍ଷୟଜନିତ ଭୂ-ଆକୃତି (Erosional):</b>
+      <ul>
+        <li><mark class="vvimp">ଛତୁ ଶିଳା (Mushroom Rock / Pedestal Rock):</mark> ଭୂପୃଷ୍ଠଠାରୁ ପ୍ରାୟ ୧–୨ ମିଟର ଉଚ୍ଚତା ପର୍ଯ୍ୟନ୍ତ ବାଲୁକା କଣିକା ଘର୍ଷଣ (Abrasion) ଅଧିକ ଥିବାରୁ ତଳ ଅଂଶ ସରୁ ଓ ଉପର ଅଂଶ ଓସାରିଆ ହୋଇ ଛତୁ ଭଳି ଦେଖାଯାଏ।</li>
+        <li><mark class="imp">ୟାର୍ଡାଙ୍ଗ (Yardang) ଓ ଜ୍ୟୁଗେନ୍ (Zeugen):</mark> କଠିନ ଓ ନରମ ଶିଳା ସମାନ୍ତରାଳ ବା ଭୂଲମ୍ବ ଭାବେ ଥିଲେ ପବନ କ୍ଷୟରୁ ସୃଷ୍ଟି ଲମ୍ବା ଶିରା।</li>
+        <li><mark class="imp">ଡିଫ୍ଲେସନ୍ ହୋଲ୍ (Deflation Hollow):</mark> ପବନ ଦ୍ୱାରା ବାଲି ଉଡ଼ିଯିବା ପରେ ସୃଷ୍ଟି ଖାଲୁଆ ଅଂଶ (ଓଆସିସ୍ / Oasis ସୃଷ୍ଟିରେ ସହାୟକ)।</li>
+      </ul>
+    </li>
+    <li><b>ଅବକ୍ଷେପଣଜନିତ ଭୂ-ଆକୃତି (Depositional):</b>
+      <ul>
+        <li><mark class="vvimp">ବାଲୁକା ସ୍ତୂପ (Sand Dunes):</mark> ବାରଖାନ (Barchan — ଅର୍ଦ୍ଧଚନ୍ଦ୍ରାକାର ବାଲି ସ୍ତୂପ), ସିଫ୍ / ଲଙ୍ଗିଚ୍ୟୁଡିନାଲ୍ ଡ୍ୟୁନ୍ (Seif / Longitudinal dunes — ପବନ ଦିଗ ସହିତ ସମାନ୍ତରାଳ) ।</li>
+        <li><mark class="vvimp">ଲୋଏସ୍ (Loess):</mark> ମରୁଭୂମିରୁ ପବନ ଦ୍ୱାରା ବହୁ ଦୂରକୁ ପରିବାହିତ ହୋଇ ଜମା ହୋଇଥିବା ଅତି ସୂକ୍ଷ୍ମ, ଉର୍ବର ହଳଦିଆ ମାଟି (ଯଥା: ଚୀନର Huang Ho / Loess Plateau) । <span class="badge">MOST ASKED</span></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 5: GLACIERS -->
+  <h2>୫. ହିମବାହ (Glaciers / Glacial Landforms)</h2>
+
+  <p>ପାର୍ବତ୍ୟ ଅଞ୍ଚଳ ଓ ଉଚ୍ଚ ଅକ୍ଷାଂଶରେ ଧୀରେ ଧୀରେ ତଳକୁ ଗତି କରୁଥିବା ବିଶାଳ ବରଫ ରାଶିକୁ <mark class="vvimp">ହିମବାହ (Glacier)</mark> କୁହାଯାଏ।</p>
+
+  <ul>
+    <li><b>କ୍ଷୟଜନିତ ଭୂ-ଆକୃତି (Erosional):</b>
+      <ul>
+        <li><mark class="vvimp">ସିର୍କ (Cirque / Corrie):</mark> ପର୍ବତର ଉପର ଭାଗରେ ହିମବାହ କ୍ଷୟ ଦ୍ୱାରା ସୃଷ୍ଟି ଆରାମ ଚୌକି ଭଳି ଗଭୀର ଗର୍ତ୍ତ (ଏଥିରେ ଜଳ ଜମିଲେ <mark class="imp">ଟାର୍ଣ୍ଣ ହ୍ରଦ / Tarn Lake</mark> ହୁଏ) ।</li>
+        <li><mark class="vvimp">ଆରେଟ୍ (Arete) ଓ ହର୍ଣ୍ଣ (Horn):</mark> ଦୁଇଟି Cirque ମଧ୍ୟରେ ଥିବା ତୀକ୍ଷ୍ଣ ଧାରକୁ <b>Arete</b> ଏବଂ ତିନି ବା ଅଧିକ Cirque ମିଶି ସୃଷ୍ଟି ଶିଖରକୁ <b>Horn</b> କୁହାଯାଏ (ଯଥା: Matterhorn) ।</li>
+        <li><mark class="vvimp">U-ଆକୃତି ଉପତ୍ୟକା (U-shaped Valley / Glacial Trough):</mark> ହିମବାହର ପାର୍ଶ୍ୱ ଓ ତଳ କ୍ଷୟ ଯୋଗୁଁ ସୃଷ୍ଟି ଚଉଡ଼ା ତଳ ଥିବା U-ଆକୃତିର ଉପତ୍ୟକା (ଏହାର ଶାଖା ଉପତ୍ୟକାକୁ <mark class="imp">ହାଙ୍ଗିଂ ଭ୍ୟାଲି / Hanging Valley</mark> କୁହାଯାଏ) ।</li>
+        <li><mark class="imp">ଫିଓର୍ଡ (Fjord):</mark> ସମୁଦ୍ର ଉପକୂଳରେ ବୁଡ଼ି ଯାଇଥିବା ଗଭୀର ହିମବାହ ଉପତ୍ୟକା (ଯଥା: ନରୱେ ଉପକୂଳ) ।</li>
+      </ul>
+    </li>
+    <li><b>ଅବକ୍ଷେପଣଜନିତ ଭୂ-ଆକୃତି (Depositional - Glacial Till / Moraines):</b>
+      <ul>
+        <li><mark class="vvimp">ମୋରେନ୍ (Moraine):</mark> ହିମବାହ ଦ୍ୱାରା ପରିବାହିତ ଶିଳା ଓ ମାଟିର ଜମା — <mark class="imp">Lateral Moraine (ପାର୍ଶ୍ୱ), Medial Moraine (ମଧ୍ୟ), Terminal Moraine (ଶେଷ/ଆଗ ଭାଗ), Ground Moraine (ତଳ)</mark> ।</li>
+        <li><mark class="imp">ଡ୍ରମଲିନ୍ (Drumlin):</mark> ଓଲଟା ଚାମଚ ବା ଅଣ୍ଡା ଆକୃତିର ହିମବାହଜ ଟିଲା ('Basket of eggs topography' — ଆୟର୍ଲାଣ୍ଡରେ ପ୍ରସିଦ୍ଧ) ।</li>
+        <li><mark class="imp">ଏସ୍କର୍ (Esker) ଓ ଆଉଟୱାଶ୍ ପ୍ଲେନ୍ (Outwash Plain):</mark> ବରଫ ତରଳିବା ଜଳରୁ ସୃଷ୍ଟି ସରୁ ସର୍ପାକାର ଶିରା (Esker) ଓ ବାଲି/ପଟୁ ସମତଳ ଭୂମି (Outwash Plain) ।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 6: SEA WAVES -->
+  <h2>୬. ସମୁଦ୍ର ତରଙ୍ଗ (Sea Waves / Coastal Landforms)</h2>
+
+  <p>ଉପକୂଳବର୍ତ୍ତୀ ଅଞ୍ଚଳରେ <mark class="vvimp">ସମୁଦ୍ର ତରଙ୍ଗ (Sea Waves)</mark> ହିଁ କ୍ଷୟ ଓ ଅବକ୍ଷେପଣର ମୁଖ୍ୟ କାରକ ଅଟେ। (ତରଙ୍ଗର ଉପର ଭାଗକୁ <mark class="fact">Crest</mark> ଏବଂ ତଳ ଭାଗକୁ <mark class="fact">Trough</mark> କୁହାଯାଏ; ସବୁଠାରୁ ଅଧିକ କ୍ଷୟ <mark class="imp">Hydraulic action ଓ Abrasion</mark> ଦ୍ୱାରା ହୁଏ) ।</p>
+
+  <ul>
+    <li><b>କ୍ଷୟଜନିତ ଭୂ-ଆକୃତି (Erosional):</b>
+      <ul>
+        <li><mark class="vvimp">ସାମୁଦ୍ରିକ କ୍ଲିଫ୍ (Sea Cliff) ଓ ୱେଭ୍-କଟ୍ ପ୍ଲାଟଫର୍ମ (Wave-cut Platform):</mark> ଉପକୂଳର ଖଡ଼ା ଶିଳା କାନ୍ଥକୁ <b>Sea Cliff</b> ଏବଂ ତା'ତଳକୁ ସୃଷ୍ଟି ସମତଳ ଶିଳା ମଞ୍ଚକୁ <b>Wave-cut Platform</b> କୁହାଯାଏ।</li>
+        <li><mark class="vvimp">ସାମୁଦ୍ରିକ ଗୁମ୍ଫା (Sea Cave) → ଆର୍ଚ୍ଚ (Sea Arch) → ଷ୍ଟାକ୍ (Sea Stack) → ଷ୍ଟମ୍ପ (Sea Stump):</mark> ଗୁମ୍ଫା ଆରପାରିକୁ ଭେଦ କଲେ <b>Arch</b>, ଛାତ ଭାଙ୍ଗିଗଲେ <b>Stack</b>, ଏବଂ ଆହୁରି କ୍ଷୟ ହେଲେ <b>Stump</b> ହୁଏ।</li>
+      </ul>
+    </li>
+    <li><b>ଅବକ୍ଷେପଣଜନିତ ଭୂ-ଆକୃତି (Depositional):</b>
+      <ul>
+        <li><mark class="vvimp">ସମୁଦ୍ର ବେଳାଭୂମି (Beach), ସ୍ପିଟ୍ (Spit), ବାର୍ (Bar) ଓ ଲାଗୁନ୍ (Lagoon):</mark> ବାଲି ଜମା ହୋଇ Beach ଓ Spit ସୃଷ୍ଟି ହୁଏ; ଉପକୂଳ ଓ ବାର୍ ମଧ୍ୟରେ ଅବରୋଧ ହୋଇ ଲୁଣି ହ୍ରଦ ସୃଷ୍ଟି ହେଲେ ତାହାକୁ <mark class="imp">Lagoon</mark> କୁହାଯାଏ (ଯଥା: ଓଡ଼ିଶାର <mark class="vvimp">ଚିଲିକା ହ୍ରଦ</mark>) । <span class="badge">ODISHA / EXAM IMP</span></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 7: KARST TOPOGRAPHY -->
+  <h2>୭. କାର୍ଷ୍ଟ ଭୂ-ଆକୃତି (Karst Topography)</h2>
+
+  <p><b>କାର୍ଷ୍ଟ ଭୂ-ଆକୃତି (Karst Topography) କ'ଣ?</b> ଯେଉଁ ଅଞ୍ଚଳରେ <mark class="vvimp">ଚୂନ ପଥର (Limestone), ଡୋଲୋମାଇଟ୍ (Dolomite) ବା ଜିପସମ୍ (Gypsum)</mark> ଭଳି ଦ୍ରବଣଶୀଳ ଶିଳା (Soluble rocks) ଥାଏ, ସେଠାରେ ଭୂତଳ ଜଳ (Ground water) ର <mark class="vvimp">ଦ୍ରବଣ (Solution) ଓ କାର୍ବୋନେସନ୍ (Carbonation)</mark> କ୍ରିୟା ଦ୍ୱାରା ସୃଷ୍ଟି ସ୍ୱତନ୍ତ୍ର ଭୂ-ଆକୃତିକୁ <b>କାର୍ଷ୍ଟ ଭୂ-ଆକୃତି</b> କୁହାଯାଏ। (ଆଡ୍ରିଆଟିକ୍ ସାଗର ନିକଟବର୍ତ୍ତୀ ୟୁଗୋସ୍ଲାଭିଆ/ବାଲକାନ୍‌ର <b>Karst Region</b> ନାମରୁ ଏହା ଆସିଛି) ।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): କାର୍ଷ୍ଟ ଭୂ-ଆକୃତିର ଭୂପୃଷ୍ଠ ଓ ଭୂଗର୍ଭ ଭୂ-ଆକୃତି</div>
+    <ul>
+      <li><b>ଭୂପୃଷ୍ଠ / କ୍ଷୟଜନିତ ଭୂ-ଆକୃତି:</b>
+        <ul>
+          <li><mark class="vvimp">ସିଙ୍କ୍‌ହୋଲ୍ (Sinkhole / Swallow Hole):</mark> ଚୂନ ପଥର ତରଳି ଭୂପୃଷ୍ଠରେ ସୃଷ୍ଟି ଫନେଲ୍ (Funnel) ଆକୃତିର ଗର୍ତ୍ତ। (ବଡ଼ ଗର୍ତ୍ତକୁ <mark class="imp">Dolines</mark> ଏବଂ ଏକାଧିକ Dolines ମିଶିଲେ <mark class="imp">Uvala</mark> ଓ ବିଶାଳ ସମତଳ ଗର୍ତ୍ତକୁ <mark class="imp">Polje</mark> କୁହାଯାଏ) ।</li>
+          <li><mark class="imp">ଲାପିସ୍ (Lapies / Karren):</mark> ଚୂନ ପଥର ପୃଷ୍ଠରେ ଦ୍ରବଣ କ୍ରିୟା ଯୋଗୁଁ ସୃଷ୍ଟି ସରୁ ଖାଲ ଓ ତୀକ୍ଷ୍ଣ ଶିରା।</li>
+        </ul>
+      </li>
+      <li><b>ଭୂଗର୍ଭ / ଅବକ୍ଷେପଣଜନିତ ଭୂ-ଆକୃତି (Guମ୍ଫା ଭିତରେ — Dripstones / Speleothems):</b>
+        <ul>
+          <li><mark class="vvimp">ଷ୍ଟାଲାକ୍ଟାଇଟ୍ (Stalactites):</mark> ଗୁମ୍ଫାର <mark class="imp">ଛାତରୁ (Ceiling ରୁ)</mark> ଝୁଲିଥିବା ଚୂନ (Calcium carbonate) ସ୍ତମ୍ଭ (ମନେରଖନ୍ତୁ: <b>T</b> = <b>T</b>op / Ceiling) ।</li>
+          <li><mark class="vvimp">ଷ୍ଟାଲାଗମାଇଟ୍ (Stalagmites):</mark> ଗୁମ୍ଫାର <mark class="imp">ତଳୁ (Floor ରୁ)</mark> ଉପରକୁ ବଢ଼ୁଥିବା ମୋଟା ସ୍ତମ୍ଭ (ମନେରଖନ୍ତୁ: <b>G</b> = <b>G</b>round / Floor) ।</li>
+          <li><mark class="imp">ସ୍ତମ୍ଭ (Cave Pillars):</mark> Stalactite ଓ Stalagmite ପରସ୍ପର ସହିତ ଯୋଡ଼ି ହୋଇଗଲେ ସୃଷ୍ଟି ହୁଏ।</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 8: ONE-LINERS -->
+  <h2>୮. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ୩୫ଟି ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ One-Liner ପ୍ରଶ୍ନୋତ୍ତର</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. 'Gradation' (ସମତଳୀକରଣ) ପ୍ରକ୍ରିୟାରେ କେଉଁ ଦୁଇଟି କାର୍ଯ୍ୟ ହୁଏ?</div><div class="qa-a">ଉତ୍ତର: ଉଚ୍ଚ ସ୍ଥାନର <mark class="imp">କ୍ଷୟ (Degradation)</mark> ଏବଂ ନିମ୍ନ ସ୍ଥାନର <mark class="imp">ପୂରଣ ବା ଜମା (Aggradation)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. ପିଆଜର ଚୋପା ଛାଡ଼ିବା ଭଳି ଶିଳାର ଉପର ସ୍ତର ଖସିବା ପ୍ରକ୍ରିୟାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଏକ୍ସଫୋଲିଏସନ୍ (Exfoliation)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. କେବଳ ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି (Gravity) ପ୍ରଭାବରେ ମାଟି ଓ ଶିଳା ଢାଲ ତଳକୁ ଖସିବା ପ୍ରକ୍ରିୟାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ମାସ୍ ୱେଷ୍ଟିଂ (Mass Wasting / Mass Movement)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ନଦୀର ପ୍ରୌଢ଼ାବସ୍ଥାରେ ସୃଷ୍ଟି ହେଉଥିବା ବଙ୍କା ରାସ୍ତା କଟିଗଲେ କେଉଁ ହ୍ରଦ ସୃଷ୍ଟି ହୁଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଗୋଖୁର ହ୍ରଦ (Ox-bow Lake)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ମରୁଭୂମିରେ ପବନ ଦ୍ୱାରା ପରିବାହିତ ହୋଇ ଜମା ହେଉଥିବା ସୂକ୍ଷ୍ମ ଉର୍ବର ମାଟିକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଲୋଏସ୍ (Loess)</mark> (ଏବଂ ଅର୍ଦ୍ଧଚନ୍ଦ୍ରାକାର ବାଲି ସ୍ତୂପକୁ <mark class="imp">Barchan</mark> କୁହାଯାଏ) ।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. ହିମବାହ କ୍ଷୟରୁ ସୃଷ୍ଟି ଆରାମ ଚୌକି ଭଳି ଗର୍ତ୍ତକୁ କ'ଣ କୁହାଯାଏ ଏବଂ ଏଥିରେ ଜଳ ଜମିଲେ କ'ଣ ହୁଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସିର୍କ (Cirque)</mark>; ଜଳ ଜମିଲେ <mark class="imp">ଟାର୍ଣ୍ଣ ହ୍ରଦ (Tarn Lake)</mark> ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. ହିମବାହ ଦ୍ୱାରା ଜମା ହୋଇଥିବା ଟିଲାକୁ କ'ଣ କୁହାଯାଏ ଏବଂ 'Basket of eggs topography' କାହାକୁ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଡ୍ରମଲିନ୍ (Drumlin)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. ସମୁଦ୍ର ତରଙ୍ଗ କ୍ଷୟରୁ ସୃଷ୍ଟି କ୍ରମିକ ରୂପଗୁଡ଼ିକ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: <mark class="imp">Sea Cave → Sea Arch → Sea Stack → Sea Stump</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୯. କାର୍ଷ୍ଟ ଭୂ-ଆକୃତି (Karst Topography) ମୁଖ୍ୟତଃ କେଉଁ ଶିଳା ଅଞ୍ଚଳରେ ଦେଖାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଚୂନ ପଥର (Limestone) ଏବଂ ଡୋଲୋମାଇଟ୍ (Dolomite)</mark> ଅଞ୍ଚଳରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୦. ଗୁମ୍ଫାର ଛାତରୁ ଝୁଲିଥିବା ଓ ତଳୁ ଉପରକୁ ବଢ଼ୁଥିବା ଚୂନ ସ୍ତମ୍ଭକୁ ଯଥାକ୍ରମେ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: ଛାତରୁ ଝୁଲିଥିବା - <mark class="vvimp">ଷ୍ଟାଲାକ୍ଟାଇଟ୍ (Stalactites)</mark>; ତଳୁ ଉପରକୁ - <mark class="vvimp">ଷ୍ଟାଲାଗମାଇଟ୍ (Stalagmites)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>

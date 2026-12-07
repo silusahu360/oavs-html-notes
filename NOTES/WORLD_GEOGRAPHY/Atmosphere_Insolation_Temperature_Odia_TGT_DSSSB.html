@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ବାୟୁମଣ୍ଡଳ, ଇନସୋଲେସନ୍ ଓ ତାପମାତ୍ରା (Atmosphere, Insolation &amp; Temperature) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): ବାୟୁମଣ୍ଡଳ, ଇନସୋଲେସନ୍ ଓ ତାପମାତ୍ରା</h1>
+    <p>Atmosphere (Composition &amp; Structure), Weather &amp; Climate, Insolation, Heat Budget &amp; Temperature | NCERT Class 6–12 + TGT / DSSSB</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ପ୍ରତିଶତ / ମାନ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: ATMOSPHERE COMPOSITION & STRUCTURE -->
+  <h2>୧. ବାୟୁମଣ୍ଡଳର ଗଠନ ଓ ସ୍ତର (Atmosphere: Composition &amp; Structure)</h2>
+
+  <p>ପୃଥିବୀକୁ ଚାରିପଟୁ ଘେରି ରହିଥିବା ଗ୍ୟାସୀୟ ଆବରଣକୁ <mark class="imp">ବାୟୁମଣ୍ଡଳ (Atmosphere)</mark> କୁହାଯାଏ। ଏହା ପୃଥିବୀର ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି ଯୋଗୁଁ ପୃଥିବୀ ସହିତ ବାନ୍ଧି ହୋଇ ରହିଛି।</p>
+
+  <h3>କ. ବାୟୁମଣ୍ଡଳର ଗଠନ (Composition of Atmosphere)</h3>
+  <ul>
+    <li><b>ମୁଖ୍ୟ ଗ୍ୟାସ୍ (Permanent / Major Gases in Dry Air):</b> <mark class="vvimp">ଯବକ୍ଷାରଜାନ (Nitrogen - 78.08% / 78%)</mark>, <mark class="vvimp">ଅମ୍ଳଜାନ (Oxygen - 20.95% / 21%)</mark>, <mark class="imp">ଆର୍ଗନ୍ (Argon - 0.93%)</mark>, <mark class="vvimp">ଅଙ୍ଗାରକାମ୍ଳ (Carbon Dioxide - 0.03% / 0.036%)</mark>, ଏବଂ ଅତି କମ୍ ପରିମାଣରେ ନିଅନ୍, ହିଲିୟମ୍, ମିଥେନ୍, ଓଜୋନ୍ ଓ ହାଇଡ୍ରୋଜେନ୍।</li>
+    <li><b>CO₂ ର ଭୂମିକା:</b> ଏହା ସୌର ବିକିରଣ ପାଇଁ ପାରଦର୍ଶୀ (Transparent to incoming solar radiation) କିନ୍ତୁ ଭୂପୃଷ୍ଠରୁ ବିକିରିତ ଦୀର୍ଘ ତରଙ୍ଗ (Terrestrial radiation) କୁ ଶୋଷଣ କରି <mark class="vvimp">ସବୁଜ କୋଠରୀ ପ୍ରଭାବ (Greenhouse Effect)</mark> ଦ୍ୱାରା ପୃଥିବୀକୁ ଉଷ୍ମ ରଖେ। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଜଳୀୟବାଷ୍ପ (Water Vapour):</b> ଉଚ୍ଚତା ବଢ଼ିବା ସହିତ ଏହା କମେ; ବିଷୁବ ରେଖାରେ <mark class="fact">4%</mark> ପର୍ଯ୍ୟନ୍ତ ଏବଂ ମେରୁ/ମରୁଭୂମିରେ <mark class="fact">1% ରୁ କମ୍</mark> ଥାଏ। ଏହା ମେଘ, ବର୍ଷା ଓ ତୁଷାରପାତ ସୃଷ୍ଟି କରେ ଏବଂ ବାୟୁମଣ୍ଡଳ ପାଇଁ 'କମ୍ବଳ' (Blanket) ଭଳି କାମ କରେ।</li>
+    <li><b>ଧୂଳିକଣା (Dust Particles):</b> ସମୁଦ୍ର ଲୁଣ, ଧୂଆଁ, ପାଉଁଶ, ଉଲ୍କା ଧୂଳି ଇତ୍ୟାଦି। ଏଗୁଡ଼ିକ <mark class="vvimp">ଆର୍ଦ୍ରତା-ଗ୍ରାହୀ ନ୍ୟୁକ୍ଲିୟସ୍ (Hygroscopic Nuclei)</mark> ଭାବରେ କାମ କରି ମେଘ ଗଠନରେ ସାହାଯ୍ୟ କରନ୍ତି ଏବଂ ଆକାଶର ନୀଳ ରଙ୍ଗ, ସୂର୍ଯ୍ୟୋଦୟ ଓ ସୂର୍ଯ୍ୟାସ୍ତର ଲାଲ ରଙ୍ଗ ପାଇଁ ଦାୟୀ।</li>
+    <li><b>ହୋମୋସ୍ଫିୟର ଓ ହେଟେରୋସ୍ଫିୟର:</b> ଭୂପୃଷ୍ଠରୁ ପ୍ରାୟ <mark class="fact">୮୦–୯୦ କି.ମି.</mark> ପର୍ଯ୍ୟନ୍ତ ଗ୍ୟାସ୍‌ଗୁଡ଼ିକର ଅନୁପାତ ପ୍ରାୟ ସମାନ ଥାଏ (<mark class="imp">Homosphere</mark>); ତା'ଉପରକୁ ଗ୍ୟାସ୍‌ଗୁଡ଼ିକ ସ୍ତର ଅନୁଯାୟୀ ଅଲଗା ହୋଇଯାଆନ୍ତି (<mark class="imp">Heterosphere</mark>)।</li>
+  </ul>
+
+  <h3>ଖ. ବାୟୁମଣ୍ଡଳର ୫ଟି ସ୍ତର (Structure of Atmosphere - NCERT Class 11)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ସ୍ତର (Layer)</th>
+          <th style="width: 22%;">ଉଚ୍ଚତା (Altitude)</th>
+          <th style="width: 54%;">ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ ଓ ତାପମାତ୍ରା ଧାରା</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. କ୍ଷୋଭମଣ୍ଡଳ (Troposphere)</b></td>
+          <td><mark class="fact">0 ରୁ 8–18 km</mark><br>(ହାରାହାରି ~13 km)</td>
+          <td>ସର୍ବନିମ୍ନ ସ୍ତର; ବାୟୁମଣ୍ଡଳ ବସ୍ତୁତ୍ୱର <mark class="fact">~75%</mark>। ସମସ୍ତ <mark class="vvimp">ପାଣିପାଗ ଘଟଣା (Weather phenomena)</mark> ଏଠାରେ ଘଟେ। ଉଚ୍ଚତା ବଢ଼ିଲେ ତାପମାତ୍ରା କମେ (<mark class="imp">Normal Lapse Rate: 6.5°C/km</mark>)। ସୀମା: <mark class="imp">Tropopause</mark>। <span class="badge">OAVS PYQ</span></td>
+        </tr>
+        <tr>
+          <td><b>୨. ସମତାପ ମଣ୍ଡଳ (Stratosphere)</b></td>
+          <td><mark class="fact">Tropopause ରୁ 50 km</mark></td>
+          <td><mark class="vvimp">ଓଜୋନ୍ ସ୍ତର (Ozone Layer - 15–35 km)</mark> ଏଠାରେ ଥାଏ, ଯାହା UV ରଶ୍ମି ଶୋଷଣ କରେ ଓ ତାପମାତ୍ରା ବଢ଼ାଏ। ମେଘ/ଝଡ଼ ନଥିବାରୁ <mark class="imp">ଜେଟ୍ ବିମାନ ଚଳାଚଳ</mark> ପାଇଁ ଉପଯୁକ୍ତ। ସୀମା: <mark class="imp">Stratopause</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ମଧ୍ୟମଣ୍ଡଳ (Mesosphere)</b></td>
+          <td><mark class="fact">50 ରୁ 80 km</mark></td>
+          <td>ଉଚ୍ଚତା ବଢ଼ିଲେ ତାପମାତ୍ରା ପୁଣି କମେ ଏବଂ <mark class="vvimp">-100°C</mark> ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚେ (<mark class="imp">ସବୁଠାରୁ ଥଣ୍ଡା ସ୍ତର</mark>)। ଉଲ୍କାପିଣ୍ଡ (Meteors) ଏଠାରେ ଜଳିଯାଆନ୍ତି। ସୀମା: <mark class="imp">Mesopause</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ତାପମଣ୍ଡଳ / ଆୟନମଣ୍ଡଳ (Thermosphere / Ionosphere)</b></td>
+          <td><mark class="fact">80 ରୁ 400 km</mark></td>
+          <td>ଆୟନ୍ (Ions) ଥିବାରୁ <mark class="vvimp">ରେଡିଓ ତରଙ୍ଗ (Radio waves)</mark> ପ୍ରତିଫଳିତ ହୁଏ। ଉଚ୍ଚତା ସହିତ ତାପମାତ୍ରା ବଢ଼େ।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ବହିର୍ମଣ୍ଡଳ (Exosphere)</b></td>
+          <td><mark class="fact">400 km ରୁ ଊର୍ଦ୍ଧ୍ୱ</mark></td>
+          <td>ସର୍ବୋଚ୍ଚ ସ୍ତର; ହାଇଡ୍ରୋଜେନ୍ ଓ ହିଲିୟମ୍ ଭଳି ହାଲୁକା ଗ୍ୟାସ୍ ମହାକାଶରେ ବିଲୀନ ହୁଅନ୍ତି।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 2: WEATHER AND CLIMATE -->
+  <h2>୨. ପାଣିପାଗ ଏବଂ ଜଳବାୟୁ (Elements of Weather and Climate)</h2>
+
+  <ul>
+    <li><b>ପାଣିପାଗ (Weather):</b> କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସ୍ଥାନର <mark class="vvimp">ସ୍ୱଳ୍ପକାଳୀନ / ଦୈନନ୍ଦିନ (Short-term / Day-to-day)</mark> ବାୟୁମଣ୍ଡଳୀୟ ଅବସ୍ଥାକୁ ପାଣିପାଗ କୁହାଯାଏ (ଯଥା: ଆଜି ସକାଳେ ଖରା ଓ ଅପରାହ୍ଣରେ ବର୍ଷା)।</li>
+    <li><b>ଜଳବାୟୁ (Climate):</b> କୌଣସି ବିଶାଳ ଅଞ୍ଚଳର <mark class="vvimp">ଦୀର୍ଘକାଳୀନ (Long-term — ସାଧାରଣତଃ ୩୦ ବର୍ଷରୁ ଅଧିକ ସମୟ)</mark> ହାରାହାରି ପାଣିପାଗ ଅବସ୍ଥାର ସମଷ୍ଟିକୁ ଜଳବାୟୁ କୁହାଯାଏ।</li>
+    <li><b>ମୁଖ୍ୟ ଉପାଦାନ (Elements of Weather &amp; Climate):</b> <mark class="imp">ତାପମାତ୍ରା (Temperature), ବାୟୁଚାପ (Atmospheric Pressure), ପବନ (Winds), ଆର୍ଦ୍ରତା (Humidity), ମେଘାଚ୍ଛନ୍ନତା (Cloudiness) ଏବଂ ବୃଷ୍ଟିପାତ (Precipitation)</mark>।</li>
+  </ul>
+
+  <!-- SECTION 3: INSOLATION & HEAT BUDGET -->
+  <h2>୩. ଇନସୋଲେସନ୍ ଏବଂ ତାପ ବଜେଟ୍ (Insolation &amp; Heat Budget)</h2>
+
+  <p><b>ଇନସୋଲେସନ୍ (Insolation - Incoming Solar Radiation):</b> ସୂର୍ଯ୍ୟରୁ ପୃଥିବୀ ପୃଷ୍ଠକୁ ଆସୁଥିବା <mark class="vvimp">କ୍ଷୁଦ୍ର ତରଙ୍ଗ (Short-wave electromagnetic radiation)</mark> ସୌର ଶକ୍ତିକୁ ଇନସୋଲେସନ୍ କୁହାଯାଏ। ପୃଥିବୀ ସୂର୍ଯ୍ୟ ଶକ୍ତିର ମାତ୍ର <mark class="fact">ପ୍ରାୟ ୨ ବିଲିୟନ ଭାଗରୁ ୧ ଭାଗ (1 in 2 billion parts)</mark> ପାଏ।</p>
+
+  <ul>
+    <li><b>ଇନସୋଲେସନ୍‌କୁ ପ୍ରଭାବିତ କରୁଥିବା କାରକ:</b> (i) ପୃଥିବୀର ଅକ୍ଷୀୟ ଢାଲୁପଣ ଓ ଆବର୍ତ୍ତନ, (ii) ସୂର୍ଯ୍ୟ କିରଣର ପତନ କୋଣ (Angle of incidence — ଭୂଲମ୍ବ କିରଣ ଅଧିକ ଉତ୍ତାପ ଦିଏ, ଢଳିଆ କିରଣ କମ୍), (iii) ଦିନର ଅବଧି (Duration of day), (iv) ବାୟୁମଣ୍ଡଳର ପାରଦର୍ଶିତା (ମେଘ ଓ ଧୂଳି କମ୍ ଥିଲେ ଅଧିକ ଇନସୋଲେସନ୍ ପହଞ୍ଚେ), (v) ସ୍ଥଳ ଓ ଜଳର ବଣ୍ଟନ।</li>
+    <li><b>ଅନୁସୂର୍ଯ୍ୟ ଓ ଅପସୂର୍ଯ୍ୟ (Perihelion &amp; Aphelion):</b> ଜାନୁଆରୀ ୩ ରେ ପୃଥିବୀ ସୂର୍ଯ୍ୟର ନିକଟତମ (<mark class="fact">Perihelion</mark>) ଓ ଜୁଲାଇ ୪ ରେ ଦୂରତମ (<mark class="fact">Aphelion</mark>) ହୁଏ।</li>
+  </ul>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ପୃଥିବୀର ତାପ ବଜେଟ୍ (Heat Budget of the Earth - 100 Units)</div>
+    <p>ଧରନ୍ତୁ ବାୟୁମଣ୍ଡଳର ଉପରି ଭାଗରେ <mark class="fact">୧୦୦ ୟୁନିଟ୍ (100%)</mark> ସୌର ବିକିରଣ ପହଞ୍ଚିଲା — ତାହା କିପରି ସନ୍ତୁଳିତ ହୁଏ:</p>
+    <ul>
+      <li><b>୩୫ ୟୁନିଟ୍ ମହାକାଶକୁ ଫେରିଯାଏ (Reflected back to space — <mark class="vvimp">Earth's Albedo = 35%</mark>):</b> ମେଘ ଶୀର୍ଷରୁ <mark class="fact">27 units</mark>, ଭୂପୃଷ୍ଠରୁ <mark class="fact">2 units</mark> (ତୁଷାର/ବରଫ ଇତ୍ୟାଦି) ଏବଂ ବାୟୁମଣ୍ଡଳରୁ <mark class="fact">6 units</mark> ପ୍ରତିଫଳିତ ହୁଏ।</li>
+      <li><b>୬୫ ୟୁନିଟ୍ ପୃଥିବୀ ଓ ବାୟୁମଣ୍ଡଳ ଦ୍ୱାରା ଶୋଷିତ ହୁଏ (Absorbed):</b> ବାୟୁମଣ୍ଡଳ <mark class="fact">14 units</mark> ଏବଂ ଭୂପୃଷ୍ଠ <mark class="fact">51 units</mark> ଶୋଷଣ କରେ।</li>
+      <li><b>ପୁନର୍ବାର ବିକିରଣ (Terrestrial Radiation):</b> ଭୂପୃଷ୍ଠ ଶୋଷିଥିବା 51 ୟୁନିଟ୍‌କୁ <mark class="vvimp">ଦୀର୍ଘ ତରଙ୍ଗ (Long-wave radiation)</mark> ଆକାରରେ ଫେରାଏ (17 ୟୁନିଟ୍ ସିଧା ମହାକାଶକୁ ଓ 34 ୟୁନିଟ୍ ବାୟୁମଣ୍ଡଳକୁ ଯାଏ)। ବାୟୁମଣ୍ଡଳ ନିଜର 14 + ଭୂପୃଷ୍ଠର 34 = ମୋଟ 48 ୟୁନିଟ୍ ମହାକାଶକୁ ବିକିରଣ କରେ। ଏହିପରି <b>17 + 48 = 65 ୟୁନିଟ୍</b> ବାହାରକୁ ଯାଇ ତାପ ସନ୍ତୁଳନ (Heat Budget) ରକ୍ଷା ହୁଏ। <span class="badge">NCERT CLASS 11 IMP</span></li>
+    </ul>
+  </div>
+
+  <!-- SECTION 4: HEATING & COOLING OF ATMOSPHERE -->
+  <h2>୪. ବାୟୁମଣ୍ଡଳର ଉତ୍ତପ୍ତ ଓ ଶୀତଳ ହେବାର ପ୍ରକ୍ରିୟା (Heating &amp; Cooling of Atmosphere)</h2>
+
+  <p>ସୂର୍ଯ୍ୟର କିରଣ ବାୟୁମଣ୍ଡଳକୁ ସିଧାସଳଖ ବେଶି ଉତ୍ତପ୍ତ କରେ ନାହିଁ; ପ୍ରଥମେ ଭୂପୃଷ୍ଠ ଉତ୍ତପ୍ତ ହୁଏ ଏବଂ ତା'ପରେ ନିମ୍ନଲିଖିତ ପ୍ରକ୍ରିୟାରେ ବାୟୁମଣ୍ଡଳ ଉତ୍ତପ୍ତ ହୁଏ:</p>
+
+  <ol>
+    <li><b>ଭୂ-ବିକିରଣ (Terrestrial Radiation):</b> ଭୂପୃଷ୍ଠ ସୌର ଶକ୍ତି ଶୋଷି <mark class="vvimp">ଦୀର୍ଘ ତରଙ୍ଗ (Long-wave radiation)</mark> ଆକାରରେ ତାପ ଛାଡ଼େ, ଯାହାକୁ ବାୟୁମଣ୍ଡଳର ଗ୍ୟାସ୍ (ବିଶେଷକରି CO₂ ଓ ଜଳୀୟବାଷ୍ପ) ଶୋଷି ବାୟୁମଣ୍ଡଳକୁ ତଳୁ ଉପରକୁ ଉତ୍ତପ୍ତ କରେ। <span class="badge">MOST ASKED</span></li>
+    <li><b>ପରିବାହୀତା (Conduction):</b> ପରସ୍ପର ସଂସ୍ପର୍ଶରେ ଥିବା ଦୁଇଟି ଭିନ୍ନ ତାପମାତ୍ରାର ବସ୍ତୁ ମଧ୍ୟରେ <mark class="imp">ସିଧାସଳଖ ସ୍ପର୍ଶ (Direct contact)</mark> ଦ୍ୱାରା ତାପ ପ୍ରବାହ (ଉତ୍ତପ୍ତ ଭୂପୃଷ୍ଠରୁ ତା'ସଂସ୍ପର୍ଶରେ ଥିବା ବାୟୁ ସ୍ତରକୁ ତାପ ଯାଏ; ଏହା କେବଳ ନିମ୍ନ ବାୟୁମଣ୍ଡଳକୁ ଉତ୍ତପ୍ତ କରେ)।</li>
+    <li><b>ପରିବହନ (Convection):</b> ବାୟୁ ଉତ୍ତପ୍ତ ହୋଇ ହାଲୁକା ହେଲେ <mark class="vvimp">ଭୂଲମ୍ବ / ଉପରକୁ (Vertically upward)</mark> ଉଠେ ଏବଂ ଉପର ଥଣ୍ଡା ବାୟୁ ତଳକୁ ଆସେ — ଏହି ଭୂଲମ୍ବ ତାପ ସଞ୍ଚାଳନକୁ Convection କୁହାଯାଏ (ଏହା ମୁଖ୍ୟତଃ Troposphere ରେ ହୁଏ)।</li>
+    <li><b>ଆଡଭେକ୍ସନ୍ (Advection):</b> ବାୟୁର <mark class="vvimp">ଅନୁଭୂମିକ (Horizontal)</mark> ଗତି ଦ୍ୱାରା ତାପର ସ୍ଥାନାନ୍ତରକୁ Advection କୁହାଯାଏ। ମଧ୍ୟ ଅକ୍ଷାଂଶରେ ଦୈନନ୍ଦିନ ପାଣିପାଗ ପରିବର୍ତ୍ତନରେ ଏହାର ବଡ଼ ଭୂମିକା ଥାଏ; ଭାରତରେ ଗ୍ରୀଷ୍ମରେ ବହୁଥିବା <mark class="imp">'ଲୁ' (Loo)</mark> ପବନ ଏକ Advection ଉଦାହରଣ। <span class="badge">EXAM IMP</span></li>
+  </ol>
+
+  <!-- SECTION 5: TEMPERATURE & ITS DISTRIBUTION -->
+  <h2>୫. ତାପମାତ୍ରା: ନିୟନ୍ତ୍ରକ କାରକ ଓ ଭୂସମାନ୍ତର / ଭୂଲମ୍ବ ବଣ୍ଟନ</h2>
+
+  <h3>କ. ତାପମାତ୍ରାକୁ ନିୟନ୍ତ୍ରଣ କରୁଥିବା କାରକ (Factors Controlling Temperature)</h3>
+  <ul>
+    <li><b>ଅକ୍ଷାଂଶ (Latitude):</b> ବିଷୁବ ରେଖାରୁ ମେରୁ ଆଡ଼କୁ ଗଲେ ସୂର୍ଯ୍ୟ କିରଣ ଢଳିଆ ପଡ଼େ ଓ ତାପମାତ୍ରା କମେ।</li>
+    <li><b>ଉଚ୍ଚତା (Altitude):</b> ଭୂପୃଷ୍ଠରୁ ଉପରକୁ ଗଲେ ତାପମାତ୍ରା କମେ (<mark class="fact">Normal Lapse Rate: ପ୍ରତି 1 km ରେ ପ୍ରାୟ 6.5°C</mark>)। ତେଣୁ ସମାନ ଅକ୍ଷାଂଶରେ ଥିଲେ ମଧ୍ୟ ପାର୍ବତ୍ୟ ସ୍ଥାନ (ଯଥା: ଶିମଲା) ସମତଳ ସ୍ଥାନ (ଯଥା: ଚଣ୍ଡିଗଡ଼) ଅପେକ୍ଷା ଥଣ୍ଡା ରହେ।</li>
+    <li><b>ସମୁଦ୍ରଠାରୁ ଦୂରତା ଓ ସମୁଦ୍ର ସ୍ରୋତ:</b> ସମୁଦ୍ର ଜଳ ଧୀରେ ଗରମ ଓ ଧୀରେ ଥଣ୍ଡା ହୁଏ (Moderate climate); <mark class="imp">ଉଷ୍ଣ ସମୁଦ୍ର ସ୍ରୋତ (Warm currents — ଯଥା: Gulf Stream)</mark> ଉପକୂଳକୁ ଉଷ୍ମ କରେ ଏବଂ <mark class="imp">ଶୀତଳ ସ୍ରୋତ (Cold currents — ଯଥା: Labrador, Peru)</mark> ଉପକୂଳକୁ ଥଣ୍ଡା କରେ।</li>
+    <li><b>ବାୟୁ ରାଶି, ପବନ ଓ ମେଘ/ବନସ୍ପତି:</b> ଉଷ୍ଣ ପବନ ତାପମାତ୍ରା ବଢ଼ାଏ; ଘନ ମେଘ ଓ ବନସ୍ପତି ତାପମାତ୍ରା ସନ୍ତୁଳନ ରଖନ୍ତି।</li>
+  </ul>
+
+  <h3>ଖ. ତାପମାତ୍ରାର ବଣ୍ଟନ (Horizontal &amp; Vertical Distribution)</h3>
+  <ul>
+    <li><b>ଭୂସମାନ୍ତର ବଣ୍ଟନ (Horizontal Distribution):</b> ବିଶ୍ୱ ମାନଚିତ୍ରରେ ସମାନ ତାପମାତ୍ରା ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା କାଳ୍ପନିକ ରେଖାକୁ <mark class="vvimp">ସମତାପ ରେଖା (Isotherms)</mark> କୁହାଯାଏ। ଜାନୁଆରୀ (ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧରେ ଶୀତ, ସ୍ଥଳଭାଗ ଅଧିକ ଥଣ୍ଡା) ଓ ଜୁଲାଇ (ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧରେ ଗ୍ରୀଷ୍ମ, ସ୍ଥଳଭାଗ ଅଧିକ ଗରମ) ରେ Isotherm ରେଖା ସ୍ଥଳ ଓ ଜଳଭାଗ ଅନୁଯାୟୀ ବଙ୍କା ହୁଏ।</li>
+    <li><b>ଭୂଲମ୍ବ ବଣ୍ଟନ ଓ ତାପମାତ୍ରା ବିପର୍ଯ୍ୟୟ (Vertical Distribution &amp; Inversion of Temperature):</b> ସାଧାରଣତଃ ଉଚ୍ଚତା ବଢ଼ିଲେ ତାପମାତ୍ରା କମେ, କିନ୍ତୁ କେତେକ ବିଶେଷ ପରିସ୍ଥିତିରେ ଉଚ୍ଚତା ବଢ଼ିବା ସହିତ <mark class="vvimp">ତାପମାତ୍ରା କମିବା ବଦଳରେ ବଢ଼ିଗଲେ (Temperature increases with altitude)</mark>, ତାହାକୁ <mark class="vvimp">ତାପମାତ୍ରା ବିପର୍ଯ୍ୟୟ (Inversion of Temperature)</mark> କୁହାଯାଏ (ଯଥା: ଦୀର୍ଘ ଶୀତ ରାତି, ନିର୍ମଳ ଆକାଶ ଓ ଶାନ୍ତ ପବନରେ; ପାର୍ବତ୍ୟ ଉପତ୍ୟକାରେ ଥଣ୍ଡା ବାୟୁ ତଳକୁ ଖସିବା ଯୋଗୁଁ)। <span class="badge">MOST ASKED</span></li>
+  </ul>
+
+  <!-- SECTION 6: ONE-LINERS -->
+  <h2>୬. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ୩୦ଟି ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ One-Liner ପ୍ରଶ୍ନୋତ୍ତର</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରରେ ସମସ୍ତ ପାଣିପାଗ ଘଟଣା (Weather phenomena) ଘଟେ ଏବଂ Normal Lapse Rate କେତେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">କ୍ଷୋଭମଣ୍ଡଳ (Troposphere)</mark>; Normal Lapse Rate ହେଉଛି <mark class="fact">ପ୍ରତି 1 km ରେ ପ୍ରାୟ 6.5°C</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. ଓଜୋନ୍ ସ୍ତର (Ozone Layer) କେଉଁ ସ୍ତରରେ ଥାଏ ଏବଂ ଏହା କେଉଁ ରଶ୍ମିକୁ ଶୋଷଣ କରେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସମତାପ ମଣ୍ଡଳ (Stratosphere)</mark>; ଏହା ସୂର୍ଯ୍ୟର କ୍ଷତିକାରକ <mark class="imp">ଅତିବାଇଗଣୀ ରଶ୍ମି (UV rays)</mark> କୁ ଶୋଷଣ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. ପୃଥିବୀର ଆଲବେଡୋ (Earth's Albedo) କେତେ ପ୍ରତିଶତ ଅଟେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୩୫% (35 units out of 100)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ବାୟୁମଣ୍ଡଳ ମୁଖ୍ୟତଃ କେଉଁ ବିକିରଣ ଦ୍ୱାରା ଉତ୍ତପ୍ତ ହୁଏ — ସୌର ବିକିରଣ ନା ଭୂ-ବିକିରଣ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭୂ-ବିକିରଣ (Terrestrial Radiation — ଦୀର୍ଘ ତରଙ୍ଗ / Long-wave radiation)</mark> ଦ୍ୱାରା।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ବାୟୁର ଭୂଲମ୍ବ (Vertical) ଓ ଅନୁଭୂମିକ (Horizontal) ତାପ ସଞ୍ଚାଳନକୁ ଯଥାକ୍ରମେ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: ଭୂଲମ୍ବ - <mark class="vvimp">Convection</mark>; ଅନୁଭୂମିକ - <mark class="vvimp">Advection</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. ସମାନ ତାପମାତ୍ରା ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସମତାପ ରେଖା (Isotherms)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. 'Inversion of Temperature' (ତାପମାତ୍ରା ବିପର୍ଯ୍ୟୟ) କ'ଣ ବୁଝାଏ?</div><div class="qa-a">ଉତ୍ତର: ଉଚ୍ଚତା ବଢ଼ିବା ସହିତ ତାପମାତ୍ରା କମିବା ବଦଳରେ <mark class="vvimp">ବଢ଼ିଯିବା (Increase of temperature with height)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>

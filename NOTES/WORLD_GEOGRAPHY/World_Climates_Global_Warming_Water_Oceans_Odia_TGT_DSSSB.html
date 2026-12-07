@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ବିଶ୍ୱ ଜଳବାୟୁ, ବିଶ୍ୱ ତାପନ ଏବଂ ବାରିମଣ୍ଡଳ (World Climates, Global Warming &amp; Water/Oceans) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): ବିଶ୍ୱ ଜଳବାୟୁ, ବିଶ୍ୱ ତାପନ ଏବଂ ବାରିମଣ୍ଡଳ (ମହାସାଗର)</h1>
+    <p>World Climates (Classification), Greenhouse Effect, Global Warming &amp; Climate Change, Water/Oceans &amp; Hydrological Cycle | NCERT Class 6–12 + TGT / DSSSB</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ପ୍ରତିଶତ / କୋଡ୍ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: WORLD CLIMATES CLASSIFICATION -->
+  <h2>୧. ବିଶ୍ୱ ଜଳବାୟୁର ଶ୍ରେଣୀବିଭାଗ (World Climates - Classification)</h2>
+
+  <p>ବିଶ୍ୱ ଜଳବାୟୁକୁ ଶ୍ରେଣୀଭୁକ୍ତ କରିବା ପାଇଁ ତିନୋଟି ମୁଖ୍ୟ ଆଭିମୁଖ୍ୟ (Approaches) ବ୍ୟବହୃତ ହୁଏ: (୧) <b>ଅନୁଭବମୂଳକ (Empirical)</b> — ତାପମାତ୍ରା ଓ ବୃଷ୍ଟିପାତ ତଥ୍ୟ ଉପରେ ଆଧାରିତ, (୨) <b>ଉତ୍ପତ୍ତିମୂଳକ (Genetic)</b> — ବାୟୁରାଶି ଓ ପବନ କାରଣ ଉପରେ ଆଧାରିତ, ଏବଂ (୩) <b>ପ୍ରୟୋଗାତ୍ମକ (Applied)</b> — ନିର୍ଦ୍ଦିଷ୍ଟ ଉଦ୍ଦେଶ୍ୟ ପାଇଁ।</p>
+
+  <h3>କୋପେନ୍‌ଙ୍କ ଜଳବାୟୁ ଶ୍ରେଣୀବିଭାଗ (Köppen's Climate Classification - NCERT Class 11)</h3>
+  <p>ଜର୍ମାନ ଉଦ୍ଭିଦ ବିଜ୍ଞାନୀ ଓ ଜଳବାୟୁବିତ୍ <mark class="vvimp">ଭ୍ଲାଦିମିର୍ କୋପେନ୍ (Wladimir Köppen, 1918)</mark> ବନସ୍ପତିର ବଣ୍ଟନ ଏବଂ ଜଳବାୟୁ ମଧ୍ୟରେ ସମ୍ପର୍କ ସ୍ଥାପନ କରିଥିଲେ। ତାଙ୍କର ଶ୍ରେଣୀବିଭାଗର ପ୍ରାଥମିକ ଆଧାର ହେଉଛି <mark class="vvimp">ହାରାହାରି ବାର୍ଷିକ ଓ ମାସିକ ତାପମାତ୍ରା (Temperature) ଏବଂ ବୃଷ୍ଟିପାତ (Precipitation)</mark>। <span class="badge">OAVS PYQ 2021</span></p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 14%;">ଗୋଷ୍ଠୀ ଅକ୍ଷର</th>
+          <th style="width: 32%;">ଜଳବାୟୁର ନାମ (Climate Group)</th>
+          <th style="width: 54%;">ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ ଓ ଉପ-ପ୍ରକାର (Characteristics &amp; Sub-types)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><mark class="vvimp">A</mark></td>
+          <td><b>କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଜଳବାୟୁ (Tropical Humid Climates)</b></td>
+          <td>ସବୁ ମାସର ହାରାହାରି ତାପମାତ୍ରା <mark class="fact">18°C ରୁ ଅଧିକ</mark>; ଶୀତ ଋତୁ ନଥାଏ।<br>• <b>Af:</b> କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର (Tropical Wet — ସାରା ବର୍ଷ ବର୍ଷା)<br>• <b>Am:</b> କ୍ରାନ୍ତୀୟ ମୌସୁମୀ (Tropical Monsoon — ଭାରତୀୟ ଉପମହାଦେଶ)<br>• <b>Aw:</b> କ୍ରାନ୍ତୀୟ ଆର୍ଦ୍ର ଓ ଶୁଷ୍କ (Tropical Wet &amp; Dry / Savanna)</td>
+        </tr>
+        <tr>
+          <td><mark class="vvimp">B</mark></td>
+          <td><b>ଶୁଷ୍କ ଜଳବାୟୁ (Dry Climates)</b></td>
+          <td>ବୃଷ୍ଟିପାତ ଅପେକ୍ଷା ବାଷ୍ପୀଭବନ (Evaporation) ଅଧିକ। (ତାପମାତ୍ରା ନୁହେଁ ବରଂ <mark class="imp">ଶୁଷ୍କତା / Dryness</mark> ଉପରେ ଆଧାରିତ ଏକମାତ୍ର ଗୋଷ୍ଠୀ)।<br>• <b>BS:</b> ଷ୍ଟେପି ବା ଅର୍ଦ୍ଧ-ଶୁଷ୍କ (Steppe / Semi-arid — BSh, BSk)<br>• <b>BW:</b> ମରୁଭୂମି (Desert — BWh ଉଷ୍ଣ ମରୁଭୂମି ଯଥା: Sahara, Thar; BWk ଶୀତଳ ମରୁଭୂମି)</td>
+        </tr>
+        <tr>
+          <td><mark class="vvimp">C</mark></td>
+          <td><b>ଉଷ୍ଣ ନାତିଶୀତୋଷ୍ଣ ଜଳବାୟୁ (Warm Temperate / Mid-latitude)</b></td>
+          <td>ସବୁଠାରୁ ଥଣ୍ଡା ମାସର ତାପମାତ୍ରା <mark class="fact">-3°C ରୁ ଅଧିକ କିନ୍ତୁ 18°C ରୁ କମ୍</mark>।<br>• <b>Cfa:</b> ଆର୍ଦ୍ର ଉପ-କ୍ରାନ୍ତୀୟ (Humid Subtropical)<br>• <b>Cs:</b> <mark class="vvimp">ଭୂମଧ୍ୟସାଗରୀୟ ଜଳବାୟୁ (Mediterranean — ଶୀତଦିନେ ବର୍ଷା, ଗ୍ରୀଷ୍ମ ଶୁଷ୍କ; ଖଟା ଫଳ ପାଇଁ ପ୍ରସିଦ୍ଧ)</mark> <span class="badge">MOST ASKED</span><br>• <b>Cfb:</b> ସାମୁଦ୍ରିକ ପଶ୍ଚିମ ଉପକୂଳ (Marine West Coast)</td>
+        </tr>
+        <tr>
+          <td><mark class="vvimp">D</mark></td>
+          <td><b>ଶୀତଳ ତୁଷାର ଜଙ୍ଗଲ ଜଳବାୟୁ (Cold Snow Forest Climates)</b></td>
+          <td>ସବୁଠାରୁ ଥଣ୍ଡା ମାସର ତାପମାତ୍ରା <mark class="fact">-3°C ବା ତା'ଠାରୁ କମ୍</mark> ଏବଂ ସବୁଠାରୁ ଗରମ ମାସର ତାପମାତ୍ରା <mark class="fact">10°C ରୁ ଅଧିକ</mark> (ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧର ଉଚ୍ଚ ଅକ୍ଷାଂଶରେ — Df, Dw / Taiga) ।</td>
+        </tr>
+        <tr>
+          <td><mark class="vvimp">E</mark></td>
+          <td><b>ଶୀତଳ ବା ମେରୁ ଜଳବାୟୁ (Cold / Polar Climates)</b></td>
+          <td>ସବୁ ମାସର ତାପମାତ୍ରା <mark class="fact">10°C ରୁ କମ୍</mark>; ଗ୍ରୀଷ୍ମ ଋତୁ ନଥାଏ।<br>• <b>ET:</b> ଟୁଣ୍ଡ୍ରା (Tundra — ମସ୍ ଓ ଲାଇକେନ୍)<br>• <b>EF:</b> ଚିରତୁଷାର (Ice Cap — ଆଣ୍ଟାର୍କଟିକା ଓ ଗ୍ରୀନଲ୍ୟାଣ୍ଡ)</td>
+        </tr>
+        <tr>
+          <td><mark class="imp">H</mark></td>
+          <td><b>ଉଚ୍ଚଭୂମି ଜଳବାୟୁ (Highland Climates)</b></td>
+          <td>ଉଚ୍ଚ ପର୍ବତମାଳା ଅଞ୍ଚଳରେ ଉଚ୍ଚତା ଅନୁସାରେ ତାପମାତ୍ରା ଓ ବୃଷ୍ଟିପାତର ପରିବର୍ତ୍ତନ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><i>ଛୋଟ ଅକ୍ଷରର ଅର୍ଥ (Köppen Small Letters):</i> <b>f</b> = ସାରା ବର୍ଷ ବର୍ଷା (no dry season), <b>m</b> = ମୌସୁମୀ (monsoon), <b>w</b> = ଶୀତଦିନ ଶୁଷ୍କ (winter dry), <b>s</b> = ଗ୍ରୀଷ୍ମଦିନ ଶୁଷ୍କ (summer dry) ।</p>
+
+  <!-- SECTION 2: GREENHOUSE EFFECT, GLOBAL WARMING & CLIMATE CHANGE -->
+  <h2>୨. ସବୁଜ କୋଠରୀ ପ୍ରଭାବ, ବିଶ୍ୱ ତାପନ ଏବଂ ଜଳବାୟୁ ପରିବର୍ତ୍ତନ</h2>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Greenhouse Effect, Global Warming ଏବଂ Climate Change ମଧ୍ୟରେ ସମ୍ପର୍କ</div>
+    <p><b>୧. ସବୁଜ କୋଠରୀ ପ୍ରଭାବ (Greenhouse Effect):</b> କାଚ ଘର (Greenhouse) ଭଳି ପୃଥିବୀର ବାୟୁମଣ୍ଡଳରେ ଥିବା ଗ୍ୟାସ୍‌ଗୁଡ଼ିକ ସୂର୍ଯ୍ୟର <mark class="imp">କ୍ଷୁଦ୍ର ତରଙ୍ଗ (Short-wave solar radiation)</mark> କୁ ପୃଥିବୀକୁ ଆସିବାକୁ ଦିଅନ୍ତି, କିନ୍ତୁ ଭୂପୃଷ୍ଠରୁ ଫେରୁଥିବା <mark class="vvimp">ଦୀର୍ଘ ତରଙ୍ଗ ତାପ (Long-wave terrestrial radiation)</mark> କୁ ବାହାରକୁ ଯିବାକୁ ନଦେଇ ଅଟକାଇ ରଖନ୍ତି। ଏହା ଏକ ପ୍ରାକୃତିକ ପ୍ରକ୍ରିୟା ଯାହା ପୃଥିବୀର ହାରାହାରି ତାପମାତ୍ରାକୁ ପ୍ରାୟ <mark class="fact">15°C</mark> ରେ ରଖି ଜୀବନଧାରଣ ସମ୍ଭବ କରାଏ (ନଚେତ୍ ପୃଥିବୀର ତାପମାତ୍ରା -18°C ହୋଇଥାନ୍ତା)।</p>
+    <p><b>୨. ବିଶ୍ୱ ତାପନ (Global Warming):</b> ଜୀବାଶ୍ମ ଇନ୍ଧନ (କୋଇଲା, ପେଟ୍ରୋଲିୟମ୍) ଦହନ ଓ ଜଙ୍ଗଲ କ୍ଷୟ ଯୋଗୁଁ ବାୟୁମଣ୍ଡଳରେ ସବୁଜ କୋଠରୀ ଗ୍ୟାସ୍‌ର ପରିମାଣ ଅତ୍ୟଧିକ ବଢ଼ିବାରୁ ପୃଥିବୀର ହାରାହାରି ତାପମାତ୍ରା ଅସ୍ୱାଭାବିକ ଭାବେ ବଢ଼ିବାକୁ <b>Global Warming</b> କୁହାଯାଏ।</p>
+    <p><b>୩. ବିଶ୍ୱ ଜଳବାୟୁ ପରିବର୍ତ୍ତନ (Global Climate Change):</b> Global Warming ଯୋଗୁଁ ଦୀର୍ଘକାଳୀନ ପାଣିପାଗ ଢ଼ାଞ୍ଚାରେ ହେଉଥିବା ବ୍ୟାପକ ପରିବର୍ତ୍ତନ — ଯେପରିକି ହିମବାହ ତରଳିବା, ସମୁଦ୍ର ପତ୍ତନ ବୃଦ୍ଧି (Sea-level rise), ଅଦିନିଆ ବର୍ଷା, ମରୁଡ଼ି, ବନ୍ୟା ଓ ପ୍ରବଳ ବାତ୍ୟା।</p>
+  </div>
+
+  <ul>
+    <li><b>ପ୍ରମୁଖ ସବୁଜ କୋଠରୀ ଗ୍ୟାସ୍ (Greenhouse Gases - GHGs):</b> <mark class="vvimp">ଅଙ୍ଗାରକାମ୍ଳ (Carbon Dioxide - CO₂ — ସର୍ବାଧିକ ଦାୟୀ)</mark>, <mark class="imp">ମିଥେନ୍ (Methane - CH₄ — ଧାନକ୍ଷେତ, ଗୋପାଳନ ଓ ଆର୍ଦ୍ରଭୂମିରୁ ନିର୍ଗତ)</mark>, <mark class="imp">କ୍ଲୋରୋଫ୍ଲୋରୋକାର୍ବନ୍ (Chlorofluorocarbons - CFCs — ରେଫ୍ରିଜରେଟର୍ ଓ AC ରୁ ନିର୍ଗତ, ଓଜୋନ୍ ସ୍ତର ମଧ୍ୟ ନଷ୍ଟ କରେ)</mark>, <mark class="imp">ନାଇଟ୍ରସ୍ ଅକ୍ସାଇଡ୍ (Nitrous Oxide - N₂O)</mark>, ଏବଂ ଜଳୀୟବାଷ୍ପ (Water vapour) । <span class="badge">MOST ASKED</span></li>
+    <li><b>ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆନ୍ତର୍ଜାତୀୟ ଚୁକ୍ତି ଓ ସମ୍ମିଳନୀ:</b>
+      <ul>
+        <li><mark class="vvimp">ମଣ୍ଟ୍ରିଲ୍ ପ୍ରୋଟୋକଲ୍ (Montreal Protocol - 1987):</mark> <b>ଓଜୋନ୍ ସ୍ତର (Ozone Layer)</b> କୁ ନଷ୍ଟ କରୁଥିବା ପଦାର୍ଥ (ବିଶେଷକରି CFCs) ନିୟନ୍ତ୍ରଣ ପାଇଁ।</li>
+        <li><mark class="vvimp">ରିଓ ପୃଥିବୀ ସମ୍ମିଳନୀ (Rio Earth Summit / UNFCCC - 1992):</mark> ବ୍ରାଜିଲ୍‌ର ରିଓ ଡି ଜେନେରିଓ ଠାରେ ଜଳବାୟୁ ପରିବର୍ତ୍ତନ ଓ ସ୍ଥାୟୀ ବିକାଶ (Agenda 21) ପାଇଁ।</li>
+        <li><mark class="vvimp">କ୍ୟୋଟୋ ପ୍ରୋଟୋକଲ୍ (Kyoto Protocol - 1997, ଜାପାନ):</mark> ସବୁଜ କୋଠରୀ ଗ୍ୟାସ୍ (GHGs) ନିର୍ଗମନ ହ୍ରାସ କରିବା ପାଇଁ ବାଧ୍ୟତାମୂଳକ ଆନ୍ତର୍ଜାତୀୟ ଚୁକ୍ତି।</li>
+        <li><mark class="vvimp">ପ୍ୟାରିସ୍ ଜଳବାୟୁ ଚୁକ୍ତି (Paris Climate Agreement - 2015, COP21):</mark> ବିଶ୍ୱ ତାପମାତ୍ରା ବୃଦ୍ଧିକୁ ପ୍ରାକ୍-ଶିଳ୍ପ ସ୍ତରଠାରୁ <mark class="fact">2°C ରୁ କମ୍ (1.5°C ମଧ୍ୟରେ)</mark> ସୀମିତ ରଖିବା ଲକ୍ଷ୍ୟ।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 3: WATER (OCEANS) - DISTRIBUTION -->
+  <h2>୩. ବାରିମଣ୍ଡଳ (ମହାସାଗର): ପୃଥିବୀ ପୃଷ୍ଠରେ ଜଳରାଶିର ବଣ୍ଟନ (Distribution of Water Bodies)</h2>
+
+  <p>ପୃଥିବୀ ପୃଷ୍ଠର ପ୍ରାୟ <mark class="vvimp">୭୧% (70.8%) ଅଂଶ ଜଳ (Hydrosphere)</mark> ଏବଂ <mark class="fact">୨୯% (29.2%) ଅଂଶ ସ୍ଥଳଭାଗ (Lithosphere)</mark> ଦ୍ୱାରା ଆବୃତ। ତେଣୁ ପୃଥିବୀକୁ <b>"ନୀଳ ଗ୍ରହ" (Blue Planet)</b> କୁହାଯାଏ। ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧରେ ସ୍ଥଳଭାଗ ଅଧିକ (Land Hemisphere) ଏବଂ ଦକ୍ଷିଣ ଗୋଲାର୍ଦ୍ଧରେ ଜଳଭାଗ ଅଧିକ (Water Hemisphere — ପ୍ରାୟ 81% ଜଳ)।</p>
+
+  <h3>ପୃଥିବୀରେ ଜଳର ବଣ୍ଟନ (Distribution of Water on Earth - NCERT Class 7 &amp; 11)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 34%;">ଜଳ ଉତ୍ସ / ଜଳରାଶି (Reservoir)</th>
+          <th style="width: 24%;">ମୋଟ ଜଳର ପ୍ରତିଶତ (%)</th>
+          <th style="width: 42%;">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ତଥ୍ୟ (Exam Points)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ମହାସାଗର (Oceans — ଲୁଣି ଜଳ / Saline Water)</b></td>
+          <td><mark class="vvimp">97.25% (ପ୍ରାୟ 97.3%)</mark></td>
+          <td>ଅତ୍ୟଧିକ ଲୁଣିଆ ହୋଇଥିବାରୁ ସିଧାସଳଖ ପାନୀୟ ବା ଚାଷ ପାଇଁ ଅନୁପଯୋଗୀ।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ବରଫ ଟୋପି ଓ ହିମବାହ (Ice Caps and Glaciers)</b></td>
+          <td><mark class="vvimp">2.05% (ପ୍ରାୟ 2.0%)</mark></td>
+          <td>ମୋଟ ମଧୁର ଜଳ (Freshwater — ମୋଟ ଜଳର ମାତ୍ର <mark class="fact">2.75% / ~3%</mark>) ର ପ୍ରାୟ <mark class="fact">68.7%</mark> ବରଫ ଆକାରରେ ଅଛି। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୩. ଭୂତଳ ଜଳ (Groundwater)</b></td>
+          <td><mark class="fact">0.68%</mark></td>
+          <td>ମଧୁର ଜଳର ଦ୍ୱିତୀୟ ବୃହତ୍ତମ ଉତ୍ସ।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ମଧୁର ଜଳ ହ୍ରଦ (Freshwater Lakes)</b></td>
+          <td><mark class="fact">0.009%</mark></td>
+          <td>ଉପର ପୃଷ୍ଠ ମଧୁର ଜଳର ପ୍ରମୁଖ ଉତ୍ସ।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ଅନ୍ତର୍ଦେଶୀୟ ସମୁଦ୍ର ଓ ଲୁଣି ହ୍ରଦ</b></td>
+          <td><mark class="fact">0.009%</mark></td>
+          <td>ଯଥା: କାସ୍ପିଆନ୍ ସାଗର, ମୃତ ସାଗର (Dead Sea)।</td>
+        </tr>
+        <tr>
+          <td><b>୬. ମୃତ୍ତିକା ଆର୍ଦ୍ରତା (Soil Moisture)</b></td>
+          <td><mark class="fact">0.005%</mark></td>
+          <td>ଉଦ୍ଭିଦ ବୃଦ୍ଧି ପାଇଁ ଆବଶ୍ୟକ।</td>
+        </tr>
+        <tr>
+          <td><b>୭. ବାୟୁମଣ୍ଡଳ (Atmosphere)</b></td>
+          <td><mark class="fact">0.0019%</mark></td>
+          <td>ଜଳୀୟବାଷ୍ପ ଓ ମେଘ ଆକାରରେ।</td>
+        </tr>
+        <tr>
+          <td><b>୮. ନଦୀ ଓ ଝରଣା (Streams and Rivers)</b></td>
+          <td><mark class="fact">0.0001%</mark></td>
+          <td>ସବୁଠାରୁ କମ୍ ପରିମାଣ, କିନ୍ତୁ ମାନବ ସଭ୍ୟତା ପାଇଁ ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ul>
+    <li><b>ପୃଥିବୀର ୫ଟି ମହାସାଗର (ଆକାର କ୍ରମରେ ବଡ଼ରୁ ଛୋଟ):</b> <mark class="vvimp">ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean — ସର୍ବବୃହତ ଓ ଗଭୀରତମ, Mariana Trench ଏଠାରେ ଅଛି) &gt; ଆଟଲାଣ୍ଟିକ୍ ମହାସାଗର (Atlantic Ocean — 'S' ଆକୃତିର, ବ୍ୟସ୍ତତମ ବାଣିଜ୍ୟ ମହାସାଗର) &gt; ଭାରତ ମହାସାଗର (Indian Ocean — ଏକମାତ୍ର ମହାସାଗର ଯାହାର ନାମ ଦେଶ ନାମରେ ଅଛି) &gt; ଦକ୍ଷିଣ ମହାସାଗର (Southern / Antarctic Ocean) &gt; ସୁମେରୁ ମହାସାଗର (Arctic Ocean — ସବୁଠାରୁ ଛୋଟ)</mark>।</li>
+    <li><b>ସମୁଦ୍ର ଜଳର ଲବଣତା (Salinity of Ocean Water):</b> ହାରାହାରି ଲବଣତା <mark class="fact">35‰ (35 parts per thousand — ପ୍ରତି 1000 ଗ୍ରାମ ଜଳରେ 35 ଗ୍ରାମ ଲୁଣ)</mark>। ଏଥିରେ ସର୍ବାଧିକ <mark class="imp">ସୋଡିୟମ୍ କ୍ଲୋରାଇଡ୍ (NaCl - 77.8%)</mark> ଥାଏ। ବିଶ୍ୱର ସର୍ବାଧିକ ଲବଣଯୁକ୍ତ ଜଳରାଶି ହେଉଛି ତୁର୍କୀର <mark class="vvimp">ଲେକ୍ ଭାନ୍ (Lake Van — 330‰)</mark>, ତା'ପରେ <mark class="vvimp">ମୃତ ସାଗର (Dead Sea — 238‰ / 340 g/L — OAVS PYQ)</mark>। <span class="badge">OAVS PYQ</span></li>
+  </ul>
+
+  <!-- SECTION 4: HYDROLOGICAL CYCLE -->
+  <h2>୪. ଜଳ ଚକ୍ର (Hydrological Cycle / Water Cycle)</h2>
+
+  <p><b>ଜଳ ଚକ୍ର (Hydrological Cycle) କ'ଣ?</b> ମହାସାଗର, ବାୟୁମଣ୍ଡଳ ଏବଂ ସ୍ଥଳଭାଗ ମଧ୍ୟରେ ଜଳର <mark class="vvimp">ନିରନ୍ତର ଚକ୍ରାକାର ଗତି ଓ ଅବସ୍ଥା ପରିବର୍ତ୍ତନ (Continuous circulation and phase change — କଠିନ, ତରଳ, ଗ୍ୟାସ୍)</mark> କୁ ଜଳ ଚକ୍ର କୁହାଯାଏ। ଏହା ଏକ <mark class="imp">ଅକ୍ଷୟ (Renewable)</mark> ପ୍ରକ୍ରିୟା ଏବଂ ସୌର ଶକ୍ତି (Solar energy) ଓ ମାଧ୍ୟାକର୍ଷଣ (Gravity) ଦ୍ୱାରା ପରିଚାଳିତ ହୁଏ।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ଜଳ ଚକ୍ରର ୬ଟି ମୁଖ୍ୟ ପ୍ରକ୍ରିୟା (Processes of Hydrological Cycle)</div>
+    <ol>
+      <li><b>ବାଷ୍ପୀଭବନ (Evaporation):</b> ସୂର୍ଯ୍ୟଙ୍କ ଉତ୍ତାପରେ ମହାସାଗର, ନଦୀ ଓ ହ୍ରଦର ଜଳ ବାଷ୍ପ ହୋଇ ବାୟୁମଣ୍ଡଳକୁ ଉଠେ (ପ୍ରାୟ 86% ବାଷ୍ପୀଭବନ ମହାସାଗରରୁ ହୁଏ)।</li>
+      <li><b>ଉତ୍‌ସ୍ୱେଦନ (Transpiration):</b> ଉଦ୍ଭିଦ ପତ୍ରର ଷ୍ଟୋମାଟା (Stomata) ଦେଇ ଜଳୀୟବାଷ୍ପ ବାୟୁମଣ୍ଡଳକୁ ଯିବା (ଉଭୟକୁ ମିଶାଇ <mark class="imp">Evapotranspiration</mark> କୁହାଯାଏ)।</li>
+      <li><b>ଘନୀଭବନ (Condensation):</b> ଜଳୀୟବାଷ୍ପ ଉପରକୁ ଉଠି ଥଣ୍ଡା ହୋଇ କ୍ଷୁଦ୍ର ଜଳକଣା ବା ବରଫ କଣାରେ ପରିଣତ ହୋଇ <mark class="imp">ମେଘ (Clouds)</mark> ଗଠନ କରେ।</li>
+      <li><b>ଅଧଃକ୍ଷେପଣ (Precipitation):</b> ମେଘରେ ଜଳକଣା ଭାରୀ ହୋଇ <mark class="imp">ବର୍ଷା, ତୁଷାରପାତ ବା କୁଆପଥର</mark> ଆକାରରେ ଭୂପୃଷ୍ଠକୁ ଖସେ।</li>
+      <li><b>ଭୂପୃଷ୍ଠ ପ୍ରବାହ (Surface Runoff):</b> ବର୍ଷାଜଳ ନଦୀ ଓ ଝରଣା ମାଧ୍ୟମରେ ବହିଯାଇ ପୁନର୍ବାର ସମୁଦ୍ରରେ ମିଶେ।</li>
+      <li><b>ଅନ୍ତଃସ୍ରବଣ (Infiltration &amp; Percolation):</b> କିଛି ବର୍ଷାଜଳ ମାଟି ଭିତରକୁ ଭେଦ କରି <mark class="imp">ଭୂତଳ ଜଳ (Groundwater / Aquifer)</mark> ଭଣ୍ଡାରକୁ ପୂରଣ କରେ।</li>
+    </ol>
+  </div>
+
+  <!-- SECTION 5: ONE-LINERS -->
+  <h2>୫. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ୨୫ଟି ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ One-Liner ପ୍ରଶ୍ନୋତ୍ତର</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. କୋପେନ୍‌ଙ୍କ ଜଳବାୟୁ ଶ୍ରେଣୀବିଭାଗର ପ୍ରାଥମିକ ଆଧାର କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ତାପମାତ୍ରା ଏବଂ ବୃଷ୍ଟିପାତ (Temperature and Precipitation)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. କୋପେନ୍‌ଙ୍କ ଶ୍ରେଣୀବିଭାଗରେ କେଉଁ ଜଳବାୟୁ ଗୋଷ୍ଠୀ ଶୁଷ୍କତା (Dryness) ଉପରେ ଆଧାରିତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">'B' ଗୋଷ୍ଠୀ (Dry Climates — BS Steppe ଓ BW Desert)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. କେଉଁ ଜଳବାୟୁ ଅଞ୍ଚଳରେ ଶୀତଦିନେ ବର୍ଷା ହୁଏ ଓ ଗ୍ରୀଷ୍ମଦିନ ଶୁଷ୍କ ରହେ ଏବଂ ଏହା ଖଟା ଫଳ (Citrus fruits) ପାଇଁ ପ୍ରସିଦ୍ଧ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭୂମଧ୍ୟସାଗରୀୟ ଜଳବାୟୁ (Mediterranean Climate - Cs)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ସବୁଜ କୋଠରୀ ପ୍ରଭାବ (Greenhouse Effect) ପାଇଁ ସର୍ବାଧିକ ଦାୟୀ ଗ୍ୟାସ୍ କେଉଁଟି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଅଙ୍ଗାରକାମ୍ଳ (Carbon Dioxide - CO₂)</mark>, ତା'ପରେ ମିଥେନ୍ (CH₄), CFCs ଓ N₂O।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ଓଜୋନ୍ ସ୍ତର ସୁରକ୍ଷା ଏବଂ ସବୁଜ କୋଠରୀ ଗ୍ୟାସ୍ ହ୍ରାସ ପାଇଁ କେଉଁ ଦୁଇଟି ପ୍ରୋଟୋକଲ୍ ସ୍ୱାକ୍ଷରିତ ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: ଓଜୋନ୍ ସ୍ତର ସୁରକ୍ଷା - <mark class="vvimp">ମଣ୍ଟ୍ରିଲ୍ ପ୍ରୋଟୋକଲ୍ (1987)</mark>; ସବୁଜ କୋଠରୀ ଗ୍ୟାସ୍ ହ୍ରାସ - <mark class="vvimp">କ୍ୟୋଟୋ ପ୍ରୋଟୋକଲ୍ (1997)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. ପୃଥିବୀର ମୋଟ ଜଳର କେତେ ପ୍ରତିଶତ ମହାସାଗରରେ ଏବଂ କେତେ ପ୍ରତିଶତ ମଧୁର ଜଳ (Freshwater) ଆକାରରେ ଅଛି?</div><div class="qa-a">ଉତ୍ତର: ମହାସାଗର - <mark class="fact">97.25% (~97.3%)</mark>; ମଧୁର ଜଳ - <mark class="fact">ମାତ୍ର 2.75% (~3%)</mark> (ଯେଉଁଥିରୁ ପ୍ରାୟ 2.05% ବରଫ ଟୋପି ଓ ହିମବାହରେ ଅଛି)।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. ମହାସାଗରୀୟ ଜଳର ହାରାହାରି ଲବଣତା (Salinity) କେତେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">35‰ (35 parts per thousand)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. ଉଦ୍ଭିଦ ପତ୍ରରୁ ଜଳୀୟବାଷ୍ପ ବାୟୁମଣ୍ଡଳକୁ ଯିବା ପ୍ରକ୍ରିୟାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଉତ୍‌ସ୍ୱେଦନ (Transpiration)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
