@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ମହାସାଗର ଏବଂ ମାନଚିତ୍ର ବିଜ୍ଞାନ (Oceans &amp; Practical Geography: Maps, Scales &amp; Relief) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): ମହାସାଗର (Oceans) ଏବଂ ବ୍ୟବହାରିକ ଭୂଗୋଳ (Maps, Scales &amp; Relief)</h1>
+    <p>Submarine Relief, Temperature &amp; Salinity, Waves, Tides &amp; Ocean Currents | Maps, Scales, Relief Representation &amp; Climatic Graphs | NCERT Class 6–12 + TGT / DSSSB</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ମାନ / ଉଦାହରଣ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PART A: OCEANOGRAPHY -->
+  <!-- ========================================================= -->
+  <h2>୧. ସମୁଦ୍ର ତଳର ଭୂ-ଆକୃତି (Submarine Relief / Ocean Floor Configuration)</h2>
+
+  <p>ସ୍ଥଳଭାଗ ଭଳି ସମୁଦ୍ର ତଳ ମଧ୍ୟ ସମତଳ ନୁହେଁ; ଏଥିରେ ପର୍ବତମାଳା, ମାଳଭୂମି, ସମତଳ ଭୂମି ଏବଂ ଗଭୀର ଖାତ ରହିଛି। ସମୁଦ୍ର ତଳକୁ ମୁଖ୍ୟତଃ <mark class="vvimp">୪ଟି ପ୍ରମୁଖ ବିଭାଗ (4 Major Divisions)</mark> ରେ ବିଭକ୍ତ କରାଯାଇଛି (NCERT Class 11):</p>
+
+  <ol>
+    <li><b>ମହାଦେଶୀୟ ସୋପାନ (Continental Shelf):</b> ମହାଦେଶର ସମୁଦ୍ର ତଳେ ବୁଡ଼ି ରହିଥିବା ଅଗଭୀର ଅଂଶ। ଏହାର ଢାଲ ଅତି କମ୍ (<mark class="fact">1° ବା ତା'ଠାରୁ କମ୍</mark>) ଏବଂ ଗଭୀରତା <mark class="fact">30 m ରୁ 600 m</mark>। ନଦୀ ଦ୍ୱାରା ଆନୀତ ପଟୁ ଜମା ହୋଇ ଏଠାରେ <mark class="vvimp">ଜୀବାଶ୍ମ ଇନ୍ଧନ (Petroleum &amp; Natural Gas — ଯଥା: Mumbai High)</mark> ଏବଂ ସମୃଦ୍ଧ <mark class="imp">ମତ୍ସ୍ୟ କ୍ଷେତ୍ର (Fishing grounds — ଯଥା: Grand Banks, Dogger Bank)</mark> ମିଳେ। (Siberian Shelf ହେଉଛି ବିଶ୍ୱର ସବୁଠାରୁ ଚଉଡ଼ା ମହାଦେଶୀୟ ସୋପାନ)।</li>
+    <li><b>ମହାଦେଶୀୟ ଢାଲ (Continental Slope):</b> ମହାଦେଶୀୟ ସୋପାନ ଶେଷ ହେବା ପରେ ହଠାତ୍ ତଳକୁ ଖସିଥିବା ଖଡ଼ା ଢାଲ (ଗଭୀରତା <mark class="fact">200 m ରୁ 3,000 m</mark>)। ଏଠାରେ ଗଭୀର <mark class="imp">ସାମୁଦ୍ରିକ କ୍ୟାନିଅନ୍ (Submarine Canyons)</mark> ଏବଂ ଖାତ ଦେଖାଯାଏ।</li>
+    <li><b>ଗଭୀର ସାମୁଦ୍ରିକ ସମତଳ ଭୂମି (Deep Sea Plain / Abyssal Plain):</b> ସମୁଦ୍ର ତଳର ସବୁଠାରୁ ସମତଳ ଓ ବିସ୍ତୃତ ଅଂଶ (ଗଭୀରତା <mark class="fact">3,000 m ରୁ 6,000 m</mark>)। ଏହା ସୂକ୍ଷ୍ମ ପଟୁ (Fine sediments — clay &amp; silt) ଦ୍ୱାରା ଆବୃତ।</li>
+    <li><b>ସାମୁଦ୍ରିକ ଖାତ ବା ଗର୍ଭ (Oceanic Deeps / Trenches):</b> ସମୁଦ୍ର ତଳର ସବୁଠାରୁ ଗଭୀର ଅଂଶ, ଯାହା ପ୍ଲେଟ୍ ଅଭିସରଣ (Subduction zone) ରେ ସୃଷ୍ଟି ହୁଏ (ଆଖପାଖ ସମୁଦ୍ର ତଳଠାରୁ 3–5 km ଅଧିକ ଗଭୀର)। ବିଶ୍ୱର ଗଭୀରତମ ଖାତ ହେଉଛି ପ୍ରଶାନ୍ତ ମହାସାଗରର <mark class="vvimp">ମାରିଆନା ଟ୍ରେଞ୍ଚ (Mariana Trench / Challenger Deep — ପ୍ରାୟ 11,022 m)</mark>। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଗୌଣ ସମୁଦ୍ର ତଳ ଭୂ-ଆକୃତି (Minor Relief Features):</b> ମଧ୍ୟ-ମହାସାଗରୀୟ ଶୈଳଶିରା (Mid-Oceanic Ridges — ଯଥା: Mid-Atlantic Ridge), ସିମାଉଣ୍ଟ (Seamount — ସମୁଦ୍ର ଭିତରେ ଥିବା ଆଗ୍ନେୟ ପର୍ବତ), <mark class="vvimp">ଗୁୟଟ୍ (Guyot — ଚେପଟା ଶୀର୍ଷ ଥିବା ବୁଡ଼ି ରହିଥିବା ପର୍ବତ / Flat-topped seamount)</mark>, ଏବଂ <mark class="vvimp">ପ୍ରବାଳ ଦ୍ୱୀପ ବା ଆଟୋଲ୍ (Atoll — ମୁଦି ଆକୃତିର ପ୍ରବାଳ ଦ୍ୱୀପ, ଯଥା: ଲାକ୍ଷାଦ୍ୱୀପ)</mark>।</li>
+  </ol>
+
+  <!-- SECTION 2: OCEAN TEMPERATURE & SALINITY -->
+  <h2>୨. ମହାସାଗରୀୟ ତାପମାତ୍ରା ଓ ଲବଣତାର ବଣ୍ଟନ (Distribution of Temperature &amp; Salinity)</h2>
+
+  <h3>କ. ମହାସାଗରୀୟ ତାପମାତ୍ରା (Ocean Temperature)</h3>
+  <ul>
+    <li><b>ଭୂସମାନ୍ତର ବଣ୍ଟନ (Horizontal Distribution):</b> ମହାସାଗରର ପୃଷ୍ଠ ଜଳର ହାରାହାରି ତାପମାତ୍ରା ପ୍ରାୟ <mark class="fact">27°C</mark> (ବିଷୁବ ରେଖାରେ) ଏବଂ ମେରୁ ଆଡ଼କୁ ପ୍ରତି ଅକ୍ଷାଂଶରେ ପ୍ରାୟ <mark class="fact">0.5°C</mark> ହାରରେ କମେ। (ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧର ମହାସାଗରଗୁଡ଼ିକ ଦକ୍ଷିଣ ଗୋଲାର୍ଦ୍ଧ ଅପେକ୍ଷା ସାମାନ୍ୟ ଅଧିକ ଉଷ୍ମ, କାରଣ ଉତ୍ତରରେ ସ୍ଥଳଭାଗ ଅଧିକ ଅଛି)।</li>
+    <li><b>ଭୂଲମ୍ବ ବଣ୍ଟନ ଓ ଥର୍ମୋକ୍ଲାଇନ୍ (Vertical Distribution &amp; Thermocline):</b>
+      <ul>
+        <li><b>ପ୍ରଥମ ସ୍ତର (Surface Layer):</b> 0 ରୁ 500 m ପର୍ଯ୍ୟନ୍ତ ଉଷ୍ମ ଜଳ (20°–25°C)।</li>
+        <li><b>ଦ୍ୱିତୀୟ ସ୍ତର — ଥର୍ମୋକ୍ଲାଇନ୍ (Thermocline):</b> <mark class="fact">500 m ରୁ 1,000 m</mark> ଗଭୀରତା ମଧ୍ୟରେ ଥିବା ସ୍ତର ଯେଉଁଠାରେ ଗଭୀରତା ବଢ଼ିବା ସହିତ <mark class="vvimp">ତାପମାତ୍ରା ଅତି ଦ୍ରୁତ ଗତିରେ ହ୍ରାସ ପାଏ (Rapid decrease in temperature)</mark>। <span class="badge">NCERT CLASS 11 IMP</span></li>
+        <li><b>ତୃତୀୟ ସ୍ତର (Deep Layer):</b> 1,000 m ତଳକୁ ଜଳ ଅତ୍ୟଧିକ ଥଣ୍ଡା (0°C ରୁ 4°C) ରହେ।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>ଖ. ମହାସାଗରୀୟ ଲବଣତା (Ocean Salinity)</h3>
+  <ul>
+    <li><b>ଲବଣତା କ'ଣ?</b> <mark class="fact">1,000 ଗ୍ରାମ (1 kg)</mark> ସମୁଦ୍ର ଜଳରେ ଦ୍ରବୀଭୂତ ହୋଇଥିବା ମୋଟ କଠିନ ଲବଣର ପରିମାଣକୁ ଲବଣତା କୁହାଯାଏ, ଯାହାକୁ <mark class="vvimp">parts per thousand (‰ ବା ppt)</mark> ରେ ପ୍ରକାଶ କରାଯାଏ।</li>
+    <li><b>ପ୍ରଭାବିତ କରୁଥିବା କାରକ:</b> ବାଷ୍ପୀଭବନ (Evaporation ବଢ଼ିଲେ ଲବଣତା ବଢ଼େ), ବୃଷ୍ଟିପାତ (Rainfall ବଢ଼ିଲେ ଲବଣତା କମେ), ନଦୀ ଜଳର ମିଶ୍ରଣ (ନଦୀ ମୁହାଣରେ ଲବଣତା କମ୍ ରହେ, ଯଥା: ବଙ୍ଗୋପସାଗରରେ ଆରବ ସାଗର ଅପେକ୍ଷା ଲବଣତା କମ୍), ଏବଂ ସମୁଦ୍ର ସ୍ରୋତ।</li>
+    <li><b>ସର୍ବାଧିକ ଲବଣତା:</b> ଉପ-କ୍ରାନ୍ତୀୟ ଉଚ୍ଚଚାପ ଅଞ୍ଚଳ (<mark class="fact">20°–30° N/S</mark> — ବାଷ୍ପୀଭବନ ଅଧିକ ଓ ବର୍ଷା କମ୍ ଯୋଗୁଁ) ରେ ଲବଣତା ସର୍ବାଧିକ (<mark class="fact">~36–37‰</mark>)। ସ୍ଥଳଭାଗ ଘେରା ସମୁଦ୍ରରେ ଲବଣତା ଅଧିକ — ଯଥା: <mark class="imp">ଲୋହିତ ସାଗର (Red Sea — 37–41‰)</mark>, <mark class="vvimp">ମୃତ ସାଗର (Dead Sea — 238‰)</mark>, ଏବଂ <mark class="vvimp">ଲେକ୍ ଭାନ୍ (Lake Van, Turkey — 330‰)</mark>।</li>
+    <li><b>ହାଲୋକ୍ଲାଇନ୍ (Halocline):</b> ସମୁଦ୍ରର ଯେଉଁ ସ୍ତରରେ ଗଭୀରତା ସହିତ <mark class="vvimp">ଲବଣତା ଦ୍ରୁତ ଗତିରେ ବଢ଼େ</mark>, ତାହାକୁ Halocline କୁହାଯାଏ (ସମାନ ଲବଣତା ରେଖା = <mark class="imp">Isohaline</mark>)।</li>
+  </ul>
+
+  <!-- SECTION 3: MOVEMENT OF OCEAN WATER -->
+  <h2>୩. ମହାସାଗରୀୟ ଜଳର ଗତି: ତରଙ୍ଗ, ଜୁଆର-ଭଟ୍ଟା ଓ ସମୁଦ୍ର ସ୍ରୋତ (Waves, Tides &amp; Currents)</h2>
+
+  <h3>କ. ତରଙ୍ଗ (Waves)</h3>
+  <ul>
+    <li>ସମୁଦ୍ର ପୃଷ୍ଠରେ ପବନର ଘର୍ଷଣ ଯୋଗୁଁ ଜଳକଣାଗୁଡ଼ିକର ଉପର-ତଳ ଗୋଲାକାର ଗତିକୁ <mark class="imp">ତରଙ୍ଗ (Waves)</mark> କୁହାଯାଏ। ତରଙ୍ଗରେ <mark class="vvimp">ଜଳ ଆଗକୁ ଗତି କରେ ନାହିଁ, କେବଳ ଶକ୍ତି (Energy) ଆଗକୁ ଗତି କରେ</mark>।</li>
+    <li>ତରଙ୍ଗର ଶୀର୍ଷକୁ <b>Crest</b>, ନିମ୍ନ ଭାଗକୁ <b>Trough</b>, ଦୁଇ Crest ମଧ୍ୟରେ ଦୂରତାକୁ <b>Wavelength</b> ଏବଂ Crest-Trough ଉଚ୍ଚତାକୁ <b>Wave Height</b> କୁହାଯାଏ।</li>
+  </ul>
+
+  <h3>ଖ. ଜୁଆର ଓ ଭଟ୍ଟା (Tides)</h3>
+  <ul>
+    <li><mark class="vvimp">ଚନ୍ଦ୍ର ଏବଂ ସୂର୍ଯ୍ୟର ମାଧ୍ୟାକର୍ଷଣ ଶକ୍ତି (Gravitational pull of Moon &amp; Sun)</mark> ଏବଂ ପୃଥିବୀର <mark class="vvimp">କେନ୍ଦ୍ରାପସାରୀ ବଳ (Centrifugal force)</mark> ଯୋଗୁଁ ଦିନକୁ ଦୁଇଥର ସମୁଦ୍ର ଜଳସ୍ତର ଉଠିବା (High Tide / Flood) ଓ ଖସିବାକୁ (Low Tide / Ebb) ଜୁଆର-ଭଟ୍ଟା କୁହାଯାଏ (ଚନ୍ଦ୍ରର ଆକର୍ଷଣ ସୂର୍ଯ୍ୟଠାରୁ ପ୍ରାୟ ଦୁଇଗୁଣ ଅଧିକ ପ୍ରଭାବଶାଳୀ, କାରଣ ଚନ୍ଦ୍ର ପୃଥିବୀର ନିକଟତର)।</li>
+    <li><b>ବୃହତ୍ ଜୁଆର (Spring Tide):</b> <mark class="vvimp">ଅମାବାସ୍ୟା (New Moon) ଏବଂ ପୂର୍ଣ୍ଣିମା (Full Moon)</mark> ଦିନ ସୂର୍ଯ୍ୟ, ଚନ୍ଦ୍ର ଓ ପୃଥିବୀ ଗୋଟିଏ ସରଳରେଖାରେ (<mark class="imp">Syzygy</mark>) ରହନ୍ତି, ତେଣୁ ସବୁଠାରୁ ଉଚ୍ଚ ଜୁଆର ଆସେ। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଲଘୁ ଜୁଆର (Neap Tide):</b> ଶୁକ୍ଳ ଓ କୃଷ୍ଣ ପକ୍ଷର <mark class="vvimp">ଅଷ୍ଟମୀ (First &amp; Third Quarter)</mark> ଦିନ ସୂର୍ଯ୍ୟ ଓ ଚନ୍ଦ୍ର ପୃଥିବୀ ସହିତ <mark class="fact">90° ସମକୋଣ (Right angle)</mark> ରେ ରହନ୍ତି, ତେଣୁ ଜୁଆରର ଉଚ୍ଚତା ସବୁଠାରୁ କମ୍ ହୁଏ।</li>
+    <li><b>ଅତିରିକ୍ତ ତଥ୍ୟ:</b> କାନାଡାର <mark class="vvimp">ବେ ଅଫ୍ ଫଣ୍ଡି (Bay of Fundy)</mark> ରେ ବିଶ୍ୱର ସବୁଠାରୁ ଉଚ୍ଚ ଜୁଆର (15–16 m) ଦେଖାଯାଏ। <span class="badge">EXAM IMP</span></li>
+  </ul>
+
+  <h3>ଗ. ସମୁଦ୍ର ସ୍ରୋତ (Ocean Currents - Atlantic, Pacific &amp; Indian Ocean)</h3>
+  <p>ସମୁଦ୍ରରେ ନିର୍ଦ୍ଦିଷ୍ଟ ଦିଗକୁ ନିୟମିତ ଭାବେ ପ୍ରବାହିତ ହେଉଥିବା ବିଶାଳ ଜଳରାଶିକୁ <mark class="imp">ସମୁଦ୍ର ସ୍ରୋତ (Ocean Currents)</mark> କୁହାଯାଏ। <mark class="vvimp">ଯେଉଁଠାରେ ଉଷ୍ଣ (Warm) ଓ ଶୀତଳ (Cold) ସମୁଦ୍ର ସ୍ରୋତ ମିଳିତ ହୁଅନ୍ତି, ସେଠାରେ ଘନ କୁହୁଡ଼ି ସୃଷ୍ଟି ହୁଏ ଏବଂ ବିଶ୍ୱର ସର୍ବୋତ୍ତମ ମତ୍ସ୍ୟ କ୍ଷେତ୍ର (Best Fishing Grounds — ଯଥା: Newfoundland ନିକଟରେ Gulf Stream + Labrador Current ଏବଂ Japan ନିକଟରେ Kuroshio + Oyashio Current)</mark> ଗଢ଼ିଉଠେ। <span class="badge">OAVS PYQ</span></p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">ମହାସାଗର (Ocean)</th>
+          <th style="width: 39%;">ଉଷ୍ଣ ସମୁଦ୍ର ସ୍ରୋତ (Warm Currents)</th>
+          <th style="width: 39%;">ଶୀତଳ ସମୁଦ୍ର ସ୍ରୋତ (Cold Currents)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଆଟଲାଣ୍ଟିକ୍ ମହାସାଗର (Atlantic Ocean)</b></td>
+          <td>• <mark class="vvimp">ଗଲ୍ଫ ଷ୍ଟ୍ରିମ୍ (Gulf Stream)</mark><br>• ଉତ୍ତର ଆଟଲାଣ୍ଟିକ୍ ଡ୍ରିଫ୍ଟ (North Atlantic Drift — ୟୁରୋପ ବନ୍ଦରକୁ ବରଫମୁକ୍ତ ରଖେ)<br>• ବ୍ରାଜିଲ୍ ସ୍ରୋତ (Brazil Current)<br>• ଫ୍ଲୋରିଡା ସ୍ରୋତ (Florida Current)</td>
+          <td>• <mark class="vvimp">ଲାବ୍ରାଡର୍ ସ୍ରୋତ (Labrador Current)</mark><br>• <mark class="vvimp">କାନାରୀ ସ୍ରୋତ (Canary Current)</mark><br>• <mark class="vvimp">ବେଙ୍ଗୁଏଲା ସ୍ରୋତ (Benguela Current)</mark><br>• ଫକ୍‌ଲ୍ୟାଣ୍ଡ ସ୍ରୋତ (Falkland Current)<br>• ପୂର୍ବ ଗ୍ରୀନଲ୍ୟାଣ୍ଡ ସ୍ରୋତ</td>
+        </tr>
+        <tr>
+          <td><b>୨. ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean)</b></td>
+          <td>• <mark class="vvimp">କୁରୋଶିଓ ସ୍ରୋତ (Kuroshio / Japan Current)</mark><br>• ପୂର୍ବ ଅଷ୍ଟ୍ରେଲୀୟ ସ୍ରୋତ (East Australian Current)<br>• ଆଲାସ୍କା ସ୍ରୋତ (Alaska Current)<br>• ଏଲ୍ ନିନୋ (El Niño — ଅସ୍ଥାୟୀ ଉଷ୍ଣ ସ୍ରୋତ)</td>
+          <td>• <mark class="vvimp">ଓୟାଶିଓ / କୁରିଲ୍ ସ୍ରୋତ (Oyashio / Kuril Current)</mark><br>• <mark class="vvimp">ପେରୁ ବା ହମ୍ବୋଲ୍ଟ ସ୍ରୋତ (Peru / Humboldt Current)</mark><br>• <mark class="vvimp">କାଲିଫର୍ଣ୍ଣିଆ ସ୍ରୋତ (California Current)</mark></td>
+        </tr>
+        <tr>
+          <td><b>୩. ଭାରତ ମହାସାଗର (Indian Ocean)</b></td>
+          <td>• <mark class="vvimp">ଆଗୁଲହାସ୍ ସ୍ରୋତ (Agulhas Current)</mark><br>• ମୋଜାମ୍ବିକ୍ ସ୍ରୋତ (Mozambique Current)<br>• ମାଡାଗାସ୍କର ସ୍ରୋତ<br>• ଦକ୍ଷିଣ-ପଶ୍ଚିମ ମୌସୁମୀ ସ୍ରୋତ (ଗ୍ରୀଷ୍ମରେ ଦିଗ ବଦଳାଏ)</td>
+          <td>• <mark class="vvimp">ପଶ୍ଚିମ ଅଷ୍ଟ୍ରେଲୀୟ ସ୍ରୋତ (West Australian Current)</mark><br>• ସୋମାଲି ସ୍ରୋତ (Somali Current — ଗ୍ରୀଷ୍ମରେ ଶୀତଳ)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PART B: PRACTICAL GEOGRAPHY (MAPS, SCALES, RELIEF & GRAPHS) -->
+  <!-- ========================================================= -->
+  <h2>୪. ମାନଚିତ୍ର ଏବଂ ମାପନୀ (Maps &amp; Scales - Definition &amp; Classification)</h2>
+
+  <p><b>ମାନଚିତ୍ର (Map) କ'ଣ?</b> ସମଗ୍ର ପୃଥିବୀ କିମ୍ବା ଏହାର କୌଣସି ଅଂଶକୁ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ <mark class="vvimp">ମାପନୀ (Scale)</mark> ଏବଂ <mark class="imp">ଅଭିଷେପ (Projection)</mark> ଅନୁସାରେ ଏକ ସମତଳ ପୃଷ୍ଠ (Flat surface) ଉପରେ ଅଙ୍କିତ ଚିତ୍ରକୁ ମାନଚିତ୍ର କୁହାଯାଏ। ମାନଚିତ୍ର ଅଙ୍କନ ବିଜ୍ଞାନକୁ <mark class="vvimp">କାର୍ଟୋଗ୍ରାଫି (Cartography)</mark> କୁହାଯାଏ।</p>
+
+  <h3>କ. ମାନଚିତ୍ରର ଶ୍ରେଣୀବିଭାଗ (Classification of Maps - NCERT Class 6 &amp; 11)</h3>
+  <ul>
+    <li><b>୧. ମାପନୀ ଅନୁସାରେ (Based on Scale):</b>
+      <ul>
+        <li><b>ବୃହତ୍ ମାପନୀ ମାନଚିତ୍ର (Large-Scale Maps):</b> ଛୋଟ ଅଞ୍ଚଳକୁ ବହୁତ ସବିଶେଷ ତଥ୍ୟ ସହିତ ଦେଖାଏ — (i) <mark class="vvimp">କ୍ୟାଡାଷ୍ଟ୍ରାଲ୍ ମାନଚିତ୍ର (Cadastral Maps — ଗାଁର ଜମି, ପ୍ଲଟ୍, ଘରର ସୀମା ଦେଖାଏ)</mark>, (ii) <mark class="vvimp">ଭୂ-ପତ୍ରକ ବା ଟୋପୋଗ୍ରାଫିକାଲ୍ ମାନଚିତ୍ର (Topographical Maps — Survey of India ଦ୍ୱାରା ପ୍ରସ୍ତୁତ; ପ୍ରାକୃତିକ ଓ ସାଂସ୍କୃତିକ ଭୂ-ଆକୃତି ଦେଖାଏ)</mark>।</li>
+        <li><b>କ୍ଷୁଦ୍ର ମାପନୀ ମାନଚିତ୍ର (Small-Scale Maps):</b> ବିଶାଳ ଅଞ୍ଚଳ (ମହାଦେଶ, ବିଶ୍ୱ) କୁ କମ୍ ବିବରଣୀ ସହିତ ଦେଖାଏ — (i) <mark class="imp">କାନ୍ଥ ମାନଚିତ୍ର (Wall Maps)</mark>, (ii) <mark class="imp">ଆଟଲାସ୍ ମାନଚିତ୍ର (Atlas Maps)</mark>।</li>
+      </ul>
+    </li>
+    <li><b>୨. ଉଦ୍ଦେଶ୍ୟ / ବିଷୟବସ୍ତୁ ଅନୁସାରେ (Based on Function/Purpose):</b>
+      <ul>
+        <li><b>ଭୌତିକ ମାନଚିତ୍ର (Physical Maps):</b> ପର୍ବତ, ମାଳଭୂମି, ନଦୀ, ସମତଳ ଭୂମି ଦେଖାଏ।</li>
+        <li><b>ରାଜନୈତିକ ମାନଚିତ୍ର (Political Maps):</b> ଦେଶ, ରାଜ୍ୟ, ଜିଲ୍ଲା ଓ ସହରର ସୀମା ଦେଖାଏ।</li>
+        <li><b>ଥିମାଟିକ୍ ମାନଚିତ୍ର (Thematic Maps):</b> କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ବିଷୟ (ବର୍ଷା, ଜଙ୍ଗଲ, ଶିଳ୍ପ, ଜନସଂଖ୍ୟା, ସଡ଼କ) ଦେଖାଏ।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>ଖ. ମାପନୀ (Map Scale) ଓ ଏହାର ୩ଟି ପ୍ରକାର</h3>
+  <p><b>ମାପନୀ (Scale) କ'ଣ?</b> ମାନଚିତ୍ରରେ ଦୁଇଟି ସ୍ଥାନ ମଧ୍ୟରେ ଥିବା ଦୂରତା ଏବଂ ଭୂପୃଷ୍ଠରେ ସେହି ଦୁଇଟି ସ୍ଥାନ ମଧ୍ୟରେ ଥିବା ପ୍ରକୃତ ଦୂରତାର <mark class="vvimp">ଅନୁପାତ (Ratio between map distance and ground distance)</mark> କୁ ମାପନୀ କୁହାଯାଏ।</p>
+  <ol>
+    <li><b>ବିବରଣୀ ମାପନୀ (Statement of Scale):</b> ଶବ୍ଦରେ ପ୍ରକାଶ କରାଯାଏ — ଯଥା: <mark class="fact">1 cm = 10 km</mark>।</li>
+    <li><b>ପ୍ରତିନିଧି ଭଗ୍ନାଂଶ (Representative Fraction - R.F.):</b> ଏକକ-ମୁକ୍ତ (Unit-free) ସାର୍ବଜନୀନ ଅନୁପାତ — ଯଥା: <mark class="vvimp">1 : 50,000</mark> ବା <mark class="fact">1 / 1,00,000</mark> (ଏଠାରେ ଲବ / Numerator ସବୁବେଳେ 1 ରହେ)। <span class="badge">MOST ASKED</span></li>
+    <li><b>ରୈଖିକ ବା ଗ୍ରାଫିକାଲ୍ ମାପନୀ (Graphical / Linear Scale):</b> ଏକ ସରଳରେଖାକୁ ସମାନ ଭାଗରେ ବିଭକ୍ତ କରି ଦୂରତା ଦର୍ଶାଯାଏ (ମାନଚିତ୍ର ବଡ଼ ବା ଛୋଟ କଲେ ମଧ୍ୟ ଏହା ସଠିକ୍ ରହେ)।</li>
+  </ol>
+
+  <h3>ଗ. ଦିଗ ନିର୍ଣ୍ଣୟ ଓ ରୂଢ଼ି ସଙ୍କେତ (Finding Directions &amp; Conventional Signs)</h3>
+  <ul>
+    <li><b>ଦିଗ ନିର୍ଣ୍ଣୟ (Directions):</b> ମାନଚିତ୍ରର ଉପର ଡାହାଣ କୋଣରେ <b>'N'</b> ଥିବା ତୀର ଚିହ୍ନ <mark class="imp">ଉତ୍ତର ଦିଗ (North Line)</mark> ଦର୍ଶାଏ। ୪ଟି ପ୍ରଧାନ ଦିଗ (Cardinal Directions — North, South, East, West) ଏବଂ ୪ଟି ମଧ୍ୟବର୍ତ୍ତୀ ଦିଗ (NE, SE, SW, NW) ଅଛି। <mark class="imp">ଚୁମ୍ବକୀୟ କମ୍ପାସ୍ (Magnetic Compass)</mark> ସବୁବେଳେ ଉତ୍ତର-ଦକ୍ଷିଣ ଦିଗ ଦର୍ଶାଏ।</li>
+    <li><b>ରୂଢ଼ି ସଙ୍କେତ (Conventional Signs &amp; Symbols):</b> ଆନ୍ତର୍ଜାତୀୟ ବୁଝାମଣା ଅନୁଯାୟୀ ମାନଚିତ୍ରରେ ବିଭିନ୍ନ ଭୂ-ଆକୃତି ଓ ନିର୍ମାଣ (ଯଥା: ରେଳପଥ, ପୋଲ, ମନ୍ଦିର, ଚର୍ଚ୍ଚ, ପୋଷ୍ଟ ଅଫିସ୍ - PO, ପୋଲିସ ଷ୍ଟେସନ୍ - PS, କୂଅ, ଜଙ୍ଗଲ) ଦର୍ଶାଇବା ପାଇଁ ବ୍ୟବହୃତ ନିର୍ଦ୍ଦିଷ୍ଟ ଚିହ୍ନ ଓ ରଙ୍ଗ — <mark class="vvimp">ନୀଳ (Blue) = ଜଳରାଶି, ବାଦାମୀ (Brown) = ପର୍ବତ/ଉଚ୍ଚତା, ହଳଦିଆ (Yellow) = ମାଳଭୂମି, ସବୁଜ (Green) = ସମତଳ ଭୂମି/ଜଙ୍ଗଲ, ଲାଲ (Red) = ସଡ଼କ ଓ ବସତି</mark>।</li>
+  </ul>
+
+  <!-- SECTION 5: RELIEF REPRESENTATION ON MAPS -->
+  <h2>୫. ମାନଚିତ୍ରରେ ଭୂ-ଆକୃତି ଦର୍ଶାଇବାର କୌଶଳ (Techniques of Representing Relief Features)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 26%;">କୌଶଳ (Technique)</th>
+          <th style="width: 74%;">ବର୍ଣ୍ଣନା ଓ ବିଶେଷତ୍ୱ (NCERT Class 11 Practical Work)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ସମୋଚ୍ଚ ରେଖା (Contours)</b></td>
+          <td>ସମୁଦ୍ର ପତ୍ତନଠାରୁ <mark class="vvimp">ସମାନ ଉଚ୍ଚତା (Equal elevation / height)</mark> ବିଶିଷ୍ଟ ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା କାଳ୍ପନିକ ରେଖା। ଏହା ସବୁଠାରୁ ସଠିକ୍ ଓ ବୈଜ୍ଞାନିକ ପଦ୍ଧତି:<br>• <b>ପାଖାପାଖି Contours:</b> <mark class="imp">ଖଡ଼ା ଢାଲ (Steep slope)</mark> ଦର୍ଶାଏ।<br>• <b>ଦୂରରେ ଥିବା Contours:</b> <mark class="imp">ମୃଦୁ ଢାଲ (Gentle slope)</mark> ଦର୍ଶାଏ।<br>• <b>V-ଆକୃତି Contours:</b> ନଦୀ ଉପତ୍ୟକା (V-apex ଉପର ଆଡ଼କୁ ଥାଏ)। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୨. ହ୍ୟାଚୁର୍ସ (Hachures)</b></td>
+          <td>ପାହାଡ଼ର ଢାଲ ଦିଗରେ ଅଙ୍କିତ ଛୋଟ ଛୋଟ, ସରୁ ଓ ମୋଟା ଗାର। <mark class="imp">ଗାରଗୁଡ଼ିକ ମୋଟା ଓ ପାଖାପାଖି ଥିଲେ ଖଡ଼ା ଢାଲ</mark> ଏବଂ ପତଳା ଓ ଦୂରରେ ଥିଲେ ମୃଦୁ ଢାଲ ବୁଝାଏ (ଏହା ପ୍ରକୃତ ଉଚ୍ଚତା ଦିଏ ନାହିଁ)।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ପାହାଡ଼ ଛାୟାଙ୍କନ (Hill Shading)</b></td>
+          <td>ଉପର ବାମ କୋଣ (North-West) ରୁ ଆଲୋକ ପଡ଼ୁଥିବା କଳ୍ପନା କରି ଢାଲଗୁଡ଼ିକରେ ଛାୟା (Shadow) ଦେଇ ତ୍ରି-ଆୟାମୀ (3D) ପ୍ରଭାବ ସୃଷ୍ଟି କରିବା ପଦ୍ଧତି।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ସ୍ତରୀୟ ରଙ୍ଗ ପଦ୍ଧତି (Layer Tinting / Hypsometric Tints)</b></td>
+          <td>ଭିନ୍ନ ଭିନ୍ନ ଉଚ୍ଚତା ସ୍ତର ପାଇଁ ଭିନ୍ନ ଭିନ୍ନ ରଙ୍ଗ ବ୍ୟବହାର କରିବା (ଯଥା: ଗଭୀର ସମୁଦ୍ର ପାଇଁ ଗାଢ଼ ନୀଳ, ସମତଳ ପାଇଁ ସବୁଜ, ମାଳଭୂମି ପାଇଁ ହଳଦିଆ, ଉଚ୍ଚ ପର୍ବତ ପାଇଁ ଗାଢ଼ ବାଦାମୀ ଓ ତୁଷାର ଶିଖର ପାଇଁ ଧଳା)।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 6: REPRESENTATION OF CLIMATIC DATA -->
+  <h2>୬. ଜଳବାୟୁ ତଥ୍ୟର ଉପସ୍ଥାପନା (Representation of Climatic Data)</h2>
+
+  <ul>
+    <li><b>୧. ରେଖା ଏବଂ ସ୍ତମ୍ଭ ଚିତ୍ର / କ୍ଲାଇମୋଗ୍ରାଫ୍ (Line and Bar Graph / Climograph):</b>
+      <ul>
+        <li>କୌଣସି ସ୍ଥାନର ୧୨ ମାସର ଜଳବାୟୁ ତଥ୍ୟ ଦର୍ଶାଇବା ପାଇଁ ଗୋଟିଏ ଗ୍ରାଫ୍‌ରେ <mark class="vvimp">ତାପମାତ୍ରା (Temperature) କୁ ରେଖା ଚିତ୍ର (Line Graph)</mark> ଦ୍ୱାରା ଏବଂ <mark class="vvimp">ବୃଷ୍ଟିପାତ (Rainfall) କୁ ସ୍ତମ୍ଭ ଚିତ୍ର (Bar Graph)</mark> ଦ୍ୱାରା ଦର୍ଶାଯାଏ।</li>
+        <li><b>କ୍ଲାଇମୋଗ୍ରାଫ୍ (Climograph - Griffith Taylor):</b> ଏହା ଏକ ୧୨-ବାହୁ ବିଶିଷ୍ଟ ବହୁଭୁଜ ଗ୍ରାଫ୍ ଯେଉଁଥିରେ X-ଅକ୍ଷରେ <mark class="imp">ଆପେକ୍ଷିକ ଆର୍ଦ୍ରତା (Relative Humidity)</mark> ଏବଂ Y-ଅକ୍ଷରେ <mark class="imp">ୱେଟ୍ ବଲ୍ବ ତାପମାତ୍ରା (Wet Bulb Temperature)</mark> ଦର୍ଶାଯାଏ (ଏଥିରେ <i>Scorching, Muggy, Keen, Raw</i> ୪ଟି କୋଣ ଥାଏ)।</li>
+      </ul>
+    </li>
+    <li><b>୨. ସମରେଖା (Isolines / Isopleths):</b> ମାନଚିତ୍ରରେ ସମାନ ଜଳବାୟୁ ମାନ ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖା:
+      <ul>
+        <li><mark class="vvimp">ସମତାପ ରେଖା (Isotherms):</mark> ସମାନ <b>ତାପମାତ୍ରା (Temperature)</b> ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରେ।</li>
+        <li><mark class="vvimp">ସମଚାପ ରେଖା (Isobars):</mark> ସମାନ <b>ବାୟୁଚାପ (Atmospheric Pressure)</b> ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରେ।</li>
+        <li><mark class="vvimp">ସମବର୍ଷା ରେଖା (Isohyets):</mark> ସମାନ <b>ବୃଷ୍ଟିପାତ (Rainfall / Precipitation)</b> ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରେ। <span class="badge">MOST ASKED</span></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 7: ONE-LINERS -->
+  <h2>୭. TGT / SSC Previous Year ଓ ପରୀକ୍ଷା ଉପଯୋଗୀ ୩୦ଟି One-Liner ପ୍ରଶ୍ନୋତ୍ତର</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. ବିଶ୍ୱର ଗଭୀରତମ ସାମୁଦ୍ରିକ ଖାତ (Ocean Trench) କେଉଁଟି ଏବଂ ଏହା କେଉଁ ମହାସାଗରରେ ଅଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ମାରିଆନା ଟ୍ରେଞ୍ଚ (Mariana Trench — ~11,022 m)</mark>, ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean) ରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. ମହାସାଗରର ଯେଉଁ ସ୍ତରରେ ଗଭୀରତା ସହିତ ତାପମାତ୍ରା ଦ୍ରୁତ ଗତିରେ କମେ ଏବଂ ଯେଉଁ ସ୍ତରରେ ଲବଣତା ଦ୍ରୁତ ଗତିରେ ବଢ଼େ, ସେଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: ତାପମାତ୍ରା ହ୍ରାସ ସ୍ତର - <mark class="vvimp">ଥର୍ମୋକ୍ଲାଇନ୍ (Thermocline)</mark>; ଲବଣତା ବୃଦ୍ଧି ସ୍ତର - <mark class="vvimp">ହାଲୋକ୍ଲାଇନ୍ (Halocline)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. ବୃହତ୍ ଜୁଆର (Spring Tide) ଏବଂ ଲଘୁ ଜୁଆର (Neap Tide) କେବେ ଆସେ?</div><div class="qa-a">ଉତ୍ତର: Spring Tide - <mark class="vvimp">ଅମାବାସ୍ୟା ଓ ପୂର୍ଣ୍ଣିମା (New Moon &amp; Full Moon)</mark>; Neap Tide - <mark class="vvimp">ଅଷ୍ଟମୀ ତିଥିରେ (First &amp; Third Quarter — 90° angle)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. 'Gulf Stream', 'Labrador', 'Kuroshio' ଏବଂ 'Humboldt/Peru' କେଉଁ ପ୍ରକାର ସମୁଦ୍ର ସ୍ରୋତ?</div><div class="qa-a">ଉତ୍ତର: Gulf Stream ଓ Kuroshio - <mark class="imp">ଉଷ୍ଣ ସ୍ରୋତ (Warm)</mark>; Labrador ଓ Humboldt - <mark class="imp">ଶୀତଳ ସ୍ରୋତ (Cold)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ଗାଁର ଜମି ଓ ପ୍ଲଟ୍ ସୀମା ଦର୍ଶାଉଥିବା ବୃହତ୍ ମାପନୀ ମାନଚିତ୍ରକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">କ୍ୟାଡାଷ୍ଟ୍ରାଲ୍ ମାନଚିତ୍ର (Cadastral Map)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. ସମୁଦ୍ର ପତ୍ତନଠାରୁ ସମାନ ଉଚ୍ଚତା ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସମୋଚ୍ଚ ରେଖା (Contours)</mark> (ପାଖାପାଖି ଥିଲେ ଖଡ଼ା ଢାଲ ବୁଝାଏ)।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. ମାନଚିତ୍ରରେ ସମାନ ତାପମାତ୍ରା, ସମାନ ବାୟୁଚାପ ଏବଂ ସମାନ ବୃଷ୍ଟିପାତ ଦର୍ଶାଉଥିବା ରେଖାଗୁଡ଼ିକ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: ତାପମାତ୍ରା - <mark class="vvimp">Isotherms</mark>; ବାୟୁଚାପ - <mark class="vvimp">Isobars</mark>; ବୃଷ୍ଟିପାତ - <mark class="vvimp">Isohyets</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. (OAVS TGT PYQ) ମହାସାଗରର କେଉଁ ସ୍ତରରେ 'Asthenosphere' ବା ପ୍ରାବାର (Mantle) ର ଉପର ଅଂଶ ଅବସ୍ଥିତ ଏବଂ Moho discontinuity ରୁ ଏହା କେତେ ଗଭୀରତା ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">2,900 km</mark> ଗଭୀରତା ପର୍ଯ୍ୟନ୍ତ ବିସ୍ତୃତ।</div></div>
+    <div class="qa-card"><div class="qa-q">୯. (OAVS TGT PYQ) କେଉଁ ଦେଶରେ ସୁନାମି (Tsunamis) ର ସବୁଠାରୁ ଦୀର୍ଘକାଳୀନ ଐତିହାସିକ ରେକର୍ଡ ରହିଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଜାପାନ (Japan)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୦. (OAVS TGT PYQ) ଇସ୍ରାଏଲ୍‌ର ମୃତ ସାଗର (Dead Sea) ରେ ପହଁରନ୍ତା ବ୍ୟକ୍ତି ଭାସିପାରନ୍ତି କାହିଁକି ଏବଂ ପ୍ରତି ଲିଟର୍ ଜଳରେ ଲବଣତା ପରିମାଣ କେତେ?</div><div class="qa-a">ଉତ୍ତର: ଅତ୍ୟଧିକ ଲବଣତା ଯୋଗୁଁ; ପ୍ରତି ଲିଟର୍ ଜଳରେ ପ୍ରାୟ <mark class="fact">340 grams</mark> ଲବଣ ଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୧. (TGT / SSC PYQ) ମହାସାଗରୀୟ ଜଳରାଶିର ସବୁଠାରୁ ଚଉଡ଼ା ମହାଦେଶୀୟ ସୋପାନ (Continental Shelf) କେଉଁଟି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସାଇବେରିଆନ୍ ସେଲ୍‌ଫ (Siberian Shelf — ଆର୍କଟିକ୍ ମହାସାଗରରେ)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୨. (TGT / SSC PYQ) ସମୁଦ୍ର ଭିତରେ ଥିବା ଚେପଟା ଶୀର୍ଷ (Flat-topped) ବିଶିଷ୍ଟ ବୁଡ଼ି ରହିଥିବା ପର୍ବତକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଗୁୟଟ୍ (Guyot)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୩. (TGT / SSC PYQ) ପୃଥିବୀର ସବୁଠାରୁ ବଡ଼ ଓ ଗଭୀରତମ ମହାସାଗର କେଉଁଟି ଏବଂ ଏହାର ଆକୃତି କିପରି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean)</mark>; ଏହା ପ୍ରାୟ <mark class="imp">ତ୍ରିକୋଣାକାର (Triangular)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୪. (TGT / SSC PYQ) କେଉଁ ମହାସାଗରର ଆକୃତି ଇଂରାଜୀ 'S' ଅକ୍ଷର ଭଳି ଏବଂ ଏହା ବିଶ୍ୱର ବ୍ୟସ୍ତତମ ବାଣିଜ୍ୟ ମହାସାଗର?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଆଟଲାଣ୍ଟିକ୍ ମହାସାଗର (Atlantic Ocean)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୫. (TGT / SSC PYQ) କେଉଁ ମହାସାଗରର ନାମ ଏକ ଦେଶର ନାମ ଅନୁସାରେ ରଖାଯାଇଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭାରତ ମହାସାଗର (Indian Ocean)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୬. (TGT / SSC PYQ) ବଙ୍ଗୋପସାଗର (Bay of Bengal) ଅପେକ୍ଷା ଆରବ ସାଗର (Arabian Sea) ରେ ଲବଣତା ଅଧିକ କାହିଁକି?</div><div class="qa-a">ଉତ୍ତର: ବଙ୍ଗୋପସାଗରରେ ବଡ଼ ନଦୀ (ଗଙ୍ଗା, ବ୍ରହ୍ମପୁତ୍ର) ର ମଧୁର ଜଳ ଅଧିକ ମିଶୁଥିବାରୁ ଓ ବାଷ୍ପୀଭବନ କମ୍ ଥିବାରୁ ସେଠାରେ ଲବଣତା କମ୍ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୭. (TGT / SSC PYQ) 'El Niño' (ଏଲ୍ ନିନୋ) କେଉଁ ମହାସାଗରରେ ଦେଖାଯାଉଥିବା ଏକ ଅସ୍ଥାୟୀ ଉଷ୍ଣ ସ୍ରୋତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean — ପେରୁ/ଇକ୍ୱେଡର୍ ଉପକୂଳ ନିକଟରେ)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୮. (TGT / SSC PYQ) 'Grand Banks' ଏବଂ 'Dogger Bank' କେଉଁ ମହାସାଗରରେ ଅବସ୍ଥିତ ପ୍ରସିଦ୍ଧ ମତ୍ସ୍ୟ କ୍ଷେତ୍ର?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଆଟଲାଣ୍ଟିକ୍ ମହାସାଗର (Atlantic Ocean)</mark> (Grand Banks — ଉତ୍ତର-ପଶ୍ଚିମ ଆଟଲାଣ୍ଟିକ୍; Dogger Bank — ଉତ୍ତର ସାଗର/North Sea) ।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୯. (TGT / SSC PYQ) 'Agulhas Current' ଏବଂ 'Mozambique Current' କେଉଁ ମହାସାଗରର ଉଷ୍ଣ ସ୍ରୋତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭାରତ ମହାସାଗର (Indian Ocean)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୦. (TGT / SSC PYQ) 'Canary Current' ଏବଂ 'Benguela Current' କେଉଁ ମହାସାଗରର ଶୀତଳ ସ୍ରୋତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଆଟଲାଣ୍ଟିକ୍ ମହାସାଗର (Atlantic Ocean)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୧. (TGT / SSC PYQ) 'Oyashio Current' ଏବଂ 'California Current' କେଉଁ ମହାସାଗରର ଶୀତଳ ସ୍ରୋତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ପ୍ରଶାନ୍ତ ମହାସାଗର (Pacific Ocean)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୨. (TGT / SSC PYQ) ସମୁଦ୍ରରେ ଜୁଆର-ଭଟ୍ଟା (Tides) ସୃଷ୍ଟି ହେବାର ଦୁଇଟି ପ୍ରମୁଖ କାରଣ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: ଚନ୍ଦ୍ର ଓ ସୂର୍ଯ୍ୟର <mark class="imp">ମାଧ୍ୟାକର୍ଷଣ ବଳ (Gravitational pull)</mark> ଏବଂ ପୃଥିବୀର <mark class="imp">କେନ୍ଦ୍ରାପସାରୀ ବଳ (Centrifugal force)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୩. (TGT / SSC PYQ) ସୂର୍ଯ୍ୟ, ଚନ୍ଦ୍ର ଓ ପୃଥିବୀ ଗୋଟିଏ ସରଳରେଖାରେ ରହିଲେ କେଉଁ ଜୁଆର ହୁଏ — Spring Tide ନା Neap Tide?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ବୃହତ୍ ଜୁଆର (Spring Tide — Syzygy)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୪. (TGT / SSC PYQ) ଭାରତର ସର୍ଭେ ଅଫ୍ ଇଣ୍ଡିଆ (Survey of India) କେଉଁ ପ୍ରକାର ମାନଚିତ୍ର ପ୍ରସ୍ତୁତ କରେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଭୂ-ପତ୍ରକ ବା ଟୋପୋଗ୍ରାଫିକାଲ୍ ମାନଚିତ୍ର (Topographical Maps)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୫. (TGT / SSC PYQ) 'Representative Fraction (R.F.)' ମାପନୀର ଲବ (Numerator) ସାଧାରଣତଃ କେତେ ରଖାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">1</mark> (ଯଥା: 1 : 50,000) ।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୬. (TGT / SSC PYQ) ମାନଚିତ୍ରରେ ଜଳରାଶି, ପର୍ବତ/ଉଚ୍ଚତା ଏବଂ ସଡ଼କ/ବସତି ଦର୍ଶାଇବା ପାଇଁ କେଉଁ ରଙ୍ଗ ବ୍ୟବହୃତ ହୁଏ?</div><div class="qa-a">ଉତ୍ତର: ଜଳରାଶି - <mark class="imp">ନୀଳ (Blue)</mark>; ପର୍ବତ/ଉଚ୍ଚତା - <mark class="imp">ବାଦାମୀ (Brown)</mark>; ସଡ଼କ/ବସତି - <mark class="imp">ଲାଲ (Red)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୭. (TGT / SSC PYQ) Contour ରେଖାଗୁଡ଼ିକ ପରସ୍ପରଠାରୁ ବହୁତ ପାଖାପାଖି ଥିଲେ ଏହା କେଉଁ ଢାଲକୁ ଦର୍ଶାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଖଡ଼ା ଢାଲ (Steep Slope)</mark> (ଏବଂ ଦୂରରେ ଥିଲେ Gentle slope ଦର୍ଶାଏ) ।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୮. (TGT / SSC PYQ) 'Climograph' ତତ୍ତ୍ୱ କେଉଁ ଭୂଗୋଳବିତ୍ ଦେଇଥିଲେ ଏବଂ ଏଥିରେ କେଉଁ ଦୁଇଟି ଉପାଦାନ ଦର୍ଶାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଗ୍ରିଫିଥ୍ ଟେଲର୍ (Griffith Taylor)</mark>; <mark class="imp">Relative Humidity</mark> ଏବଂ <mark class="imp">Wet Bulb Temperature</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨୯. (TGT / SSC PYQ) ସମାନ ବୃଷ୍ଟିପାତ (Equal rainfall) ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ସମବର୍ଷା ରେଖା (Isohyets)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩୦. (TGT / SSC PYQ) ସମାନ ସମୁଦ୍ର ଜଳ ଲବଣତା (Equal salinity) ଥିବା ସ୍ଥାନଗୁଡ଼ିକୁ ସଂଯୋଗ କରୁଥିବା ରେଖାକୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଆଇସୋହାଲାଇନ୍ (Isohaline)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
