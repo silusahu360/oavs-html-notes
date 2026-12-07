@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ଉତ୍ପାଦନ ଶିଳ୍ପ (Manufacturing Industries) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): ଉତ୍ପାଦନ ଶିଳ୍ପ (Manufacturing Industries)</h1>
+    <p>Classification, Locational Factors, Types &amp; Distribution, Industrial Clusters of India, Sugar, Cotton Textile, Iron &amp; Steel, Chemicals &amp; Electronics | NCERT + 55 PYQ One-Liners</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ସ୍ଥାନ / ଉଦାହରଣ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: CLASSIFICATION OF MANUFACTURING INDUSTRIES -->
+  <h2>୧. ଉତ୍ପାଦନ ଶିଳ୍ପର ଶ୍ରେଣୀବିଭାଗ (Classification of Manufacturing Industries)</h2>
+
+  <p><b>ଉତ୍ପାଦନ (Manufacturing) କ'ଣ?</b> କଞ୍ଚାମାଲ (Raw materials) କୁ ଅଧିକ ମୂଲ୍ୟଯୁକ୍ତ ଓ ବ୍ୟବହାର ଉପଯୋଗୀ ଦ୍ରବ୍ୟରେ ପରିଣତ କରିବାକୁ ଉତ୍ପାଦନ କୁହାଯାଏ। ଏହା <mark class="vvimp">ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ର (Secondary Sector)</mark> ର ଅଂଶ ଏବଂ ଦେଶର ଅର୍ଥନୈତିକ ବିକାଶର ମେରୁଦଣ୍ଡ।</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ଶ୍ରେଣୀବିଭାଗର ଆଧାର</th>
+          <th style="width: 76%;">ପ୍ରକାରଭେଦ ଓ ଉଦାହରଣ (NCERT Class 8, 10 &amp; 12)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. କଞ୍ଚାମାଲ ଆଧାରରେ (Raw Material)</b></td>
+          <td>• <mark class="imp">କୃଷିଭିତ୍ତିକ (Agro-based):</mark> ସୂତା, ଝୋଟ, ଚିନି, ଚା, କଫି, ଖାଇବା ତେଲ।<br>• <mark class="imp">ଖଣିଜଭିତ୍ତିକ (Mineral-based):</mark> ଲୌହ-ଇସ୍ପାତ, ସିମେଣ୍ଟ, ଆଲୁମିନିୟମ୍, ପେଟ୍ରୋକେମିକାଲ୍, ମେସିନ୍ ଟୁଲ୍ସ।<br>• <mark class="imp">ସାମୁଦ୍ରିକ (Marine-based):</mark> ସାମୁଦ୍ରିକ ମାଛ ଓ ଖାଦ୍ୟ ପ୍ରକ୍ରିୟାକରଣ।<br>• <mark class="imp">ବନଜାତ / ଜଙ୍ଗଲଭିତ୍ତିକ (Forest-based):</mark> କାଗଜ, ଔଷଧ, ଆସବାବପତ୍ର, ଲାଖ।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ଆକାର / ପୁଞ୍ଜି ନିବେଶ ଆଧାରରେ (Size / Capital)</b></td>
+          <td>• <mark class="imp">କୁଟୀର ଶିଳ୍ପ (Cottage / Household):</mark> ପରିବାର ସଦସ୍ୟଙ୍କ ଦ୍ୱାରା ଘରେ ହାତରେ ବା ଛୋଟ ଉପକରଣରେ ତିଆରି (ଯଥା: ହସ୍ତତନ୍ତ, ମାଟି ପାତ୍ର, ବାଉଁଶ କାମ)।<br>• <mark class="imp">କ୍ଷୁଦ୍ର ଶିଳ୍ପ (Small-scale):</mark> କମ୍ ପୁଞ୍ଜି ଓ ଶ୍ରମିକ (ଯଥା: ବୟନ, ଖେଳନା, ଛୋଟ ଇଞ୍ଜିନିୟରିଂ)।<br>• <mark class="imp">ବୃହତ୍ ଶିଳ୍ପ (Large-scale):</mark> ବହୁତ ପୁଞ୍ଜି, ବଡ଼ କାରଖାନା ଓ ଅଧିକ ଶ୍ରମିକ (ଯଥା: ଲୌହ-ଇସ୍ପାତ, ଅଟୋମୋବାଇଲ୍, ପେଟ୍ରୋକେମିକାଲ୍)।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ମାଲିକାନା ଆଧାରରେ (Ownership)</b></td>
+          <td>• <mark class="imp">ସରକାରୀ / ରାଷ୍ଟ୍ରାୟତ୍ତ (Public Sector):</mark> BHEL, SAIL, GAIL।<br>• <mark class="imp">ଘରୋଇ (Private Sector):</mark> TISCO/Tata Steel, Reliance, Bajaj Auto।<br>• <mark class="imp">ସଂଯୁକ୍ତ (Joint Sector):</mark> ସରକାର ଓ ଘରୋଇ ଉଦ୍ୟୋଗର ମିଳିତ (ଯଥା: Oil India Ltd - OIL)।<br>• <mark class="vvimp">ସମବାୟ (Cooperative Sector):</mark> କଞ୍ଚାମାଲ ଯୋଗାଣକାରୀ ବା ଉତ୍ପାଦକଙ୍କ ଦ୍ୱାରା ପରିଚାଳିତ — <mark class="fact">ମହାରାଷ୍ଟ୍ରର ଚିନି ଶିଳ୍ପ, ଗୁଜରାଟର ଆନନ୍ଦ / AMUL (ଦୁଗ୍ଧ ସମବାୟ)</mark>। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୪. କଞ୍ଚାମାଲ ଓ ପ୍ରସ୍ତୁତ ଦ୍ରବ୍ୟର ଓଜନ ଆଧାରରେ</b></td>
+          <td>• <mark class="vvimp">ଓଜନିଆ ବା ସ୍ଥଳ-ନିର୍ଭରଶୀଳ (Weight-losing / Raw-material localized):</mark> ପ୍ରସ୍ତୁତ ଦ୍ରବ୍ୟର ଓଜନ କଞ୍ଚାମାଲଠାରୁ କମ୍ ହୁଏ, ତେଣୁ କଞ୍ଚାମାଲ ଉତ୍ସ ନିକଟରେ ସ୍ଥାପିତ ହୁଏ — <mark class="fact">ଲୌହ-ଇସ୍ପାତ, ଚିନି, ସିମେଣ୍ଟ, କାଗଜ</mark>।<br>• <mark class="vvimp">ଓଜନ-ବର୍ଦ୍ଧକ ବା ବଜାର-ନିର୍ଭରଶୀଳ (Weight-gaining / Market-oriented):</mark> ପ୍ରସ୍ତୁତ ଦ୍ରବ୍ୟର ଓଜନ ବା ଆୟତନ କଞ୍ଚାମାଲଠାରୁ ବଢ଼େ — <mark class="fact">ପେୟ, ଅଟୋମୋବାଇଲ୍, ବେକରୀ</mark>।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 2: LOCATIONAL FACTORS -->
+  <h2>୨. ଶିଳ୍ପ ଅବସ୍ଥାନକୁ ପ୍ରଭାବିତ କରୁଥିବା କାରକ (Locational Factors of Industries)</h2>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ୱେବର୍‌ଙ୍କ ଶିଳ୍ପ ଅବସ୍ଥାନ ତତ୍ତ୍ୱ (Alfred Weber - Least Cost Theory, 1909)</div>
+    <p>ଜର୍ମାନ ଭୂଗୋଳବିତ୍ ଆଲଫ୍ରେଡ୍ ୱେବର୍‌ଙ୍କ ମତରେ ଶିଳ୍ପ ସେହି ସ୍ଥାନରେ ସ୍ଥାପିତ ହୁଏ ଯେଉଁଠାରେ <mark class="vvimp">ମୋଟ ପରିବହନ ଖର୍ଚ୍ଚ (Transportation Cost) ଓ ଶ୍ରମ ଖର୍ଚ୍ଚ (Labour Cost) ସର୍ବନିମ୍ନ</mark> ହୁଏ।</p>
+    <ul>
+      <li><b>ଭୌତିକ କାରକ:</b> କଞ୍ଚାମାଲର ଉପଲବ୍ଧତା, ଶକ୍ତି/ବିଦ୍ୟୁତ୍ ଯୋଗାଣ, ଜଳ (ଶୀତଳୀକରଣ ଓ ପ୍ରକ୍ରିୟାକରଣ ପାଇଁ), ଜଳବାୟୁ (ଯଥା: ସୂତା ବସ୍ତ୍ର ପାଇଁ ଆର୍ଦ୍ର ଜଳବାୟୁ) ଓ ଜମି।</li>
+      <li><b>ଅ-ଭୌତିକ ବା ମାନବୀୟ କାରକ:</b> ବଜାର (Market), ଶ୍ରମିକ (Labour), ପରିବହନ ଓ ଯୋଗାଯୋଗ (Transport &amp; Communication), ପୁଞ୍ଜି (Capital), ବ୍ୟାଙ୍କିଙ୍ଗ୍, ସରକାରୀ ନୀତି (Subsidies, SEZs, Tax incentives) ଏବଂ <mark class="imp">ଆଗ୍ଲୋମେରେସନ୍ ଅର୍ଥନୀତି (Agglomeration Economies — ଗୋଟିଏ ସ୍ଥାନରେ ଅନେକ ଶିଳ୍ପ ଥିଲେ ମିଳିତ ସୁବିଧା ମିଳେ)</mark>।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 3: INDUSTRIAL CLUSTERS OF INDIA -->
+  <h2>୩. ଭାରତର ପ୍ରମୁଖ ଶିଳ୍ପ କ୍ଲଷ୍ଟର ବା ଶିଳ୍ପ ଅଞ୍ଚଳ (Major Industrial Clusters / Regions of India)</h2>
+
+  <ul>
+    <li><b>୧. ମୁମ୍ବାଇ-ପୁଣେ ଅଞ୍ଚଳ (Mumbai-Pune Region):</b> ବ୍ରିଟିଶ ସମୟରେ ସୂତା ବସ୍ତ୍ର ଶିଳ୍ପରୁ ଆରମ୍ଭ ହୋଇ ଆଜି ପେଟ୍ରୋକେମିକାଲ୍, ଔଷଧ, ଇଞ୍ଜିନିୟରିଂ, ଅଟୋମୋବାଇଲ୍ ଓ IT ହବ୍‌ରେ ପରିଣତ।</li>
+    <li><b>୨. ହୁଗୁଳି ଅଞ୍ଚଳ (Hugli Industrial Region — ପଶ୍ଚିମବଙ୍ଗ):</b> କୋଲକାତା ବନ୍ଦର, ଶସ୍ତା ଶ୍ରମ, ଆଭ୍ୟନ୍ତରୀଣ ଜଳପଥ ଓ କୋଇଲା ସୁବିଧା ଯୋଗୁଁ <mark class="vvimp">ଝୋଟ ଶିଳ୍ପ (Jute Industry)</mark> ର ପ୍ରମୁଖ କେନ୍ଦ୍ର।</li>
+    <li><b>୩. ବାଙ୍ଗାଲୋର-ତାମିଲନାଡୁ ଅଞ୍ଚଳ (Bengaluru-Chennai-Coimbatore):</b> ଶସ୍ତା ବିଦ୍ୟୁତ୍ (Pykara hydro project) ଓ ଦକ୍ଷ ମାନବ ସମ୍ବଳ; ବାଙ୍ଗାଲୋରକୁ <mark class="vvimp">"ଭାରତର ସିଲିକନ୍ ଭ୍ୟାଲି" (Silicon Valley of India)</mark> ଏବଂ କୋଏମ୍ବାଟୁରକୁ <mark class="imp">"ଦକ୍ଷିଣ ଭାରତର ମାନଚେଷ୍ଟର"</mark> କୁହାଯାଏ।</li>
+    <li><b>୪. ଗୁଜରାଟ ଅଞ୍ଚଳ (Ahmedabad-Vadodara-Surat):</b> କପା ଚାଷ, କଣ୍ଡଲା/ମୁନ୍ଦ୍ରା ବନ୍ଦର ଓ ପେଟ୍ରୋକେମିକାଲ୍ (Jamnagar, Vadodara, Ankleshwar) ପାଇଁ ପ୍ରସିଦ୍ଧ। ଅହମ୍ମଦାବାଦକୁ <mark class="vvimp">"ଭାରତର ମାନଚେଷ୍ଟର" (Manchester of India)</mark> କୁହାଯାଏ। <span class="badge">MOST ASKED</span></li>
+    <li><b>୫. ଛୋଟନାଗପୁର ଅଞ୍ଚଳ (Chotanagpur Region — ଝାଡ଼ଖଣ୍ଡ, ଓଡ଼ିଶା, ପଶ୍ଚିମବଙ୍ଗ):</b> କୋଇଲା, ଲୌହ ପଥର, ମାଙ୍ଗାନିଜ୍, ବକ୍ସାଇଟ୍ ଓ ତମ୍ବା ପ୍ରଚୁର ଥିବାରୁ <mark class="vvimp">ଭାରୀ ଧାତବ ଓ ଇସ୍ପାତ ଶିଳ୍ପ (Heavy Metallurgical &amp; Iron-Steel)</mark> ର ପ୍ରମୁଖ କେନ୍ଦ୍ର।</li>
+    <li><b>୬. ଗୁରୁଗ୍ରାମ-ଦିଲ୍ଲୀ-ମିରଟ ଅଞ୍ଚଳ (Gurugram-Delhi-Meerut):</b> ବଜାର, ଉତ୍ତମ ସଡ଼କ/ରେଳ ସଂଯୋଗ ଓ ଦକ୍ଷ ଶ୍ରମିକ; ହାଲୁକା ଇଞ୍ଜିନିୟରିଂ, ଅଟୋମୋବାଇଲ୍, ଇଲେକ୍ଟ୍ରୋନିକ୍ସ ଓ ସଫ୍ଟୱେର୍।</li>
+  </ul>
+
+  <!-- SECTION 4: SPECIFIC INDUSTRIES -->
+  <h2>୪. ପ୍ରମୁଖ ଶିଳ୍ପଗୁଡ଼ିକର ଉତ୍ପାଦନ ଓ ବଣ୍ଟନ (Sugar, Cotton, Iron &amp; Steel, Chemicals &amp; Electronics)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">ଶିଳ୍ପ (Industry)</th>
+          <th style="width: 78%;">ଉତ୍ପାଦନ ବୈଶିଷ୍ଟ୍ୟ ଓ ପ୍ରମୁଖ ବଣ୍ଟନ କେନ୍ଦ୍ର (NCERT Class 8, 10 &amp; 12)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଚିନି ଶିଳ୍ପ (Sugar Industry)</b></td>
+          <td>ଆଖୁ ଏକ <mark class="vvimp">ଓଜନିଆ ଓ ଶୀଘ୍ର ଶୁଖିଯାଉଥିବା / ସୁକ୍ରୋଜ୍ କମିଯାଉଥିବା (Weight-losing &amp; perishable)</mark> କଞ୍ଚାମାଲ, ତେଣୁ କାରଖାନା ଆଖୁ ଚାଷ ଅଞ୍ଚଳ ନିକଟରେ ରହେ। ଭାରତ ବିଶ୍ୱର ପ୍ରମୁଖ ଚିନି/ଆଖୁ ଉତ୍ପାଦନକାରୀ ଦେଶ।<br>• <b>କେନ୍ଦ୍ର:</b> <mark class="fact">ଉତ୍ତର ପ୍ରଦେଶ, ମହାରାଷ୍ଟ୍ର, କର୍ଣ୍ଣାଟକ, ତାମିଲନାଡୁ, ବିହାର</mark>। ଦକ୍ଷିଣ ଭାରତରେ ଚିନି ଶିଳ୍ପ ବଢ଼ୁଛି କାରଣ ସେଠାରେ ସୁକ୍ରୋଜ୍ ଅଧିକ ଓ ପେଡ଼ା ଋତୁ ଲମ୍ବା।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ସୂତା ବସ୍ତ୍ର ଶିଳ୍ପ (Cotton Textile Industry)</b></td>
+          <td>ଭାରତର <mark class="vvimp">ସର୍ବପୁରାତନ ଓ ସର୍ବାଧିକ ରୋଜଗାର ସୃଷ୍ଟିକାରୀ ଶିଳ୍ପ</mark> (କୃଷି ପରେ ଦ୍ୱିତୀୟ ବୃହତ୍ତମ) । ପ୍ରଥମ ସଫଳ ଆଧୁନିକ କାରଖାନା <mark class="fact">୧୮୫୪ ରେ ମୁମ୍ବାଇରେ</mark> ସ୍ଥାପିତ ହୋଇଥିଲା।<br>• <b>କେନ୍ଦ୍ର:</b> <mark class="vvimp">ମୁମ୍ବାଇ, ଅହମ୍ମଦାବାଦ ("Manchester of India"), ସୁରଟ, ନାଗପୁର, କୋଏମ୍ବାଟୁର ("Manchester of South India"), କାନପୁର ("Manchester of North India"), କୋଲକାତା</mark>। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୩. ଲୌହ ଏବଂ ଇସ୍ପାତ ଶିଳ୍ପ (Iron &amp; Steel Industry)</b></td>
+          <td>ଏହାକୁ <mark class="vvimp">"ମୌଳିକ ବା ପ୍ରମୁଖ ଶିଳ୍ପ" (Basic / Key Industry)</mark> କୁହାଯାଏ, କାରଣ ଅନ୍ୟ ସମସ୍ତ ଶିଳ୍ପ (ମେସିନ୍, ରେଳ, ନିର୍ମାଣ, ଅଟୋମୋବାଇଲ୍) ଇସ୍ପାତ ଉପରେ ନିର୍ଭର କରନ୍ତି। କଞ୍ଚାମାଲ ଅନୁପାତ: <mark class="fact">ଲୌହ ପଥର : କୋଇଲା : ଚୂନ ପଥର ≈ 4 : 2 : 1</mark>।<br>• <b>ପ୍ରମୁଖ କେନ୍ଦ୍ର:</b> <mark class="vvimp">Jamshedpur (TISCO - 1907, Subarnarekha/Kharkai), Burnpur (IISCO), Bhilai (Chhattisgarh - USSR), Durgapur (WB - UK), Rourkela (Odisha - Germany), Bokaro (Jharkhand - USSR), Visakhapatnam (AP - ପ୍ରଥମ ଉପକୂଳ ଇସ୍ପାତ କାରଖାନା), Salem (Tamil Nadu)</mark>। <span class="badge">OAVS PYQ</span></td>
+        </tr>
+        <tr>
+          <td><b>୪. ରାସାୟନିକ ଶିଳ୍ପ (Chemical Industry)</b></td>
+          <td>ଭାରତର ଦ୍ରୁତ ଅଭିବୃଦ୍ଧିଶୀଳ ଶିଳ୍ପ — (i) <mark class="imp">ଅଜୈବିକ ରସାୟନ (Inorganic — Sulphuric acid, Nitric acid, Soda ash, Caustic soda)</mark> ଏବଂ (ii) <mark class="imp">ଜୈବିକ ରସାୟନ / ପେଟ୍ରୋକେମିକାଲ୍ (Organic / Petrochemicals — Synthetic fibres, plastics, dyes, drugs, fertilisers)</mark>।<br>• <b>କେନ୍ଦ୍ର:</b> <mark class="fact">Jamnagar, Vadodara, Ankleshwar (Gujarat), Mumbai, Thane (Maharashtra), Bharuch, Haldia, Chennai</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ଇଲେକ୍ଟ୍ରୋନିକ୍ସ ଓ IT ଶିଳ୍ପ (Electronics &amp; IT Industry)</b></td>
+          <td>ଟ୍ରାନ୍ଜିଷ୍ଟର, TV, ମୋବାଇଲ୍, ସେମିକଣ୍ଡକ୍ଟର୍, କମ୍ପ୍ୟୁଟର୍, ଟେଲିକମ୍ ଓ ସଫ୍ଟୱେର୍ ସେବା। ଏହା ବୈଦେଶିକ ମୁଦ୍ରା ଆୟ ଓ ରୋଜଗାର ପାଇଁ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।<br>• <b>ପ୍ରମୁଖ ହବ୍:</b> <mark class="vvimp">Bengaluru ("Electronic Capital / Silicon Valley of India"), Hyderabad ("Cyberabad"), Pune, Mumbai, Chennai, Noida / Gurugram</mark>।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 5: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୫. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ 55ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (SSC / TGT PYQ) Which industry is known as the 'Basic' or 'Key' industry because all other industries depend on its machinery?</div><div class="qa-a"><b>Answer: Iron and Steel Industry (ଲୌହ ଓ ଇସ୍ପାତ ଶିଳ୍ପ).</b><br>ବ୍ୟାଖ୍ୟା: କଳକାରଖାନା, ରେଳପଥ, ପୋଲ ଓ ଯନ୍ତ୍ରପାତି ତିଆରି ପାଇଁ ଇସ୍ପାତ ମୌଳିକ ଭିତ୍ତିଭୂମି ଯୋଗାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (SSC / Railway PYQ) Which city is known as the 'Manchester of India' and which is the 'Manchester of South India'?</div><div class="qa-a"><b>Answer: Ahmedabad ('Manchester of India'); Coimbatore ('Manchester of South India').</b><br>ବ୍ୟାଖ୍ୟା: ଉଭୟ ସହର ସୂତା ବସ୍ତ୍ର ଉତ୍ପାଦନ (Cotton Textile) ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (SSC / DSSSB PYQ) Which city is known as the 'Electronic Capital' or 'Silicon Valley of India'?</div><div class="qa-a"><b>Answer: Bengaluru (Karnataka).</b><br>ବ୍ୟାଖ୍ୟା: ସୂଚନା ପ୍ରଯୁକ୍ତିବିଦ୍ୟା (IT) ଓ ଇଲେକ୍ଟ୍ରୋନିକ୍ସ ଶିଳ୍ପରେ ବାଙ୍ଗାଲୋର ଭାରତର ପ୍ରମୁଖ କେନ୍ଦ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (SSC / TGT PYQ) Who propounded the 'Least Cost Theory' of industrial location in 1909?</div><div class="qa-a"><b>Answer: Alfred Weber (German geographer).</b><br>ବ୍ୟାଖ୍ୟା: ୱେବର୍‌ଙ୍କ ମତରେ ପରିବହନ ଓ ଶ୍ରମ ଖର୍ଚ୍ଚ ସର୍ବନିମ୍ନ ଥିବା ସ୍ଥାନରେ ଶିଳ୍ପ ଗଢ଼ିଉଠେ।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (OAVS / Odisha Exam PYQ) On which river banks is Tata Iron and Steel Company (TISCO, Jamshedpur) located?</div><div class="qa-a"><b>Answer: Subarnarekha and Kharkai rivers (Jamshedpur, Jharkhand — established in 1907 by J.N. Tata).</b><br>ବ୍ୟାଖ୍ୟା: ସୁବର୍ଣ୍ଣରେଖା ଓ ଖରକାଇ ନଦୀରୁ ଏହା ଜଳ ପାଏ ଏବଂ ଝରିଆ/ନୂଆମୁଣ୍ଡିରୁ କୋଇଲା/ଲୁହା ପାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (SSC / Railway PYQ) Match India's major steel plants with foreign collaborations: Rourkela, Bhilai, Durgapur, and Bokaro.</div><div class="qa-a"><b>Answer: Rourkela — West Germany; Bhilai — erstwhile USSR; Durgapur — United Kingdom (UK); Bokaro — erstwhile USSR.</b><br>ବ୍ୟାଖ୍ୟା: ଦ୍ୱିତୀୟ ଓ ତୃତୀୟ ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା ସମୟରେ ଏହି ଇସ୍ପାତ କାରଖାନାଗୁଡ଼ିକ ସ୍ଥାପିତ ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / TGT PYQ) Which is the first shore-based (coastal) integrated steel plant in India?</div><div class="qa-a"><b>Answer: Visakhapatnam Steel Plant (Andhra Pradesh).</b><br>ବ୍ୟାଖ୍ୟା: ବନ୍ଦର ନିକଟରେ ଥିବାରୁ ଏହାକୁ କଞ୍ଚାମାଲ ଆମଦାନୀ ଓ ଇସ୍ପାତ ରପ୍ତାନୀରେ ସୁବିଧା ମିଳେ।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (SSC / State Exam PYQ) Why is the Sugar Industry considered a seasonal and weight-losing industry?</div><div class="qa-a"><b>Answer: Because sugarcane loses sucrose content after harvesting/transport and crushing occurs mainly during the harvest season.</b><br>ବ୍ୟାଖ୍ୟା: ତେଣୁ ଚିନି କାରଖାନା ଆଖୁ ଚାଷ ଅଞ୍ଚଳ ନିକଟରେ ସ୍ଥାପିତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / Railway PYQ) Why is the sugar industry shifting towards peninsular India (Maharashtra, Karnataka, Tamil Nadu)?</div><div class="qa-a"><b>Answer: Higher sucrose content in cane, longer crushing season due to frost-free climate, and successful cooperative sugar mills.</b><br>ବ୍ୟାଖ୍ୟା: ଦକ୍ଷିଣ ଭାରତରେ ଶୀତ କମ୍ ଥିବାରୁ ଆଖୁ ପେଡ଼ା ସମୟ ଅଧିକ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (SSC / DSSSB PYQ) Which industrial region in India is the hub of the Jute industry, and why?</div><div class="qa-a"><b>Answer: Hugli Basin (West Bengal) — due to proximity to jute-producing areas, cheap water transport, abundant water for processing, and Kolkata port.</b><br>ବ୍ୟାଖ୍ୟା: ଭାରତର ଅଧିକାଂଶ ଝୋଟ କାରଖାନା ହୁଗୁଳି ନଦୀ କୂଳରେ ଅବସ୍ଥିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / TGT PYQ) Which of the following is an example of a 'Cooperative Sector' industry in India?</div><div class="qa-a"><b>Answer: Sugar industry in Maharashtra and AMUL (Anand Milk Union Limited) in Gujarat.</b><br>ବ୍ୟାଖ୍ୟା: ସମବାୟ ଶିଳ୍ପ ଉତ୍ପାଦକ ଓ ଶ୍ରମିକଙ୍କ ମିଳିତ ମାଲିକାନାରେ ପରିଚାଳିତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (SSC / Railway PYQ) What is the approximate raw material proportion (Iron ore : Coal : Limestone) for making steel?</div><div class="qa-a"><b>Answer: About 4 : 2 : 1.</b><br>ବ୍ୟାଖ୍ୟା: ଲୌହ ପଥର ଏକ ଓଜନିଆ କଞ୍ଚାମାଲ ହୋଇଥିବାରୁ ଇସ୍ପାତ ଶିଳ୍ପ ଖଣିଜ ଅଞ୍ଚଳ ନିକଟରେ ଗଢ଼ିଉଠେ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / State Exam PYQ) Where was the first successful cotton textile mill established in India (1854)?</div><div class="qa-a"><b>Answer: Mumbai (Maharashtra).</b><br>ବ୍ୟାଖ୍ୟା: ଆର୍ଦ୍ର ଉପକୂଳ ଜଳବାୟୁ ଓ ବନ୍ଦର ସୁବିଧା ଯୋଗୁଁ ମୁମ୍ବାଇ ବସ୍ତ୍ର ଶିଳ୍ପର ପ୍ରମୁଖ କେନ୍ଦ୍ର ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / TGT PYQ) What is a 'Weight-losing' industry? Give two examples.</div><div class="qa-a"><b>Answer: An industry where the finished product weighs less than the raw material used (e.g., Iron &amp; Steel, Sugar, Cement).</b><br>ବ୍ୟାଖ୍ୟା: ପରିବହନ ଖର୍ଚ୍ଚ କମାଇବା ପାଇଁ ଏଗୁଡ଼ିକ କଞ୍ଚାମାଲ ଉତ୍ସ ନିକଟରେ ସ୍ଥାପିତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (DSSSB / TGT PYQ) What are 'Agglomeration Economies'?</div><div class="qa-a"><b>Answer: Cost savings and benefits that firms get by locating close to other industries and urban infrastructure (banks, transport, market).</b><br>ବ୍ୟାଖ୍ୟା: ଅନେକ ଶିଳ୍ପ ଗୋଟିଏ ସ୍ଥାନରେ ଏକତ୍ରିତ ହେଲେ ଶିଳ୍ପ କ୍ଲଷ୍ଟର ଗଢ଼ିଉଠେ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (SSC / Railway PYQ) Which chemical is known as the 'King of Chemicals' (used widely in fertilisers, dyes, and industry)?</div><div class="qa-a"><b>Answer: Sulphuric Acid (H₂SO₄).</b><br>ବ୍ୟାଖ୍ୟା: ସଲଫ୍ୟୁରିକ୍ ଏସିଡ୍ ଏକ ପ୍ରମୁଖ ଅଜୈବିକ ରସାୟନ (Inorganic chemical)।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / TGT PYQ) Which city in Gujarat is a major hub for both petroleum refining and petrochemicals?</div><div class="qa-a"><b>Answer: Jamnagar and Vadodara / Ankleshwar.</b><br>ବ୍ୟାଖ୍ୟା: ପେଟ୍ରୋକେମିକାଲ୍ ଶିଳ୍ପ ପ୍ଲାଷ୍ଟିକ୍, ସିନ୍ଥେଟିକ୍ ଫାଇବର ଓ ଔଷଧ ପାଇଁ କଞ୍ଚାମାଲ ଯୋଗାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / State Exam PYQ) Which Indian city is nicknamed 'Cyberabad'?</div><div class="qa-a"><b>Answer: Hyderabad (Telangana).</b><br>ବ୍ୟାଖ୍ୟା: ସଫ୍ଟୱେର୍ ଓ IT ଶିଳ୍ପ ପାଇଁ ହାଇଦ୍ରାବାଦ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / Railway PYQ) Which steel plant in India is located in Sundargarh district of Odisha?</div><div class="qa-a"><b>Answer: Rourkela Steel Plant (RSP — set up with German collaboration).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ବ୍ରାହ୍ମଣୀ ନଦୀ ନିକଟରେ ଅବସ୍ଥିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (DSSSB / TGT PYQ) Which steel plant is located in Durgapur, West Bengal?</div><div class="qa-a"><b>Answer: Durgapur Steel Plant (established with British/UK assistance).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଦାମୋଦର ଉପତ୍ୟକା କୋଇଲା ଅଞ୍ଚଳ ନିକଟରେ ଅଛି।</div></div>
+  </div>
+
+    <div class="qa-card"><div class="qa-q">21. (SSC / TGT PYQ) Which industry provides the second-largest employment in India after agriculture?</div><div class="qa-a"><b>Answer: Textile Industry (including Cotton and Jute/Handloom/Powerloom).</b><br>ବ୍ୟାଖ୍ୟା: ବୟନ ଶିଳ୍ପ କୃଷି ପରେ ସର୍ବାଧିକ ରୋଜଗାର ଓ ବୈଦେଶିକ ମୁଦ୍ରା ଆୟ ଯୋଗାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / Railway PYQ) Which city is known as the 'Manchester of North India'?</div><div class="qa-a"><b>Answer: Kanpur (Uttar Pradesh).</b><br>ବ୍ୟାଖ୍ୟା: କାନପୁର ସୂତା ବସ୍ତ୍ର ଓ ଚମଡ଼ା ଶିଳ୍ପ ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / State Exam PYQ) What are 'Inorganic Chemicals'?</div><div class="qa-a"><b>Answer: Chemicals made from mineral/inorganic substances such as sulphuric acid, nitric acid, alkalies, soda ash, and caustic soda.</b><br>ବ୍ୟାଖ୍ୟା: ଏଗୁଡ଼ିକ ସାର, ସାବୁନ, କାଚ, ଡିଟରଜେଣ୍ଟ ଓ କାଗଜ ଶିଳ୍ପରେ ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (DSSSB / TGT PYQ) What are 'Organic Chemicals'?</div><div class="qa-a"><b>Answer: Petrochemicals used in manufacturing synthetic fibres, synthetic rubber, plastics, dye-stuffs, drugs, and pharmaceuticals.</b><br>ବ୍ୟାଖ୍ୟା: ପେଟ୍ରୋଲିୟମ୍ ବିଶୋଧନରୁ ପ୍ରାପ୍ତ କଞ୍ଚାମାଲରୁ ଏଗୁଡ଼ିକ ପ୍ରସ୍ତୁତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / Railway PYQ) Which industry is classified under the 'Secondary Sector' of the economy?</div><div class="qa-a"><b>Answer: Manufacturing Industries.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରାଥମିକ କ୍ଷେତ୍ରର କଞ୍ଚାମାଲକୁ ପ୍ରକ୍ରିୟାକରଣ କରି ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ର ଦ୍ରବ୍ୟ ଉତ୍ପାଦନ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / TGT PYQ) Which industrial region in India is famous for Jute mills along the river bank?</div><div class="qa-a"><b>Answer: Hugli Industrial Region (West Bengal).</b><br>ବ୍ୟାଖ୍ୟା: ଝୋଟ ଚାଷ ଅଞ୍ଚଳ ଓ ଶସ୍ତା ଜଳ ପରିବହନ ଏଠାରେ ଶିଳ୍ପ ବିକାଶରେ ସାହାଯ୍ୟ କରିଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (SSC / Railway PYQ) Which steel plant was established in 1907 as the first privately owned iron and steel plant in India?</div><div class="qa-a"><b>Answer: TISCO (Tata Iron and Steel Company) at Jamshedpur.</b><br>ବ୍ୟାଖ୍ୟା: ଜାମସେଦପୁରରେ ପ୍ରତିଷ୍ଠିତ ଏହା ଭାରତର ପ୍ରଥମ ବୃହତ୍ ଇସ୍ପାତ କାରଖାନା।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (SSC / State Exam PYQ) Which steel plant is located in Bhilai, Chhattisgarh?</div><div class="qa-a"><b>Answer: Bhilai Steel Plant (set up with Soviet/USSR collaboration).</b><br>ବ୍ୟାଖ୍ୟା: ଭିଲାଇ ଏକ ପ୍ରମୁଖ ରାଷ୍ଟ୍ରାୟତ୍ତ ଇସ୍ପାତ କାରଖାନା (SAIL ଅଧୀନସ୍ଥ)।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (DSSSB / TGT PYQ) Which steel plant is located in Bokaro, Jharkhand?</div><div class="qa-a"><b>Answer: Bokaro Steel Plant (established with USSR assistance).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଝାଡ଼ଖଣ୍ଡର ପ୍ରମୁଖ ଲୌହ-ଇସ୍ପାତ କେନ୍ଦ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / Railway PYQ) Which public sector enterprise is the Maharatna PSU for iron and steel manufacturing in India?</div><div class="qa-a"><b>Answer: SAIL (Steel Authority of India Limited).</b><br>ବ୍ୟାଖ୍ୟା: SAIL ଭାରତର ପ୍ରମୁଖ ସରକାରୀ ଇସ୍ପାତ ଉତ୍ପାଦନକାରୀ ସଂସ୍ଥା।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (SSC / TGT PYQ) Why is the Cotton Textile industry dispersed across many parts of India rather than concentrated in one place?</div><div class="qa-a"><b>Answer: Because cotton is a pure/non-weight-losing raw material and finished cloth has a wide market across the country.</b><br>ବ୍ୟାଖ୍ୟା: ସୂତା ପରିବହନ ଖର୍ଚ୍ଚ କମ୍ ଥିବାରୁ ବଜାର ଓ ଶ୍ରମ ସୁବିଧା ଅନୁଯାୟୀ ଏହା ବିଭିନ୍ନ ସ୍ଥାନରେ ଗଢ଼ିଉଠିଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (SSC / Railway PYQ) Which state in India is the leading producer of Cotton and Cotton Textiles?</div><div class="qa-a"><b>Answer: Gujarat and Maharashtra.</b><br>ବ୍ୟାଖ୍ୟା: କଳା ମାଟି ଓ ବନ୍ଦର ସୁବିଧା ଏହି ଦୁଇ ରାଜ୍ୟକୁ ଅଗ୍ରଣୀ କରିଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / State Exam PYQ) Which city is known as the 'Diamond City' and textile hub of Gujarat?</div><div class="qa-a"><b>Answer: Surat (Gujarat).</b><br>ବ୍ୟାଖ୍ୟା: ସୁରଟ ହୀରା କଟିଂ-ପଲିସିଂ ଓ ବସ୍ତ୍ର ଶିଳ୍ପ ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (DSSSB / TGT PYQ) Which electronics and IT hub is located in Telangana?</div><div class="qa-a"><b>Answer: Hyderabad (HITEC City / Cyberabad).</b><br>ବ୍ୟାଖ୍ୟା: ହାଇଦ୍ରାବାଦ ଭାରତର ପ୍ରମୁଖ IT ଓ ସଫ୍ଟୱେର୍ ରପ୍ତାନୀ କେନ୍ଦ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / Railway PYQ) Which software technology and electronics centres are prominent in North India?</div><div class="qa-a"><b>Answer: Noida, Gurugram, and Delhi NCR.</b><br>ବ୍ୟାଖ୍ୟା: ଉତ୍ତର ଭାରତରେ ଏହି ସହରଗୁଡ଼ିକ ଇଲେକ୍ଟ୍ରୋନିକ୍ସ ଓ IT ଶିଳ୍ପର ପ୍ରମୁଖ କେନ୍ଦ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / TGT PYQ) Which manufacturing sub-sector is a key driver of India's IT and electronics exports?</div><div class="qa-a"><b>Answer: Electronics hardware and IT/Software services.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଦ୍ରୁତ ରୋଜଗାର ଓ ବୈଦେଶିକ ମୁଦ୍ରା ଆୟ ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (SSC / Railway PYQ) What is the main reason for water and air pollution from chemical and metallurgical industries?</div><div class="qa-a"><b>Answer: Untreated industrial effluents discharged into rivers and toxic gases/particulate matter emitted into the air.</b><br>ବ୍ୟାଖ୍ୟା: Effluent Treatment Plants (ETP) ଓ ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ବ୍ୟବସ୍ଥା ବାଧ୍ୟତାମୂଳକ ହେବା ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / State Exam PYQ) What is 'Industrial Pollution' and how can it be mitigated?</div><div class="qa-a"><b>Answer: Degradation of air, water, land, and noise environment due to industrial activities; mitigated through cleaner technology, recycling water, and green belts.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାୟୀ ଶିଳ୍ପ ବିକାଶ ପାଇଁ ପ୍ରଦୂଷଣ ନିୟନ୍ତ୍ରଣ ଅତ୍ୟନ୍ତ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (DSSSB / TGT PYQ) Which physical factor is crucial for the location of heavy and basic industries like Iron and Steel?</div><div class="qa-a"><b>Answer: Availability of bulky raw materials (iron ore, coal, limestone) and cheap transport.</b><br>ବ୍ୟାଖ୍ୟା: କଞ୍ଚାମାଲ ଓ ପ୍ରସ୍ତୁତ ଦ୍ରବ୍ୟ ଉଭୟ ଓଜନିଆ ହୋଇଥିବାରୁ ପରିବହନ ଖର୍ଚ୍ଚ ସର୍ବନିମ୍ନ ରଖିବା ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / TGT PYQ) Which industrial cluster in India is centered around the Damodar Valley coalfields?</div><div class="qa-a"><b>Answer: Chotanagpur Industrial Region.</b><br>ବ୍ୟାଖ୍ୟା: କୋଇଲା ଓ ଖଣିଜ ସମ୍ବଳ ଏଠାରେ ଭାରୀ ଶିଳ୍ପ ବିକାଶର ମୁଖ୍ୟ ଆଧାର।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (SSC / Railway PYQ) Which type of industry is based on agricultural raw materials?</div><div class="qa-a"><b>Answer: Agro-based Industry (e.g., Cotton textile, Jute, Sugar, Edible oil).</b><br>ବ୍ୟାଖ୍ୟା: କୃଷି କ୍ଷେତ୍ରରୁ କଞ୍ଚାମାଲ ସଂଗ୍ରହ କରି ଏହା ଦ୍ରବ୍ୟ ପ୍ରସ୍ତୁତ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / State Exam PYQ) Which type of industry uses minerals and metals as raw materials?</div><div class="qa-a"><b>Answer: Mineral-based Industry (e.g., Iron &amp; Steel, Cement, Aluminium, Petrochemicals).</b><br>ବ୍ୟାଖ୍ୟା: ଏଗୁଡ଼ିକ ନିର୍ମାଣ, ପରିବହନ ଓ ଯନ୍ତ୍ରପାତି ଶିଳ୍ପର ମୂଳଦୁଆ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (DSSSB / TGT PYQ) Which factor makes coastal locations advantageous for certain industries?</div><div class="qa-a"><b>Answer: Easy access to sea ports for import/export, humid climate (for textiles), and availability of water.</b><br>ବ୍ୟାଖ୍ୟା: ବନ୍ଦର ନିକଟତା ଆନ୍ତର୍ଜାତୀୟ ବାଣିଜ୍ୟ ଖର୍ଚ୍ଚ କମାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / TGT PYQ) Why is sugarcane harvesting and crushing time-sensitive in the sugar industry?</div><div class="qa-a"><b>Answer: Because sucrose content drops rapidly after cutting if not crushed quickly.</b><br>ବ୍ୟାଖ୍ୟା: ତେଣୁ ଆଖୁ କ୍ଷେତ ନିକଟରେ ଚିନି କାରଖାନା ରହିବା ଆବଶ୍ୟକ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (SSC / Railway PYQ) Which steel plant is located in Salem, Tamil Nadu?</div><div class="qa-a"><b>Answer: Salem Steel Plant (Tamil Nadu).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଷ୍ଟେନଲେସ୍ ଷ୍ଟିଲ୍ ଓ ସ୍ୱତନ୍ତ୍ର ଇସ୍ପାତ ଉତ୍ପାଦନ ପାଇଁ ଜଣାଶୁଣା।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / State Exam PYQ) Which major petrochemical complex is located in Gujarat?</div><div class="qa-a"><b>Answer: Jamnagar / Vadodara / Ankleshwar petrochemical complexes.</b><br>ବ୍ୟାଖ୍ୟା: ଗୁଜରାଟ ଭାରତର ପ୍ରମୁଖ ପେଟ୍ରୋକେମିକାଲ୍ ଓ ରିଫାଇନାରୀ ରାଜ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (DSSSB / TGT PYQ) What is the role of power/electricity in industrial location?</div><div class="qa-a"><b>Answer: Continuous and affordable power supply is essential for running machinery, smelting, and processing.</b><br>ବ୍ୟାଖ୍ୟା: ବିଦ୍ୟୁତ୍ ଅଭାବ ଶିଳ୍ପ ଉତ୍ପାଦନକୁ ବାଧା ଦିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / TGT PYQ) What is a 'Joint Sector Industry'?</div><div class="qa-a"><b>Answer: An industry jointly run by the state/government and individuals or a group of individuals (e.g., Oil India Ltd).</b><br>ବ୍ୟାଖ୍ୟା: ଏଥିରେ ସରକାର ଓ ଘରୋଇ ପୁଞ୍ଜି ଉଭୟର ଭାଗିଦାରୀ ଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (SSC / Railway PYQ) What is a 'Public Sector Industry'?</div><div class="qa-a"><b>Answer: An industry owned and operated by government agencies (e.g., BHEL, SAIL).</b><br>ବ୍ୟାଖ୍ୟା: ରାଷ୍ଟ୍ରାୟତ୍ତ ସଂସ୍ଥାଗୁଡ଼ିକ ଏହାର ମାଲିକ ଓ ପରିଚାଳକ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / State Exam PYQ) What is a 'Private Sector Industry'?</div><div class="qa-a"><b>Answer: An industry owned and operated by individuals or a group of individuals (e.g., TISCO, Bajaj Auto).</b><br>ବ୍ୟାଖ୍ୟା: ଘରୋଇ ଉଦ୍ୟୋଗୀମାନେ ଏହାର ପରିଚାଳନା କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (DSSSB / TGT PYQ) Which industrial region in India has Kolkata as its major port and commercial hub?</div><div class="qa-a"><b>Answer: Hugli Industrial Region.</b><br>ବ୍ୟାଖ୍ୟା: କୋଲକାତା ବନ୍ଦର ଝୋଟ ଓ ଅନ୍ୟ ଦ୍ରବ୍ୟର ରପ୍ତାନୀରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (SSC / TGT PYQ) Which Indian city is known as the 'IT Capital of India'?</div><div class="qa-a"><b>Answer: Bengaluru.</b><br>ବ୍ୟାଖ୍ୟା: ସଫ୍ଟୱେର୍ ବିକାଶ ଓ IT କମ୍ପାନୀ ପାଇଁ ବାଙ୍ଗାଲୋର ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (SSC / Railway PYQ) Why are skilled labour and technical institutes important for electronics and IT industries?</div><div class="qa-a"><b>Answer: Because high-tech and knowledge-based industries depend heavily on skilled human capital and R&amp;D.</b><br>ବ୍ୟାଖ୍ୟା: କଞ୍ଚାମାଲ ଅପେକ୍ଷା ଦକ୍ଷ ମାନବ ସମ୍ବଳ ଏଠାରେ ଅଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / State Exam PYQ) Which industry converts raw cotton into yarn and fabric?</div><div class="qa-a"><b>Answer: Cotton Textile Industry (spinning and weaving).</b><br>ବ୍ୟାଖ୍ୟା: ସୂତା କଟା (Spinning) ଓ ବସ୍ତ୍ର ବୁଣା (Weaving) ଏହାର ମୁଖ୍ୟ ପ୍ରକ୍ରିୟା।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) Why is balanced regional industrial development important for a country like India?</div><div class="qa-a"><b>Answer: To reduce regional disparities, generate employment across backward areas, and prevent excessive urban congestion.</b><br>ବ୍ୟାଖ୍ୟା: ସନ୍ତୁଳିତ ଶିଳ୍ପ ବିକାଶ ସାମାଜିକ ଓ ଆର୍ଥିକ ସମାନତା ଆଣେ।</div></div>
+  </div>
+</div>
+</body>
+</html>

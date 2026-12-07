@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>କୃଷି: ପ୍ରକାରଭେଦ, ବିକାଶ, ସମସ୍ୟା, ଫସଲ ସଘନତା ଓ ପ୍ରମୁଖ ଫସଲ (Agriculture) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .formula-box {
+    background: #fefce8;
+    border: 1px solid #fde047;
+    border-left: 4px solid #ca8a04;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): କୃଷି (Agriculture) — ପ୍ରକାରଭେଦ, ବିକାଶ, ସମସ୍ୟା, ସଘନତା ଓ ଫସଲ</h1>
+    <p>Wet &amp; Dry, Intensive, Extensive, Shifting, Commercial &amp; Plantation Agriculture, Development &amp; Problems, Crop Intensity &amp; Major Crops | NCERT + 55 PYQ One-Liners</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ସୂତ୍ର / ରାଜ୍ୟ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: WET & DRY AGRICULTURE -->
+  <h2>୧. ଆର୍ଦ୍ର ବା ଓଦା କୃଷି ବନାମ ଶୁଷ୍କ କୃଷି (Wet Agriculture vs Dry Agriculture)</h2>
+
+  <ul>
+    <li><b>ଆର୍ଦ୍ର ବା ଓଦା କୃଷି (Wet Farming / Wetland Farming):</b> ଯେଉଁ ଅଞ୍ଚଳରେ ବାର୍ଷିକ ବୃଷ୍ଟିପାତ <mark class="vvimp">୧୦୦ ସେ.ମି. ରୁ ଅଧିକ (more than 100 cm)</mark> ହୁଏ ଏବଂ ଜଳସେଚନର ସୁବିଧା ଥାଏ, ସେଠାରେ ପ୍ରଚୁର ଜଳ ଆବଶ୍ୟକ କରୁଥିବା ଫସଲ (ଯଥା: <mark class="imp">ଧାନ, ଝୋଟ, ଆଖୁ</mark>) ଚାଷ କରାଯାଏ (ଯଥା: ପୂର୍ବ ଓ ଦକ୍ଷିଣ-ପୂର୍ବ ଭାରତ, ଉପକୂଳ ଅଞ୍ଚଳ)।</li>
+    <li><b>ଶୁଷ୍କ କୃଷି (Dry Farming / Dryland Farming):</b> ଯେଉଁ ଅଞ୍ଚଳରେ ବାର୍ଷିକ ବୃଷ୍ଟିପାତ <mark class="vvimp">୭୫ ସେ.ମି. ରୁ କମ୍ (less than 75 cm)</mark> ହୁଏ ଏବଂ ଜଳସେଚନର ପର୍ଯ୍ୟାପ୍ତ ସୁବିଧା ନଥାଏ, ସେଠାରେ କମ୍ ଜଳ ଆବଶ୍ୟକ କରୁଥିବା ଓ ମରୁଡ଼ି ସହ୍ୟଶୀଳ ଫସଲ (ଯଥା: <mark class="imp">ବାଜରା, ଜୱାର, ରାଗି, ଡାଲି, ତୈଳବୀଜ</mark>) ଚାଷ କରାଯାଏ (ଯଥା: ରାଜସ୍ଥାନ, ଗୁଜରାଟ, ମଧ୍ୟପ୍ରଦେଶ ଓ ମହାରାଷ୍ଟ୍ରର ଅର୍ଦ୍ଧ-ଶୁଷ୍କ ଅଞ୍ଚଳ)। ଏଠାରେ <mark class="imp">ମୃତ୍ତିକା ଆର୍ଦ୍ରତା ସଂରକ୍ଷଣ (Moisture conservation &amp; mulching)</mark> ଅତ୍ୟନ୍ତ ଜରୁରୀ। <span class="badge">MOST ASKED</span></li>
+  </ul>
+
+  <!-- SECTION 2: TYPES OF AGRICULTURE -->
+  <h2>୨. କୃଷିର ପ୍ରମୁଖ ପ୍ରକାରଭେଦ (Intensive, Extensive, Shifting, Commercial &amp; Plantation)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">କୃଷିର ପ୍ରକାର (Type)</th>
+          <th style="width: 76%;">ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ, ଅଞ୍ଚଳ ଓ ଫସଲ (NCERT Class 8, 10 &amp; 12)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ନିବିଡ଼ ନିର୍ବାହ କୃଷି (Intensive Subsistence Agriculture)</b></td>
+          <td>ଜନସଂଖ୍ୟା ଘନତ୍ୱ ଅଧିକ ଥିବା ଅଞ୍ଚଳରେ <mark class="vvimp">ଛୋଟ ଚାଷଜମିରେ ଅଧିକ ଶ୍ରମ, ସାର ଓ ଜଳସେଚନ</mark> ଦେଇ ବର୍ଷକୁ ଏକାଧିକ ଫସଲ ଉତ୍ପାଦନ କରାଯାଏ। ମୁଖ୍ୟତଃ ପରିବାରର ଖାଦ୍ୟ ଆବଶ୍ୟକତା ପୂରଣ ପାଇଁ ହୁଏ।<br>• <b>Paddy-dominated:</b> ଧାନ ପ୍ରଧାନ (ମୌସୁମୀ ଏସିଆ — ଭାରତ, ଚୀନ୍, ବାଂଲାଦେଶ)।<br>• <b>Non-paddy:</b> ଗହମ, ବାର୍ଲି, ସୋୟାବିନ୍ (ଉତ୍ତର ଚୀନ୍, ମାଞ୍ଚୁରିଆ, ଉତ୍ତର କୋରିଆ)। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୨. ବ୍ୟାପକ ବାଣିଜ୍ୟିକ ଶସ୍ୟ କୃଷି (Extensive Commercial Grain Farming)</b></td>
+          <td>ନାତିଶୀତୋଷ୍ଣ ତୃଣଭୂମିର ଅନ୍ତର୍ଦେଶୀୟ ଅଞ୍ଚଳରେ <mark class="vvimp">ବହୁତ ବଡ଼ ଜମିରେ (Large farms) କମ୍ ଶ୍ରମ ଓ ଉନ୍ନତ ଯନ୍ତ୍ରପାତି (Combine harvester, tractors)</mark> ବ୍ୟବହାର କରି ବାଣିଜ୍ୟ ଉଦ୍ଦେଶ୍ୟରେ ଚାଷ କରାଯାଏ। ଏକର ପିଛା ଉତ୍ପାଦନ (Yield per acre) କମ୍ ଥିଲେ ମଧ୍ୟ <mark class="imp">ମୁଣ୍ଡପିଛା ଉତ୍ପାଦନ (Yield per person) ବହୁତ ଅଧିକ</mark> ହୁଏ। ମୁଖ୍ୟ ଫସଲ: <mark class="imp">ଗହମ ଓ ମକା</mark> (Eurasian Steppes, North American Prairies, Pampas, Downs, Veld) ।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ସ୍ଥାନାନ୍ତରିତ କୃଷି (Shifting Cultivation / Slash &amp; Burn)</b></td>
+          <td>ଜଙ୍ଗଲର କିଛି ଅଂଶ କାଟି ଓ ପୋଡ଼ି (Slash and Burn) ପାଉଁଶକୁ ସାର ଭାବେ ବ୍ୟବହାର କରି ୨–୩ ବର୍ଷ ଚାଷ କରାଯାଏ; ମାଟିର ଉର୍ବରତା କମିଲେ କୃଷକମାନେ ନୂଆ ସ୍ଥାନକୁ ଚାଲିଯାଆନ୍ତି।<br>• <b>ନାମ:</b> <mark class="vvimp">Jhumming (ଉତ୍ତର-ପୂର୍ବ ଭାରତ), Podu / Bringa (ଓଡ଼ିଶା), Milpa (ମେକ୍ସିକୋ), Roca (ବ୍ରାଜିଲ୍), Ladang (ଇଣ୍ଡୋନେସିଆ/ମାଲେସିଆ)</mark>। <span class="badge">OAVS PYQ</span></td>
+        </tr>
+        <tr>
+          <td><b>୪. ବାଣିଜ୍ୟିକ କୃଷି (Commercial Farming)</b></td>
+          <td>ବଜାରରେ ବିକ୍ରି କରି ଲାଭ ପାଇବା ଉଦ୍ଦେଶ୍ୟରେ <mark class="imp">HYV ବିହନ, ରାସାୟନିକ ସାର, କୀଟନାଶକ ଓ ଜଳସେଚନ</mark> ବ୍ୟବହାର କରି କରାଯାଏ (ଯଥା: ପଞ୍ଜାବ, ହରିଆଣା ଓ ପଶ୍ଚିମ ଉତ୍ତର ପ୍ରଦେଶରେ ଧାନ ଓ ଗହମ; କପା, ଆଖୁ)।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ବୃକ୍ଷରୋପଣ ବା ପ୍ଲାଣ୍ଟେସନ୍ କୃଷି (Plantation Agriculture)</b></td>
+          <td>ବ୍ରିଟିଶମାନଙ୍କ ଦ୍ୱାରା ପ୍ରଚଳିତ <mark class="vvimp">ଏକକ ଫସଲ (Single crop specialization) ବାଣିଜ୍ୟିକ ଚାଷ</mark> — ବିଶାଳ ବଗିଚାରେ ଅଧିକ ପୁଞ୍ଜି, ଉନ୍ନତ ପରିଚାଳନା, ବୈଜ୍ଞାନିକ ପଦ୍ଧତି, ସଶସ୍ତ୍ର ଶ୍ରମ ଓ ଦ୍ରୁତ ପରିବହନ ବ୍ୟବସ୍ଥା ଆବଶ୍ୟକ ହୁଏ।<br>• <b>ମୁଖ୍ୟ ଫସଲ:</b> <mark class="vvimp">ଚା (Tea — ଆସାମ, Darjeeling), କଫି (Coffee — କର୍ଣ୍ଣାଟକ/Nilgiri), ରବର (Rubber — କେରଳ), କୋକୋ, କଦଳୀ, ଆଖୁ</mark>।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 3: DEVELOPMENT & PROBLEMS OF AGRICULTURE -->
+  <h2>୩. କୃଷିର ବିକାଶ ଏବଂ ପ୍ରମୁଖ ସମସ୍ୟା (Development &amp; Problems of Indian Agriculture)</h2>
+
+  <ul>
+    <li><b>କୃଷି ବିକାଶ (Agricultural Development):</b> ଖାଦ୍ୟ ନିରାପତ୍ତା ଓ ଉତ୍ପାଦନ ବଢ଼ାଇବା ପାଇଁ <mark class="vvimp">ସବୁଜ ବିପ୍ଳବ (Green Revolution — 1960s, HYV seeds, irrigation, fertilisers; M.S. Swaminathan)</mark>, ଭୂମି ସଂସ୍କାର (Land reforms — ଜମିଦାରୀ ପ୍ରଥା ଉଚ୍ଛେଦ), କୃଷି ଋଣ (KCC, NABARD), MSP, e-NAM, Soil Health Card ଏବଂ PM-KISAN ଭଳି ପଦକ୍ଷେପ ନିଆଯାଇଛି।</li>
+    <li><b>ଭାରତୀୟ କୃଷିର ପ୍ରମୁଖ ସମସ୍ୟା (Major Problems):</b>
+      <ul>
+        <li><mark class="vvimp">ମୌସୁମୀ ଉପରେ ଅତ୍ୟଧିକ ନିର୍ଭରଶୀଳତା (Over-dependence on Monsoon):</mark> ଆଜି ବି ପ୍ରାୟ ୫୦% ରୁ ଅଧିକ ଚାଷଜମି ବର୍ଷା ଉପରେ ନିର୍ଭରଶୀଳ, ଫଳରେ ମରୁଡ଼ି ଓ ବନ୍ୟାରେ ଫସଲ କ୍ଷତି ହୁଏ।</li>
+        <li><mark class="vvimp">କ୍ଷୁଦ୍ର ଓ ଖଣ୍ଡବିଖଣ୍ଡିତ ଚାଷଜମି (Small &amp; Fragmented Landholdings):</mark> ଉତ୍ତରାଧିକାର ନିୟମ ଯୋଗୁଁ ଚାଷଜମି ଛୋଟ ଓ ବିଭାଜିତ ହୋଇଯିବାରୁ ଆଧୁନିକ ଯନ୍ତ୍ରପାତି ବ୍ୟବହାର କଷ୍ଟକର ହୁଏ।</li>
+        <li><mark class="imp">ମୃତ୍ତିକା କ୍ଷୟ, ଲବଣାକ୍ତତା ଓ ଜଳାଶ୍ରୟ ସମସ୍ୟା:</mark> ଅତ୍ୟଧିକ ଜଳସେଚନ ଯୋଗୁଁ ପଞ୍ଜାବ-ହରିଆଣାରେ ମାଟି ଲବଣାକ୍ତ (Salinity/Waterlogging) ହେବା ଏବଂ ମୃତ୍ତିକା କ୍ଷୟ (Soil erosion)।</li>
+        <li><mark class="imp">ଅର୍ଥନୈତିକ ଓ ବଜାର ସମସ୍ୟା:</mark> କୃଷକଙ୍କ ଋଣଗ୍ରସ୍ତତା (Indebtedness), ଅଣ-ପ୍ରତିଷ୍ଠାନିକ ଋଣ (ସାହୁକାର), ଶୀତଳ ଭଣ୍ଡାର (Cold storage) ଅଭାବ ଓ ବଜାର ସୁବିଧାର ଅଭାବ।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 4: CROP INTENSITY -->
+  <h2>୪. ଫସଲ ସଘନତା (Crop Intensity / Cropping Intensity)</h2>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ଫସଲ ସଘନତା କ'ଣ ଓ କିପରି ହିସାବ ହୁଏ?</div>
+    <p>ଏକ କୃଷି ବର୍ଷ (Agricultural year) ମଧ୍ୟରେ ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ଜମିରେ ହାରାହାରି <mark class="vvimp">କେତେଥର ଫସଲ (Number of crops grown on the same piece of land)</mark> ଚାଷ କରାଯାଉଛି, ତାହାକୁ <b>ଫସଲ ସଘନତା (Crop Intensity)</b> କୁହାଯାଏ।</p>
+    <div class="formula-box">
+      Crop Intensity (%) = [ Gross Cropped Area (ସକଳ ବପନ କ୍ଷେତ୍ର) / Net Sown Area (ନିଟ୍ ବପନ କ୍ଷେତ୍ର) ] × 100
+    </div>
+    <p><b>ଉଦାହରଣ:</b> ଯଦି କୌଣସି ଚାଷୀଙ୍କର <mark class="fact">10 hectares</mark> ଜମି (Net Sown Area) ଅଛି ଏବଂ ସେଥିରୁ <mark class="fact">8 hectares</mark> ରେ ବର୍ଷକୁ ୨ଟି ଫସଲ (16 ha) ଓ <mark class="fact">2 hectares</mark> ରେ ୧ଟି ଫସଲ (2 ha) କରନ୍ତି, ତେବେ Gross Cropped Area = 16 + 2 = <mark class="fact">18 hectares</mark>। ତେଣୁ Crop Intensity = (18 / 10) × 100 = <mark class="vvimp">180%</mark>। <span class="badge">MOST ASKED</span></p>
+    <p><b>ପ୍ରଭାବିତ କରୁଥିବା କାରକ:</b> <mark class="imp">ଜଳସେଚନ ସୁବିଧା (Irrigation — ସବୁଠାରୁ ବଡ଼ କାରକ), HYV ବିହନ, ରାସାୟନିକ ସାର ଓ ଯାନ୍ତ୍ରିକୀକରଣ</mark>। ଯେଉଁଠାରେ ଜଳସେଚନ ଅଧିକ (ଯଥା: ପଞ୍ଜାବ, ହରିଆଣା, ଉତ୍ତର ପ୍ରଦେଶ), ସେଠାରେ Crop Intensity ଅଧିକ (~180%–190%) ରହେ।</p>
+  </div>
+
+  <!-- SECTION 5: MAJOR CROPS -->
+  <h2>୫. ଭାରତର ପ୍ରମୁଖ ଫସଲ (Major Crops of India)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">ଫସଲ (Crop)</th>
+          <th style="width: 18%;">ଋତୁ ଓ ତାପମାତ୍ରା</th>
+          <th style="width: 60%;">ବୃଷ୍ଟିପାତ, ମୃତ୍ତିକା ଓ ପ୍ରମୁଖ ଉତ୍ପାଦନକାରୀ ରାଜ୍ୟ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଧାନ (Rice)</b></td>
+          <td>ଖରିଫ (<mark class="fact">&gt;25°C</mark>)</td>
+          <td>ବର୍ଷା <mark class="fact">&gt;100 cm</mark>; ପଟୁ ଓ ଚିକିଟା ମାଟି। ରାଜ୍ୟ: <mark class="vvimp">ପଶ୍ଚିମବଙ୍ଗ, ଉତ୍ତର ପ୍ରଦେଶ, ପଞ୍ଜାବ, ଓଡ଼ିଶା, ଆନ୍ଧ୍ରପ୍ରଦେଶ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ଗହମ (Wheat)</b></td>
+          <td>ରବି (<mark class="fact">10°–25°C</mark>)</td>
+          <td>ବର୍ଷା <mark class="fact">50–75 cm</mark>; ଦୋରସା/ପଟୁ ମାଟି। ରାଜ୍ୟ: <mark class="vvimp">ଉତ୍ତର ପ୍ରଦେଶ, ମଧ୍ୟପ୍ରଦେଶ, ପଞ୍ଜାବ, ହରିଆଣା, ରାଜସ୍ଥାନ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ମକା (Maize)</b></td>
+          <td>ଖରିଫ / ରବି (<mark class="fact">21°–27°C</mark>)</td>
+          <td>ବର୍ଷା <mark class="fact">50–100 cm</mark>; ପୁରୁଣା ପଟୁ ମାଟି (ଖାଦ୍ୟ ଓ ପଶୁଖାଦ୍ୟ ଉଭୟରେ ବ୍ୟବହୃତ)। ରାଜ୍ୟ: <mark class="fact">କର୍ଣ୍ଣାଟକ, ମଧ୍ୟପ୍ରଦେଶ, ବିହାର, ମହାରାଷ୍ଟ୍ର</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ଡାଲି (Pulses — Tur/Arhar, Moong, Masoor, Chana)</b></td>
+          <td>ଖରିଫ ଓ ରବି</td>
+          <td>କମ୍ ଆର୍ଦ୍ରତା (25–60 cm) ରେ ମଧ୍ୟ ହୁଏ; <mark class="imp">ବାୟୁମଣ୍ଡଳରୁ ଯବକ୍ଷାରଜାନ ସ୍ଥିରୀକରଣ (Nitrogen fixation)</mark> କରି ମାଟିର ଉର୍ବରତା ବଢ଼ାଏ (ରାଜୋବିୟମ୍ / Rhizobium — ଧାନ ବ୍ୟତୀତ ଅନ୍ୟ ଶସ୍ୟ) । ରାଜ୍ୟ: <mark class="vvimp">ମଧ୍ୟପ୍ରଦେଶ, ରାଜସ୍ଥାନ, ମହାରାଷ୍ଟ୍ର</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ଆଖୁ (Sugarcane)</b></td>
+          <td>ଉଷ୍ମ ଓ ଆର୍ଦ୍ର (<mark class="fact">21°–27°C</mark>)</td>
+          <td>ବର୍ଷା <mark class="fact">75–100 cm</mark>; ବିଭିନ୍ନ ମାଟିରେ ହୁଏ। ରାଜ୍ୟ: <mark class="vvimp">ଉତ୍ତର ପ୍ରଦେଶ, ମହାରାଷ୍ଟ୍ର, କର୍ଣ୍ଣାଟକ</mark>। (ICAR Sugarcane Breeding Institute: <mark class="imp">Coimbatore</mark>) ।</td>
+        </tr>
+        <tr>
+          <td><b>୬. କପା (Cotton)</b></td>
+          <td>ଖରିଫ (<mark class="fact">21°–30°C</mark>)</td>
+          <td><mark class="vvimp">କଳା ମାଟି (Black Soil)</mark>, 210 frost-free days। ରାଜ୍ୟ: <mark class="vvimp">ଗୁଜରାଟ, ମହାରାଷ୍ଟ୍ର, ତେଲେଙ୍ଗାନା</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୭. ଝୋଟ (Jute)</b></td>
+          <td>ଖରିଫ (<mark class="fact">&gt;25°C</mark>)</td>
+          <td>ଉଚ୍ଚ ଆର୍ଦ୍ରତା ଓ ବନ୍ୟାପ୍ଲାବିତ ପଟୁ ମାଟି। ରାଜ୍ୟ: <mark class="vvimp">ପଶ୍ଚିମବଙ୍ଗ (ସର୍ବାଧିକ), ବିହାର, ଆସାମ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୮. ଚା (Tea)</b></td>
+          <td>ଉଷ୍ମ/ନାତିଶୀତୋଷ୍ଣ (<mark class="fact">20°–30°C</mark>)</td>
+          <td>ବର୍ଷା <mark class="fact">150–300 cm</mark> (ଜଳ ଜମିବା କଥା ନୁହେଁ — ଢାଲୁଆ ଜମି), ଅମ୍ଳୀୟ ମାଟି। ରାଜ୍ୟ: <mark class="vvimp">ଆସାମ (ସର୍ବାଧିକ), ପଶ୍ଚିମବଙ୍ଗ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୯. କଫି (Coffee — Arabica &amp; Robusta)</b></td>
+          <td><mark class="fact">15°–28°C</mark></td>
+          <td>ବର୍ଷା <mark class="fact">150–250 cm</mark>। ରାଜ୍ୟ: <mark class="vvimp">କର୍ଣ୍ଣାଟକ (ସର୍ବାଧିକ), କେରଳ, ତାମିଲନାଡୁ</mark>।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 6: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୬. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (SSC / TGT PYQ) What is the formula for calculating 'Crop Intensity' (Cropping Intensity)?</div><div class="qa-a"><b>Answer: (Gross Cropped Area / Net Sown Area) × 100.</b><br>ବ୍ୟାଖ୍ୟା: ସକଳ ବପନ କ୍ଷେତ୍ର (Gross Cropped Area) କୁ ନିଟ୍ ବପନ କ୍ଷେତ୍ର (Net Sown Area) ଦ୍ୱାରା ଭାଗ କରି ୧୦୦ ଗୁଣ କଲେ ଫସଲ ସଘନତା ମିଳେ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (SSC / Railway PYQ) Which factor contributes the most to increasing Crop Intensity in Indian agriculture?</div><div class="qa-a"><b>Answer: Irrigation (ଜଳସେଚନ).</b><br>ବ୍ୟାଖ୍ୟା: ଜଳସେଚନ ସୁବିଧା ଥିଲେ ବର୍ଷର ଶୁଷ୍କ ଋତୁରେ ମଧ୍ୟ ଦ୍ୱିତୀୟ ବା ତୃତୀୟ ଫସଲ ଚାଷ କରାଯାଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (DSSSB / TGT PYQ) What is the annual rainfall threshold generally used to distinguish Dryland Farming from Wetland Farming in India?</div><div class="qa-a"><b>Answer: Dryland farming generally has less than 75 cm annual rainfall; Wetland farming has more than 100 cm rainfall.</b><br>ବ୍ୟାଖ୍ୟା: କମ୍ ବୃଷ୍ଟିପାତ ଅଞ୍ଚଳରେ ଶୁଷ୍କ କୃଷି (Dry farming) ଏବଂ ଅଧିକ ବର୍ଷା/ଜଳସେଚନ ଅଞ୍ଚଳରେ ଆର୍ଦ୍ର କୃଷି (Wet farming) ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (SSC / TGT PYQ) Which type of farming is practised in areas of high population pressure on land using high labour and biochemical inputs?</div><div class="qa-a"><b>Answer: Intensive Subsistence Agriculture (ନିବିଡ଼ ନିର୍ବାହ କୃଷି).</b><br>ବ୍ୟାଖ୍ୟା: ଛୋଟ ଜମିରେ ଅଧିକ ଶ୍ରମ, ସାର ଓ ଜଳସେଚନ ଦେଇ ଅଧିକ ଉତ୍ପାଦନ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (SSC / Railway PYQ) Which type of farming is characterized by very large farms, high mechanization, low yield per acre, and high yield per person?</div><div class="qa-a"><b>Answer: Extensive Commercial Grain Farming (ବ୍ୟାପକ ବାଣିଜ୍ୟିକ ଶସ୍ୟ କୃଷି).</b><br>ବ୍ୟାଖ୍ୟା: ନାତିଶୀତୋଷ୍ଣ ତୃଣଭୂମି ଅଞ୍ଚଳରେ ବଡ଼ ବଡ଼ ଫାର୍ମରେ ମେସିନ୍ ସାହାଯ୍ୟରେ ଗହମ ଓ ମକା ଚାଷ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (SSC / DSSSB PYQ) What is 'Slash and Burn' agriculture called in North-East India and in Odisha?</div><div class="qa-a"><b>Answer: 'Jhumming' in North-East India; 'Podu' or 'Bringa' in Odisha.</b><br>ବ୍ୟାଖ୍ୟା: ଜଙ୍ଗଲ କାଟି ଓ ପୋଡ଼ି ଅସ୍ଥାୟୀ ଭାବେ ଚାଷ କରିବା ପଦ୍ଧତିକୁ ସ୍ଥାନାନ୍ତରିତ କୃଷି (Shifting cultivation) କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / State Exam PYQ) Match shifting cultivation names: Milpa, Roca, and Ladang.</div><div class="qa-a"><b>Answer: Milpa — Mexico &amp; Central America; Roca — Brazil; Ladang — Malaysia &amp; Indonesia.</b><br>ବ୍ୟାଖ୍ୟା: ଏଗୁଡ଼ିକ ବିଭିନ୍ନ ଦେଶରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିର ସ୍ଥାନୀୟ ନାମ।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (SSC / TGT PYQ) What is the main feature of 'Plantation Agriculture'?</div><div class="qa-a"><b>Answer: Single crop specialization over a large estate with capital-intensive inputs, modern management, and strong transport links.</b><br>ବ୍ୟାଖ୍ୟା: ଚା, କଫି ଓ ରବର ଭଳି ଫସଲ ବଡ଼ ବଗିଚାରେ ବାଣିଜ୍ୟିକ ଭିତ୍ତିରେ ଚାଷ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / Railway PYQ) Which Indian state is the largest producer of Coffee and which is the largest producer of Tea?</div><div class="qa-a"><b>Answer: Coffee — Karnataka; Tea — Assam.</b><br>ବ୍ୟାଖ୍ୟା: କଫିରେ କର୍ଣ୍ଣାଟକ ଏବଂ ଚା ଉତ୍ପାଦନରେ ଆସାମ ଭାରତରେ ପ୍ରଥମ।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (SSC / DSSSB PYQ) Which two varieties of coffee are mainly grown in India, and which one is considered superior in quality?</div><div class="qa-a"><b>Answer: Arabica and Robusta; Arabica (originally from Yemen) is known worldwide for superior quality.</b><br>ବ୍ୟାଖ୍ୟା: କର୍ଣ୍ଣାଟକର ବାବା ବୁଦନ୍ ଓ ନିଳଗିରି ପାହାଡ଼ରେ କଫି ଚାଷ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / TGT PYQ) Which states are the leading producers of Rice and Wheat in India?</div><div class="qa-a"><b>Answer: Rice — West Bengal; Wheat — Uttar Pradesh.</b><br>ବ୍ୟାଖ୍ୟା: ଧାନ ଖରିଫ ଫସଲ ଓ ଗହମ ରବି ଫସଲ ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (SSC / Railway PYQ) Which states are the largest producers of Sugarcane, Cotton, and Jute in India?</div><div class="qa-a"><b>Answer: Sugarcane — Uttar Pradesh; Cotton — Gujarat; Jute — West Bengal.</b><br>ବ୍ୟାଖ୍ୟା: ଆଖୁରେ UP, କପାରେ ଗୁଜରାଟ ଏବଂ ଝୋଟରେ ପଶ୍ଚିମବଙ୍ଗ ଅଗ୍ରଣୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / State Exam PYQ) Which soil is essential for Cotton cultivation and requires about 210 frost-free days?</div><div class="qa-a"><b>Answer: Black Soil (Regur / Black Cotton Soil).</b><br>ବ୍ୟାଖ୍ୟା: କଳା ମାଟିର ଆର୍ଦ୍ରତା ଧାରଣ କ୍ଷମତା ଅଧିକ ଥିବାରୁ ଏହା କପା ଚାଷ ପାଇଁ ସର୍ବୋତ୍ତମ।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / TGT PYQ) Why are pulses (except arhar/tur) grown in rotation with other crops?</div><div class="qa-a"><b>Answer: Because leguminous crops fix atmospheric nitrogen and help restore soil fertility.</b><br>ବ୍ୟାଖ୍ୟା: ଡାଲି ଜାତୀୟ ଫସଲର ଚେରରେ ଥିବା ବ୍ୟାକ୍ଟେରିଆ ମାଟିରେ ଯବକ୍ଷାରଜାନ ବଢ଼ାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (SSC / Railway PYQ) Who is known as the 'Father of the Green Revolution in India' and when did the Green Revolution start?</div><div class="qa-a"><b>Answer: Dr. M.S. Swaminathan (world father: Norman Borlaug); started in the mid-1960s (1966–67).</b><br>ବ୍ୟାଖ୍ୟା: HYV ବିହନ ଓ ଜଳସେଚନ ଦ୍ୱାରା ଭାରତରେ ଗହମ ଓ ଧାନ ଉତ୍ପାଦନ ବହୁଗୁଣିତ ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (DSSSB / TGT PYQ) Which two crops benefited the most from the first phase of the Green Revolution in India?</div><div class="qa-a"><b>Answer: Wheat (primarily) and Rice.</b><br>ବ୍ୟାଖ୍ୟା: ପଞ୍ଜାବ, ହରିଆଣା ଓ ପଶ୍ଚିମ ଉତ୍ତର ପ୍ରଦେଶରେ ଗହମ ଉତ୍ପାଦନ ସର୍ବାଧିକ ବଢ଼ିଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / State Exam PYQ) What is 'Dryland / Rainfed Farming' in India?</div><div class="qa-a"><b>Answer: Farming practised in areas with low rainfall where irrigation facilities are limited, relying mainly on soil moisture and drought-resistant crops.</b><br>ବ୍ୟାଖ୍ୟା: ଜୱାର, ବାଜରା, ରାଗି ଓ ଡାଲି ଏହି ଅଞ୍ଚଳର ମୁଖ୍ୟ ଫସଲ।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / Railway PYQ) Which cropping season includes crops like Watermelon, Muskmelon, Cucumber, and Fodder?</div><div class="qa-a"><b>Answer: Zaid Season (summer season between Rabi and Kharif).</b><br>ବ୍ୟାଖ୍ୟା: ଏପ୍ରିଲ–ଜୁନ୍ ମଧ୍ୟରେ ଜାୟଦ୍ ଫସଲ ଚାଷ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / TGT PYQ) Which coarse grain / millet is called 'Ragi' (Finger Millet) and is rich in iron, calcium, and fibre?</div><div class="qa-a"><b>Answer: Ragi (ମାଣ୍ଡିଆ — Karnataka is the largest producer; Odisha is also a major producer).</b><br>ବ୍ୟାଖ୍ୟା: ମାଣ୍ଡିଆ ଶୁଷ୍କ ଓ କମ୍ ଉର୍ବର ମାଟିରେ ମଧ୍ୟ ଭଲ ହୁଏ ଏବଂ ପୋଷଣ ଦୃଷ୍ଟିରୁ ଅତି ଉତ୍ତମ।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (SSC / Railway PYQ) What is 'Subsistence Farming'?</div><div class="qa-a"><b>Answer: Farming in which crops are grown mainly for consumption by the farmer and their family rather than for commercial sale.</b><br>ବ୍ୟାଖ୍ୟା: ଏଥିରେ ଚାଷୀ ପରିବାରର ଖାଦ୍ୟ ସୁରକ୍ଷା ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (DSSSB / TGT PYQ) What is the main problem caused by over-irrigation in states like Punjab and Haryana?</div><div class="qa-a"><b>Answer: Soil salinity, alkalinity, and waterlogging.</b><br>ବ୍ୟାଖ୍ୟା: ଅତ୍ୟଧିକ ଜଳସେଚନ ଯୋଗୁଁ ଭୂତଳ ଲବଣ ଉପରକୁ ଆସି ମାଟି ଲବଣାକ୍ତ ଓ ଅନୁର୍ବର ହୋଇଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / Railway PYQ) What is 'Mixed Farming'?</div><div class="qa-a"><b>Answer: Cultivation of crops along with animal husbandry / livestock rearing on the same farm.</b><br>ବ୍ୟାଖ୍ୟା: ଚାଷ ସହିତ ଗୋପାଳନ ବା ପଶୁପାଳନକୁ ମିଶ୍ରିତ କୃଷି (Mixed Farming) କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / TGT PYQ) Which agricultural practice involves growing two or more crops simultaneously on the same field in a definite row pattern or mixed manner?</div><div class="qa-a"><b>Answer: Intercropping / Mixed Cropping.</b><br>ବ୍ୟାଖ୍ୟା: ଫସଲ ବିଫଳତାର ଆଶଙ୍କା କମାଇବା ପାଇଁ ଏହା ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (SSC / State Exam PYQ) Which crop requires standing water in the field during initial growth stages and is a staple food of Eastern and Southern India?</div><div class="qa-a"><b>Answer: Rice (ଧାନ).</b><br>ବ୍ୟାଖ୍ୟା: ଧାନ ଚାଷ ପାଇଁ ଉଚ୍ଚ ତାପମାତ୍ରା (>25°C) ଓ ପ୍ରଚୁର ଜଳ ଆବଶ୍ୟକ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / Railway PYQ) Which state in India is known as the 'Granary of India' or 'Wheat Bowl of India'?</div><div class="qa-a"><b>Answer: Punjab and Haryana (while Uttar Pradesh is the largest producer by volume).</b><br>ବ୍ୟାଖ୍ୟା: ସବୁଜ ବିପ୍ଳବ ପରେ ପଞ୍ଜାବ ଓ ହରିଆଣାରେ ଗହମ ଓ ଧାନର ଉତ୍ପାଦକତା ବହୁତ ବଢ଼ିଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / TGT PYQ) Which Indian state is the largest producer of Bajra (Pearl Millet) and Mustard?</div><div class="qa-a"><b>Answer: Rajasthan.</b><br>ବ୍ୟାଖ୍ୟା: ବାଜରା ଓ ସୋରିଷ ଉତ୍ପାଦନରେ ରାଜସ୍ଥାନ ପ୍ରଥମ ସ୍ଥାନରେ ଅଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (SSC / Railway PYQ) Which Indian state is the largest producer of Jowar (Sorghum)?</div><div class="qa-a"><b>Answer: Maharashtra.</b><br>ବ୍ୟାଖ୍ୟା: ଜୱାର ଉତ୍ପାଦନରେ ମହାରାଷ୍ଟ୍ର ଅଗ୍ରଣୀ ରାଜ୍ୟ ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (DSSSB / TGT PYQ) What is 'Horticulture' in agriculture?</div><div class="qa-a"><b>Answer: Cultivation of fruits, vegetables, and flowers (India is a major producer of fruits and vegetables).</b><br>ବ୍ୟାଖ୍ୟା: ଫଳ, ପନିପରିବା ଓ ଫୁଲ ଚାଷକୁ ଉଦ୍ୟାନ କୃଷି (Horticulture) କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (SSC / State Exam PYQ) Which Indian state is famous for 'Alphonso' mangoes?</div><div class="qa-a"><b>Answer: Maharashtra (Ratnagiri / Konkan region).</b><br>ବ୍ୟାଖ୍ୟା: ମହାରାଷ୍ଟ୍ରର ଆଲଫୋନସୋ (ହାପୁସ୍) ଆମ୍ବ ରପ୍ତାନି ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / Railway PYQ) Which Indian state is the largest producer of Rubber?</div><div class="qa-a"><b>Answer: Kerala (accounting for the vast majority of India's natural rubber production).</b><br>ବ୍ୟାଖ୍ୟା: ରବର ଚାଷ ପାଇଁ ଉଷ୍ମ ଓ ଆର୍ଦ୍ର ଜଳବାୟୁ (25°C ରୁ ଅଧିକ, >200 cm ବର୍ଷା) ଆବଶ୍ୟକ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (SSC / TGT PYQ) Which type of agriculture is practised in areas with abundant land and sparse population using heavy machinery?</div><div class="qa-a"><b>Answer: Extensive Commercial Grain Farming.</b><br>ବ୍ୟାଖ୍ୟା: କମ୍ ଜନସଂଖ୍ୟା ଓ ବଡ଼ ଜମି ଥିବା ଅଞ୍ଚଳରେ ଏହା ଦେଖାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (SSC / Railway PYQ) Which type of agriculture has high labour input per unit of land and multiple cropping per year?</div><div class="qa-a"><b>Answer: Intensive Subsistence Agriculture.</b><br>ବ୍ୟାଖ୍ୟା: ଜନସଂଖ୍ୟା ଚାପ ଅଧିକ ଥିବା ଅଞ୍ଚଳରେ ଏହା ଦେଖାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / State Exam PYQ) What is the main ecological problem caused by 'Shifting Cultivation' (Jhum/Podu) when cycles become too short?</div><div class="qa-a"><b>Answer: Deforestation, soil erosion, and loss of soil fertility/biodiversity.</b><br>ବ୍ୟାଖ୍ୟା: ଜଙ୍ଗଲ କ୍ଷୟ ଓ ମାଟି କ୍ଷୟ ରୋକିବା ପାଇଁ ବିକଳ୍ପ ଜୀବିକା ଓ Agroforestry ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (DSSSB / TGT PYQ) What is 'Market Gardening' or 'Truck Farming'?</div><div class="qa-a"><b>Answer: Cultivation of high-value crops like vegetables, fruits, and flowers mainly for urban markets.</b><br>ବ୍ୟାଖ୍ୟା: ସହର ନିକଟବର୍ତ୍ତୀ ଅଞ୍ଚଳରେ ବଜାର ପାଇଁ ପନିପରିବା ଓ ଫୁଲ ଚାଷ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / Railway PYQ) What is 'Cooperative Farming'?</div><div class="qa-a"><b>Answer: A group of farmers pooling their resources voluntarily for more efficient and profitable farming.</b><br>ବ୍ୟାଖ୍ୟା: କ୍ଷୁଦ୍ର ଚାଷୀମାନେ ଏକାଠି ହୋଇ ସାର, ବିହନ ଓ ଯନ୍ତ୍ରପାତି ବ୍ୟବହାର କଲେ ଉତ୍ପାଦନ ଖର୍ଚ୍ଚ କମେ।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / TGT PYQ) Which institution in India is the apex bank for agricultural and rural development (established in 1982)?</div><div class="qa-a"><b>Answer: NABARD (National Bank for Agriculture and Rural Development).</b><br>ବ୍ୟାଖ୍ୟା: ୧୯୮୨ ମସିହାରେ ଶିବରାମନ୍ କମିଟି ସୁପାରିଶରେ NABARD ପ୍ରତିଷ୍ଠା ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (SSC / State Exam PYQ) What does 'HYV' stand for in the context of the Green Revolution?</div><div class="qa-a"><b>Answer: High Yielding Varieties (high-yielding seeds).</b><br>ବ୍ୟାଖ୍ୟା: HYV ବିହନ ସହିତ ଜଳସେଚନ ଓ ସାର ପ୍ରୟୋଗରେ ଶସ୍ୟ ଉତ୍ପାଦନ ବଢ଼ିଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / Railway PYQ) Which Indian state is the largest producer of Soybean and Pulses?</div><div class="qa-a"><b>Answer: Madhya Pradesh (and Maharashtra/Rajasthan are also major producers).</b><br>ବ୍ୟାଖ୍ୟା: ସୋୟାବିନ୍ ଓ ଡାଲି ଉତ୍ପାଦନରେ ମଧ୍ୟପ୍ରଦେଶ ପ୍ରମୁଖ ରାଜ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (DSSSB / TGT PYQ) Which crop is known as a 'Beverage Crop' (ପାନୀୟ ଫସଲ) introduced in India by the British?</div><div class="qa-a"><b>Answer: Tea (ଚା).</b><br>ବ୍ୟାଖ୍ୟା: ଚା ଏକ ପ୍ରମୁଖ ପାନୀୟ ଫସଲ, ଯାହା ଆସାମ ଓ ପଶ୍ଚିମବଙ୍ଗରେ ଅଧିକ ଚାଷ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / TGT PYQ) Which fibre crop is used to make cotton textiles and grows best in black soil?</div><div class="qa-a"><b>Answer: Cotton (କପା).</b><br>ବ୍ୟାଖ୍ୟା: କପା ଭାରତର ଏକ ପ୍ରମୁଖ ଖରିଫ ଓ ବାଣିଜ୍ୟିକ ଫସଲ।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (SSC / Railway PYQ) If Net Sown Area is 50 hectares and Gross Cropped Area is 75 hectares, what is the Crop Intensity?</div><div class="qa-a"><b>Answer: 150% [(75 / 50) × 100 = 150%].</b><br>ବ୍ୟାଖ୍ୟା: Gross Cropped Area କୁ Net Sown Area ଦ୍ୱାରା ଭାଗ କରି ୧୦୦ ଗୁଣ କଲେ Crop Intensity (150%) ମିଳେ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / State Exam PYQ) Can Crop Intensity be less than 100%?</div><div class="qa-a"><b>Answer: No, if any crop is grown on the Net Sown Area, Gross Cropped Area is at least equal to Net Sown Area, so Crop Intensity is 100% or more.</b><br>ବ୍ୟାଖ୍ୟା: ଏକାଧିକ ଫସଲ ହେଲେ Crop Intensity ୧୦୦% ରୁ ଅଧିକ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (SSC / TGT PYQ) What is 'Net Sown Area'?</div><div class="qa-a"><b>Answer: Total area sown with crops and orchards during a given agricultural year (counting a piece of land only once).</b><br>ବ୍ୟାଖ୍ୟା: ପଞ୍ଜାବ ଓ ହରିଆଣାରେ Net Sown Area ର ପ୍ରତିଶତ ସବୁଠାରୁ ଅଧିକ (~80% ରୁ ଊର୍ଦ୍ଧ୍ୱ)।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / Railway PYQ) What is 'Gross Cropped Area'?</div><div class="qa-a"><b>Answer: Net Sown Area plus the area sown more than once in an agricultural year.</b><br>ବ୍ୟାଖ୍ୟା: ଗୋଟିଏ ଜମିରେ ବର୍ଷକୁ ଦୁଇଥର ଚାଷ କଲେ ସେହି ଜମିକୁ Gross Cropped Area ରେ ଦୁଇଥର ଗଣାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (DSSSB / TGT PYQ) Which state in India has the highest percentage of Net Sown Area?</div><div class="qa-a"><b>Answer: Punjab (around 82–84%), followed by Haryana.</b><br>ବ୍ୟାଖ୍ୟା: ସମତଳ ଉର୍ବର ଭୂମି ଓ ଉନ୍ନତ ଜଳସେଚନ ଯୋଗୁଁ ପଞ୍ଜାବରେ Net Sown Area ଅଧିକ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / State Exam PYQ) Which Indian state has the lowest percentage of Net Sown Area?</div><div class="qa-a"><b>Answer: Arunachal Pradesh (and Mizoram/Manipur — hilly terrain and forest cover).</b><br>ବ୍ୟାଖ୍ୟା: ପାର୍ବତ୍ୟ ଭୂ-ପ୍ରକୃତି ଓ ଘନ ଜଙ୍ଗଲ ଯୋଗୁଁ ଏଠାରେ ଚାଷଜମି କମ୍।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (SSC / TGT PYQ) Which crop is grown in both Kharif and Rabi seasons in states like Bihar and Tamil Nadu?</div><div class="qa-a"><b>Answer: Maize (ମକା).</b><br>ବ୍ୟାଖ୍ୟା: ବିହାରରେ ରବି ଋତୁରେ ମଧ୍ୟ ମକା ଚାଷ ବହୁତ ଲୋକପ୍ରିୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / Railway PYQ) What is the main disadvantage of small and fragmented landholdings in India?</div><div class="qa-a"><b>Answer: Difficulty in using modern farm machinery, wastage of land in boundaries, and lower economic efficiency.</b><br>ବ୍ୟାଖ୍ୟା: ଚକବନ୍ଦୀ (Consolidation of holdings) ଦ୍ୱାରା ଖଣ୍ଡବିଖଣ୍ଡିତ ଜମିକୁ ଏକତ୍ରିତ କରିବାକୁ ଚେଷ୍ଟା କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (SSC / State Exam PYQ) What is 'Dry Farming' as distinct from 'Rainfed Farming'?</div><div class="qa-a"><b>Answer: Dry farming is practised in arid/semi-arid regions with &lt;75 cm rainfall without irrigation; rainfed farming is in areas with &gt;75 cm rainfall where moisture conservation is key.</b><br>ବ୍ୟାଖ୍ୟା: ଉଭୟ କ୍ଷେତ୍ରରେ ମୃତ୍ତିକା ଆର୍ଦ୍ରତା ସଂରକ୍ଷଣ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / TGT PYQ) Which agricultural problem arises when farmers depend heavily on informal moneylenders at high interest rates?</div><div class="qa-a"><b>Answer: Rural indebtedness and agrarian distress.</b><br>ବ୍ୟାଖ୍ୟା: ସଂସ୍ଥାଗତ ଋଣ (KCC, Cooperative banks, RRB) କୃଷକଙ୍କୁ ଶୋଷଣରୁ ରକ୍ଷା କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (SSC / Railway PYQ) Which Indian state is the largest producer of Sugarcane and has the highest number of sugar mills?</div><div class="qa-a"><b>Answer: Uttar Pradesh (while Maharashtra is also a leading producer with higher sugar recovery in some seasons).</b><br>ବ୍ୟାଖ୍ୟା: ଗଙ୍ଗା-ଯମୁନା ଦୋଆବ ଓ ତରାଇ ଅଞ୍ଚଳରେ ଆଖୁ ଚାଷ ଅଧିକ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (DSSSB / TGT PYQ) Why is the sugar industry increasingly shifting from North India to South/Peninsular India (Maharashtra, Karnataka, Tamil Nadu)?</div><div class="qa-a"><b>Answer: Higher sucrose content in cane due to tropical climate, longer crushing season, and better cooperative mills.</b><br>ବ୍ୟାଖ୍ୟା: ଦକ୍ଷିଣ ଭାରତରେ ଶୀତଦିନେ ଶୀତ କମ୍ ଥିବାରୁ ଆଖୁ ପେଡ଼ା ଋତୁ ଅଧିକ ସମୟ ଚାଲେ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (SSC / TGT PYQ) Which agricultural practice helps conserve soil moisture and prevent wind/water erosion on bare soil?</div><div class="qa-a"><b>Answer: Mulching (ମଲଚିଂ — covering bare ground between plants with organic matter like straw).</b><br>ବ୍ୟାଖ୍ୟା: ମଲଚିଂ ମାଟିର ଆର୍ଦ୍ରତା ବଜାୟ ରଖେ ଓ ତୃଣ ଉତ୍ପତ୍ତି କମାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / Railway PYQ) Which crop is known as the 'Queen of Spices' or 'Black Gold' (in historical trade)?</div><div class="qa-a"><b>Answer: Cardamom ('Queen of Spices') and Black Pepper ('Black Gold' — Kerala &amp; Western Ghats).</b><br>ବ୍ୟାଖ୍ୟା: କେରଳ ଓ ଦକ୍ଷିଣ ଭାରତ ମସଲା ଚାଷ ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) What is 'Crop Diversification'?</div><div class="qa-a"><b>Answer: Shifting from monoculture or water-intensive crops (like paddy/wheat) to a variety of crops (pulses, oilseeds, millets, horticulture) for sustainability and income stability.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଭୂତଳ ଜଳ ସୁରକ୍ଷା, ମୃତ୍ତିକା ସ୍ୱାସ୍ଥ୍ୟ ଓ କୃଷକଙ୍କ ଆୟ ବୃଦ୍ଧିରେ ସାହାଯ୍ୟ କରେ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
+  </div>
+
+</div>
+</body>
+</html>

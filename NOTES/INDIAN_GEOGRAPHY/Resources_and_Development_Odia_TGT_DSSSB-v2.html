@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ସମ୍ବଳ ଏବଂ ବିକାଶ (Resources and Development) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ (Geography): ସମ୍ବଳ ଏବଂ ବିକାଶ (Resources and Development)</h1>
+    <p>Meaning, Nature, Environment-Technology Interface, Classification, Water, Minerals, Forests, Fisheries, Crops, Wildlife &amp; Energy | NCERT Class 8, 10 &amp; 12 + 55 PYQ One-Liners</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ରାଜ୍ୟ / ସୂତ୍ର (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: MEANING, NATURE, COMPONENTS & INTERFACE -->
+  <h2>୧. ସମ୍ବଳ, ପରିବେଶ ଏବଂ ପ୍ରଯୁକ୍ତିବିଦ୍ୟାର ଅନ୍ତଃସମ୍ପର୍କ (Meaning, Nature, Components &amp; Interface)</h2>
+
+  <p><b>ସମ୍ବଳ (Resource) କ'ଣ?</b> ପରିବେଶରେ ଉପଲବ୍ଧ ଯେକୌଣସି ବସ୍ତୁ ଯାହା ମନୁଷ୍ୟର ଆବଶ୍ୟକତା ପୂରଣ କରିପାରେ, ତାହାକୁ ସମ୍ବଳ କୁହାଯାଏ — ଯଦି ତାହା <mark class="vvimp">ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ଦ୍ୱାରା ସୁଗମ (Technologically accessible), ଅର୍ଥନୈତିକ ଦୃଷ୍ଟିରୁ ସମ୍ଭବ (Economically feasible) ଏବଂ ସାଂସ୍କୃତିକ ଭାବେ ଗ୍ରହଣୀୟ (Culturally acceptable)</mark> ହୁଏ। <mark class="vvimp">"Resources are not, they become" (ସମ୍ବଳ ସ୍ୱୟଂ ସୃଷ୍ଟି ହୁଏ ନାହିଁ, ଏହା ସୃଷ୍ଟି କରାଯାଏ)</mark> — ଏହି ପ୍ରସିଦ୍ଧ ଉକ୍ତିଟି <mark class="imp">ଏରିକ୍ ଜିମରମ୍ୟାନ୍ (Erich Zimmermann, 1933)</mark> ଙ୍କର। <span class="badge">MOST ASKED</span></p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ସମ୍ବଳ, ପରିବେଶ ଓ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ତ୍ରିଭୁଜ (NCERT Class 10)</div>
+    <p>ପୂର୍ବରୁ କୋଇଲା ବା ପେଟ୍ରୋଲିୟମ୍ ଭୂଗର୍ଭରେ ପଡ଼ି ରହିଥିଲା, କିନ୍ତୁ ମଣିଷ ଯେତେବେଳେ <b>ପ୍ରଯୁକ୍ତିବିଦ୍ୟା (Technology)</b> ଦ୍ୱାରା ଏହାକୁ ବାହାର କରି ଶକ୍ତି ଉତ୍ପାଦନ କଲା, ସେତେବେଳେ ଏହା ସମ୍ବଳ ହେଲା। ମନୁଷ୍ୟ <b>ପ୍ରକୃତି (Nature)</b> ସହିତ କ୍ରିୟାଶୀଳ ହୋଇ <mark class="vvimp">ପ୍ରଯୁକ୍ତିବିଦ୍ୟା (Technology)</mark> ମାଧ୍ୟମରେ ସମ୍ବଳ ସୃଷ୍ଟି କରେ ଏବଂ <mark class="vvimp">ଅନୁଷ୍ଠାନ (Institutions — ବଜାର, ଆଇନ, ସରକାର)</mark> ମାଧ୍ୟମରେ ଆର୍ଥିକ ବିକାଶକୁ ତ୍ୱରାନ୍ୱିତ କରେ।</p>
+  </div>
+
+  <ul>
+    <li><b>ପରିବେଶର ଉପାଦାନ (Components of Environment):</b> (୧) <mark class="imp">ଭୌତିକ / ଅଜୈବିକ (Physical/Abiotic — ସ୍ଥଳ, ଜଳ, ବାୟୁ, ଖଣିଜ, ସୌରଶକ୍ତି)</mark>, (୨) <mark class="imp">ଜୈବିକ (Biotic — ଉଦ୍ଭିଦ, ପ୍ରାଣୀ, ଅଣୁଜୀବ)</mark>, ଏବଂ (୩) <mark class="imp">ମାନବୀୟ / ସାଂସ୍କୃତିକ (Human/Cultural — ଜନସଂଖ୍ୟା, ବସତି, ଶିଳ୍ପ, ସଂସ୍କୃତି)</mark>।</li>
+  </ul>
+
+  <!-- SECTION 2: CLASSIFICATION OF RESOURCES -->
+  <h2>୨. ସମ୍ବଳର ଶ୍ରେଣୀବିଭାଗ (Classification of Resources - NCERT Class 8 &amp; 10)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 25%;">ଶ୍ରେଣୀବିଭାଗର ଆଧାର</th>
+          <th style="width: 75%;">ପ୍ରକାରଭେଦ ଓ ଉଦାହରଣ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଉତ୍ପତ୍ତି ଆଧାରରେ (Origin)</b></td>
+          <td>• <mark class="imp">ଜୈବିକ (Biotic):</mark> ଜୀବଜଗତରୁ ପ୍ରାପ୍ତ — ମଣିଷ, ଉଦ୍ଭିଦ, ପ୍ରାଣୀ, ମତ୍ସ୍ୟ, ଜୀବାଶ୍ମ ଇନ୍ଧନ (କୋଇଲା, ପେଟ୍ରୋଲିୟମ୍)।<br>• <mark class="imp">ଅଜୈବିକ (Abiotic):</mark> ନିର୍ଜୀବ ବସ୍ତୁରୁ ଗଠିତ — ଶିଳା, ଧାତୁ (ଲୁହା, ତମ୍ବା, ସୁନା), ଜଳ, ବାୟୁ।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ପୁନଃ-ବ୍ୟବହାର / ନବୀକରଣ ଆଧାରରେ (Exhaustibility)</b></td>
+          <td>• <mark class="vvimp">ନବୀକରଣଯୋଗ୍ୟ (Renewable / Replenishable):</mark> ଭୌତିକ, ରାସାୟନିକ ବା ଯାନ୍ତ୍ରିକ ପ୍ରକ୍ରିୟାରେ ପୁନଃ ସୃଷ୍ଟି ହୋଇପାରେ — ସୌରଶକ୍ତି, ପବନ, ଜଳ, ଜଙ୍ଗଲ, ବନ୍ୟପ୍ରାଣୀ।<br>• <mark class="vvimp">ଅ-ନବୀକରଣଯୋଗ୍ୟ (Non-renewable):</mark> ସୃଷ୍ଟି ହେବାକୁ ଲକ୍ଷ ଲକ୍ଷ ବର୍ଷ ଲାଗେ; ଥରେ ସରିଗଲେ ପୁନଃ ସୃଷ୍ଟି ହୁଏ ନାହିଁ — ଖଣିଜ, କୋଇଲା, ପେଟ୍ରୋଲିୟମ୍ (କଛି ଧାତୁ ରିସାଇକଲ୍ ହୋଇପାରେ, କିନ୍ତୁ ଜୀବାଶ୍ମ ଇନ୍ଧନ ସରିଯାଏ)।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ମାଲିକାନା ଆଧାରରେ (Ownership)</b></td>
+          <td>• <mark class="imp">ବ୍ୟକ୍ତିଗତ (Individual):</mark> ବ୍ୟକ୍ତି ବା ପରିବାର ମାଲିକାନାରେ — ଘର, ଚାଷଜମି, କୂଅ, ପୋଖରୀ।<br>• <mark class="imp">ସାମୁଦାୟିକ (Community):</mark> ଗୋଷ୍ଠୀର ସମସ୍ତ ସଦସ୍ୟଙ୍କ ପାଇଁ — ଗାଁ ଚାରଣ ଭୂମି, ଶ୍ମଶାନ, ପିକନିକ୍ ସ୍ଥଳ, ପାର୍କ।<br>• <mark class="imp">ଜାତୀୟ (National):</mark> ଦେଶର ସମସ୍ତ ସମ୍ବଳ, ଖଣିଜ, ଜଳ, ଜଙ୍ଗଲ, ସଡ଼କ, ରେଳପଥ ଓ Territorial water (12 nautical miles / 22.2 km ପର୍ଯ୍ୟନ୍ତ)।<br>• <mark class="vvimp">ଆନ୍ତର୍ଜାତୀୟ (International):</mark> ଆନ୍ତର୍ଜାତୀୟ ସଂସ୍ଥା ଦ୍ୱାରା ନିୟନ୍ତ୍ରିତ — <mark class="fact">200 nautical miles (Exclusive Economic Zone / EEZ)</mark> ବାହାରେ ଥିବା ଖୋଲା ମହାସାଗରୀୟ ସମ୍ବଳ। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୪. ବିକାଶ ସ୍ତର ଆଧାରରେ (Status of Development)</b></td>
+          <td>• <mark class="imp">ସମ୍ଭାବ୍ୟ ସମ୍ବଳ (Potential):</mark> ଅଞ୍ଚଳରେ ଅଛି କିନ୍ତୁ ସମ୍ପୂର୍ଣ୍ଣ ବ୍ୟବହୃତ ହେଉନାହିଁ (ଯଥା: ରାଜସ୍ଥାନ ଓ ଗୁଜରାଟରେ ସୌର ଓ ପବନ ଶକ୍ତି ସମ୍ଭାବନା)।<br>• <mark class="imp">ବିକଶିତ ସମ୍ବଳ (Developed):</mark> ସର୍ବେକ୍ଷଣ ହୋଇଛି ଏବଂ ବର୍ତ୍ତମାନ ବ୍ୟବହାର ଉପଯୋଗୀ (ପରିମାଣ ଓ ଗୁଣବତ୍ତା ନିର୍ଦ୍ଧାରିତ)।<br>• <mark class="imp">ସଂରକ୍ଷିତ ଭଣ୍ଡାର (Stock):</mark> ଆବଶ୍ୟକତା ପୂରଣ କରିପାରିବ କିନ୍ତୁ ଉପଯୁକ୍ତ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ଅଭାବରୁ ବ୍ୟବହାର ହୋଇପାରୁନାହିଁ (ଯଥା: ଜଳରେ ଥିବା Hydrogen ଓ Oxygen ରୁ ଶକ୍ତି ଉତ୍ପାଦନ)।<br>• <mark class="imp">ସଞ୍ଚିତ ଭଣ୍ଡାର (Reserves):</mark> 'Stock' ର ଏକ ଅଂଶ ଯାହାକୁ ବିଦ୍ୟମାନ ପ୍ରଯୁକ୍ତିବିଦ୍ୟାରେ ବ୍ୟବହାର କରାଯାଇପାରେ, କିନ୍ତୁ ଭବିଷ୍ୟତ ଆବଶ୍ୟକତା ପାଇଁ ସଞ୍ଚି ରଖାଯାଇଛି (ଯଥା: ନଦୀ ଜଳରୁ ଜଳବିଦ୍ୟୁତ୍)।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 3: WATER, MINERALS, FORESTS & FISHERIES -->
+  <h2>୩. ଜଳ, ଖଣିଜ, ଜଙ୍ଗଲ ଓ ମତ୍ସ୍ୟ ସମ୍ବଳ: ବଣ୍ଟନ, ଗୁରୁତ୍ୱ ଓ ସଂରକ୍ଷଣ</h2>
+
+  <h3>କ. ଜଳ ସମ୍ବଳ (Water Resources)</h3>
+  <ul>
+    <li><b>ବଣ୍ଟନ ଓ ବ୍ୟବହାର:</b> ଭାରତରେ ବାର୍ଷିକ ହାରାହାରି ବୃଷ୍ଟିପାତ ପ୍ରାୟ <mark class="fact">117 cm</mark> (ବିଶ୍ୱର ୪% ଜଳ ସମ୍ବଳ ଭାରତରେ ଅଛି)। ଭାରତରେ ଭୂପୃଷ୍ଠ ଓ ଭୂତଳ ଜଳର ସର୍ବାଧିକ ବ୍ୟବହାର <mark class="vvimp">କୃଷି / ଜଳସେଚନ (Irrigation)</mark> କ୍ଷେତ୍ରରେ ହୁଏ, ତା'ପରେ ଶିଳ୍ପ ଓ ଘରୋଇ ବ୍ୟବହାର।</li>
+    <li><b>ଗୁରୁତ୍ୱ ଓ ସଂରକ୍ଷଣ:</b> ଜଳସେଚନ, ଜଳବିଦ୍ୟୁତ୍, ପାନୀୟ ଜଳ ଓ ପରିସଂସ୍ଥା ରକ୍ଷା ପାଇଁ ଜଳ ଜରୁରୀ। ସଂରକ୍ଷଣ ଉପାୟ: <mark class="imp">ବର୍ଷାଜଳ ଅମଳ (Rainwater Harvesting — ରାଜସ୍ଥାନରେ Rooftop harvesting / Tankas; Tamil Nadu ରେ ବାଧ୍ୟତାମୂଳକ)</mark>, ଡ୍ରିପ୍ ଓ ସ୍ପ୍ରିଙ୍କଲର୍ ଜଳସେଚନ, ଜଳଭଣ୍ଡାର (ଯଥା: ହୀରାକୁଦ, ଭାକ୍ରା ନାଙ୍ଗଲ) ଓ ଆର୍ଦ୍ରଭୂମି (Ramsar wetlands) ସୁରକ୍ଷା।</li>
+  </ul>
+
+  <h3>ଖ. ଖଣିଜ ସମ୍ବଳ (Mineral Resources)</h3>
+  <ul>
+    <li><b>ଭାରତରେ ଖଣିଜ ବଣ୍ଟନ:</b> ଖଣିଜ ବଣ୍ଟନ ଅସମାନ; ମୁଖ୍ୟତଃ <mark class="vvimp">ଉତ୍ତର-ପୂର୍ବ ଉପଦ୍ୱୀପୀୟ ପଟି (Chotanagpur Plateau — ଝାଡ଼ଖଣ୍ଡ, ଓଡ଼ିଶା, ପଶ୍ଚିମବଙ୍ଗ, ଛତିଶଗଡ଼)</mark>, ଦକ୍ଷିଣ-ପଶ୍ଚିମ ପଟି (କର୍ଣ୍ଣାଟକ, ଗୋଆ) ଏବଂ ଉତ୍ତର-ପଶ୍ଚିମ ପଟି (ରାଜସ୍ଥାନ, ଗୁଜରାଟ) ରେ ମିଳେ।</li>
+    <li><b>ପ୍ରମୁଖ ଖଣିଜ:</b>
+      <ul>
+        <li><i>ଲୌହ ପଥର (Iron Ore):</i> ହେମାଟାଇଟ୍ (ସର୍ବୋତ୍ତମ ଗୁଣବତ୍ତା) ଓ ମାଗ୍ନେଟାଇଟ୍ (ସର୍ବାଧିକ ଚୁମ୍ବକୀୟ ଗୁଣ) — <mark class="fact">ଓଡ଼ିଶା (ମୟୂରଭଞ୍ଜ, କେନ୍ଦୁଝର, ସୁନ୍ଦରଗଡ଼), ଝାଡ଼ଖଣ୍ଡ, ଛତିଶଗଡ଼, କର୍ଣ୍ଣାଟକ</mark>।</li>
+        <li><i>ମାଙ୍ଗାନିଜ୍ (Manganese):</i> ଇସ୍ପାତ ତିଆରିରେ ବ୍ୟବହୃତ — <mark class="fact">ମଧ୍ୟପ୍ରଦେଶ (Balaghat), ମହାରାଷ୍ଟ୍ର, ଓଡ଼ିଶା, କର୍ଣ୍ଣାଟକ</mark>।</li>
+        <li><i>ବକ୍ସାଇଟ୍ (Bauxite — ଆଲୁମିନିୟମ୍ ର ଆକର):</i> <mark class="vvimp">ଓଡ଼ିଶା (କଳାହାଣ୍ଡି, କୋରାପୁଟ / Panchpatmali — ଭାରତର ସର୍ବାଧିକ ବକ୍ସାଇଟ୍ ଉତ୍ପାଦନକାରୀ ରାଜ୍ୟ)</mark>, ଗୁଜରାଟ, ଝାଡ଼ଖଣ୍ଡ। <span class="badge">ODISHA / MOST ASKED</span></li>
+        <li><i>ଅଭ୍ର (Mica):</i> <mark class="fact">ଆନ୍ଧ୍ରପ୍ରଦେଶ (Nellore), ରାଜସ୍ଥାନ, ଝାଡ଼ଖଣ୍ଡ</mark>। <i>ତମ୍ବା (Copper):</i> <mark class="fact">ମଧ୍ୟପ୍ରଦେଶ (Malanjkhand), ରାଜସ୍ଥାନ (Khetri), ଝାଡ଼ଖଣ୍ଡ (Singhbhum)</mark>।</li>
+      </ul>
+    </li>
+    <li><b>ସଂରକ୍ଷଣ:</b> ଖଣିଜ ଅ-ନବୀକରଣଯୋଗ୍ୟ ହୋଇଥିବାରୁ ଧାତୁର <mark class="imp">ରିସାଇକ୍ଲିଂ (Recycling / Scrap metal)</mark>, ବିକଳ୍ପ ଧାତୁ/ପଦାର୍ଥ ବ୍ୟବହାର ଏବଂ ବୈଜ୍ଞାନିକ ଖନନ (Sustainable mining) ଜରୁରୀ।</li>
+  </ul>
+
+  <h3>ଗ. ଜଙ୍ଗଲ ଓ ମତ୍ସ୍ୟ ସମ୍ବଳ (Forest &amp; Fisheries Resources)</h3>
+  <ul>
+    <li><b>ଜଙ୍ଗଲ (Forests):</b> ଅମ୍ଳଜାନ ଯୋଗାଣ, କାର୍ବନ୍ ଶୋଷଣ, ମୃତ୍ତିକା କ୍ଷୟ ରୋକିବା, ବୃଷ୍ଟିପାତ ଓ ଜୈବ ବିବିଧତା ପାଇଁ ଜଙ୍ଗଲ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ। ସଂରକ୍ଷଣ ପାଇଁ <mark class="imp">Joint Forest Management (JFM), Social Forestry, National Parks ଓ Biosphere Reserves</mark> ଆବଶ୍ୟକ।</li>
+    <li><b>ମତ୍ସ୍ୟ ସମ୍ବଳ (Fisheries):</b> ପୁଷ୍ଟିସାରଯୁକ୍ତ ଖାଦ୍ୟ (Protein), ରୋଜଗାର ଓ ବୈଦେଶିକ ମୁଦ୍ରା ଆୟର ଉତ୍ସ। ଭାରତ <mark class="vvimp">ମତ୍ସ୍ୟ ଉତ୍ପାଦନରେ ବିଶ୍ୱର ଦ୍ୱିତୀୟ/ତୃତୀୟ ବୃହତ୍ତମ ଦେଶ</mark>। (ପଶ୍ଚିମବଙ୍ଗ, ଆନ୍ଧ୍ରପ୍ରଦେଶ, ଗୁଜରାଟ, କେରଳ ଓ ଓଡ଼ିଶା ପ୍ରମୁଖ ମତ୍ସ୍ୟ ଉତ୍ପାଦନକାରୀ ରାଜ୍ୟ; <mark class="imp">Blue Revolution / ନୀଳ ବିପ୍ଳବ</mark> ମତ୍ସ୍ୟ ଚାଷ ସହିତ ଜଡ଼ିତ)। ଅତ୍ୟଧିକ ମତ୍ସ୍ୟ ଶିକାର (Overfishing), ପ୍ରଦୂଷଣ ଓ ହେନ୍ତାଳ ବନ ଧ୍ୱଂସ ରୋକିବା ଦ୍ୱାରା ମତ୍ସ୍ୟ ସମ୍ବଳ ସୁରକ୍ଷିତ ରହେ।</li>
+  </ul>
+
+  <!-- SECTION 4: MAJOR CROPS, WILDLIFE & ENERGY RESOURCES -->
+  <h2>୪. ପ୍ରମୁଖ ଫସଲ, ବନ୍ୟପ୍ରାଣୀ ସମ୍ବଳ ଏବଂ ଶକ୍ତି ସମ୍ବଳ (Major Crops, Wildlife &amp; Energy)</h2>
+
+  <h3>କ. ଭାରତର ପ୍ରମୁଖ ଫସଲ: ଉତ୍ପାଦନ ଓ ବଣ୍ଟନ (Production &amp; Distribution of Major Crops)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">ଫସଲ (Crop)</th>
+          <th style="width: 16%;">ଋତୁ (Season)</th>
+          <th style="width: 62%;">ଜଳବାୟୁ/ମୃତ୍ତିକା ଆବଶ୍ୟକତା ଓ ପ୍ରମୁଖ ଉତ୍ପାଦନକାରୀ ରାଜ୍ୟ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଧାନ (Rice)</b></td>
+          <td><mark class="vvimp">ଖରିଫ (Kharif)</mark></td>
+          <td>ଉଚ୍ଚ ତାପମାତ୍ରା (<mark class="fact">&gt;25°C</mark>), ଉଚ୍ଚ ଆର୍ଦ୍ରତା ଓ ଅଧିକ ବର୍ଷା (<mark class="fact">100 cm ରୁ ଅଧିକ</mark>); ପଟୁ ଓ ଚିକିଟା ମାଟି। <mark class="vvimp">ପଶ୍ଚିମବଙ୍ଗ (ସର୍ବାଧିକ), ଉତ୍ତର ପ୍ରଦେଶ, ପଞ୍ଜାବ, ଓଡ଼ିଶା, ଆନ୍ଧ୍ରପ୍ରଦେଶ</mark>। <span class="badge">MOST ASKED</span></td>
+        </tr>
+        <tr>
+          <td><b>୨. ଗହମ (Wheat)</b></td>
+          <td><mark class="vvimp">ରବି (Rabi)</mark></td>
+          <td>ବଢ଼ିବା ସମୟରେ ଥଣ୍ଡା ଓ ପାଚିବା ସମୟରେ ଉଜ୍ଜ୍ୱଳ ଖରା; ମଧ୍ୟମ ବର୍ଷା (50–75 cm); ଉର୍ବର ଦୋରସା/ପଟୁ ମାଟି। <mark class="vvimp">ଉତ୍ତର ପ୍ରଦେଶ (ସର୍ବାଧିକ), ମଧ୍ୟପ୍ରଦେଶ, ପଞ୍ଜାବ, ହରିଆଣା, ରାଜସ୍ଥାନ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ମିଲେଟ୍ସ (Jowar, Bajra, Ragi)</b></td>
+          <td>ଖରିଫ</td>
+          <td>କମ୍ ବର୍ଷା ଓ କମ୍ ଉର୍ବର ମାଟିରେ ମଧ୍ୟ ଚାଷ ହୁଏ ('Coarse grains' / 'Nutri-cereals')। <mark class="fact">ରାଜସ୍ଥାନ (Bajra), ମହାରାଷ୍ଟ୍ର (Jowar), କର୍ଣ୍ଣାଟକ (Ragi)</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ଆଖୁ (Sugarcane)</b></td>
+          <td>ବାର୍ଷିକ / ଖରିଫ</td>
+          <td>ଉଷ୍ମ ଓ ଆର୍ଦ୍ର ଜଳବାୟୁ (21°–27°C, 75–100 cm ବର୍ଷା)। <mark class="vvimp">ଉତ୍ତର ପ୍ରଦେଶ (ସର୍ବାଧିକ), ମହାରାଷ୍ଟ୍ର, କର୍ଣ୍ଣାଟକ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୫. କପା (Cotton)</b></td>
+          <td>ଖରିଫ</td>
+          <td><mark class="vvimp">କଳା ମାଟି (Black Cotton Soil)</mark>, ଉଚ୍ଚ ତାପମାତ୍ରା, କମ୍ ବର୍ଷା ଓ ୨୧୦ଟି ତୁଷାରମୁକ୍ତ ଦିନ। <mark class="vvimp">ଗୁଜରାଟ (ସର୍ବାଧିକ), ମହାରାଷ୍ଟ୍ର, ତେଲେଙ୍ଗାନା</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୬. ଝୋଟ (Jute - 'Golden Fibre')</b></td>
+          <td>ଖରିଫ</td>
+          <td>ଉଚ୍ଚ ତାପମାତ୍ରା ଓ ବନ୍ୟାପ୍ଲାବିତ ଉର୍ବର ପଟୁ ମାଟି। <mark class="vvimp">ପଶ୍ଚିମବଙ୍ଗ (ସର୍ବାଧିକ), ବିହାର, ଆସାମ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୭. ଚା ଓ କଫି (Tea &amp; Coffee)</b></td>
+          <td>Plantation</td>
+          <td>• <b>ଚା:</b> ଢାଲୁଆ ଜମି, ଅମ୍ଳୀୟ ମାଟି ଓ ବର୍ଷସାରା ବର୍ଷା — <mark class="vvimp">ଆସାମ (ସର୍ବାଧିକ), ପଶ୍ଚିମବଙ୍ଗ (Darjeeling/Jalpaiguri)</mark>।<br>• <b>କଫି:</b> <mark class="vvimp">କର୍ଣ୍ଣାଟକ (ସର୍ବାଧିକ — Baba Budan/Chikmagalur)</mark>, କେରଳ, ତାମିଲନାଡୁ।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>ଖ. ବନ୍ୟପ୍ରାଣୀ ସମ୍ବଳ (Wildlife Resources)</h3>
+  <p>ଭାରତ ବିଶ୍ୱର ସବୁଠାରୁ ସମୃଦ୍ଧ ବନ୍ୟପ୍ରାଣୀ ବିବିଧତା ଥିବା ଦେଶମାନଙ୍କ ମଧ୍ୟରୁ ଅନ୍ୟତମ (ବିଶ୍ୱର ପ୍ରାୟ 8% ବନ୍ୟପ୍ରାଣୀ ପ୍ରଜାତି ଏଠାରେ ମିଳେ — ଯଥା: Royal Bengal Tiger, Asiatic Lion in Gir Forest Gujarat, Asian Elephant, One-horned Rhinoceros in Kaziranga, Snow Leopard in Himalayas, Olive Ridley Turtle) । ଅବୈଧ ଶିକାର, ବାସସ୍ଥାନ ଖଣ୍ଡନ ଓ ଜଙ୍ଗଲ ନିଆଁ ଏହାର ପ୍ରମୁଖ ବିପଦ।</p>
+
+  <h3>ଗ. ଶକ୍ତି ସମ୍ବଳ (Energy Resources - Conventional &amp; Non-Conventional)</h3>
+  <ul>
+    <li><b>ପାରମ୍ପରିକ ଶକ୍ତି (Conventional Energy):</b>
+      <ul>
+        <li><mark class="vvimp">କୋଇଲା (Coal):</mark> ଭାରତର ସବୁଠାରୁ ପ୍ରଚୁର ଜୀବାଶ୍ମ ଇନ୍ଧନ (ତାପଜ ବିଦ୍ୟୁତ୍ / Thermal power ର ପ୍ରମୁଖ ଉତ୍ସ)। <mark class="imp">Anthracite</mark> ସର୍ବୋତ୍ତମ, <mark class="imp">Bituminous</mark> ବ୍ୟାପକ ବ୍ୟବହୃତ (Metallurgical coal), <mark class="imp">Lignite</mark> (ନିମ୍ନମାନର — Neyveli, Tamil Nadu) । ପ୍ରମୁଖ କ୍ଷେତ୍ର: <mark class="fact">ଝରିଆ, ରାଣୀଗଞ୍ଜ, ବୋକାରୋ, ତାଳଚେର (ଓଡ଼ିଶା), କୋରବା (ଛତିଶଗଡ଼)</mark>।</li>
+        <li><mark class="vvimp">ପେଟ୍ରୋଲିୟମ୍ ଓ ପ୍ରାକୃତିକ ଗ୍ୟାସ୍:</mark> <mark class="fact">Mumbai High (ସର୍ବାଧିକ), Digboi ଓ Naharkatiya (Assam — ଭାରତର ପ୍ରଥମ ତୈଳ କୂପ Digboi, 1901), Ankleshwar (Gujarat), KG Basin</mark>।</li>
+        <li><mark class="imp">ଜଳବିଦ୍ୟୁତ୍ (Hydroelectricity):</mark> ପ୍ରଦୂଷଣମୁକ୍ତ ଓ ନବୀକରଣଯୋଗ୍ୟ ଶକ୍ତି (ଯଥା: Bhakra Nangal, Hirakud, Tehri, Sardar Sarovar) ।</li>
+      </ul>
+    </li>
+    <li><b>ଅ-ପାରମ୍ପରିକ / ନବୀକରଣଯୋଗ୍ୟ ଶକ୍ତି (Non-Conventional Energy):</b>
+      <ul>
+        <li><mark class="vvimp">ସୌର ଶକ୍ତି (Solar Energy):</mark> ଭାରତରେ ବିପୁଳ ସମ୍ଭାବନା; <mark class="fact">International Solar Alliance (ISA)</mark> ର ମୁଖ୍ୟାଳୟ ଭାରତର <mark class="imp">ଗୁରୁଗ୍ରାମ (Gurugram, Haryana)</mark> ଠାରେ ଅବସ୍ଥିତ। <span class="badge">MOST ASKED</span></li>
+        <li><mark class="imp">ପବନ ଶକ୍ତି (Wind Energy):</mark> ତାମିଲନାଡୁ (Muppandal), ଗୁଜରାଟ, ମହାରାଷ୍ଟ୍ର, କର୍ଣ୍ଣାଟକ, ରାଜସ୍ଥାନ।</li>
+        <li><mark class="imp">ପାରମାଣୁ ଶକ୍ତି (Nuclear Energy):</mark> ୟୁରାନିୟମ୍ ଓ ଥୋରିୟମ୍ (କେରଳର Monazite ବାଲିରେ <mark class="vvimp">ଥୋରିୟମ୍ / Thorium</mark> ପ୍ରଚୁର ମିଳେ); ପ୍ରମୁଖ କେନ୍ଦ୍ର: <mark class="fact">Tarapur (Maharashtra — ପ୍ରଥମ), Rawatbhata (Rajasthan), Kalpakkam &amp; Kudankulam (Tamil Nadu), Kaiga (Karnataka), Narora (UP)</mark>।</li>
+        <li><mark class="imp">ଭୂ-ତାପୀୟ (Geothermal — Manikaran HP, Puga Valley Ladakh) ଓ ଜୁଆର ଶକ୍ତି (Tidal — Gulf of Kachchh, Gulf of Khambhat, Sundarbans)</mark>।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 5: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୫. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (SSC / TGT PYQ) Who gave the famous statement "Resources are not, they become" in 1933?</div><div class="qa-a"><b>Answer: Erich Zimmermann.</b><br>ବ୍ୟାଖ୍ୟା: ଜର୍ମାନ-ଆମେରିକୀୟ ଅର୍ଥଶାସ୍ତ୍ରୀ Erich Zimmermann ଙ୍କ ମତରେ ମନୁଷ୍ୟର ଜ୍ଞାନ ଓ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ଦ୍ୱାରା ପ୍ରାକୃତିକ ବସ୍ତୁ ସମ୍ବଳରେ ପରିଣତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (SSC / Railway PYQ) Which three criteria must a resource satisfy according to NCERT Class 10 Geography?</div><div class="qa-a"><b>Answer: Technologically accessible, economically feasible, and culturally acceptable.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରଯୁକ୍ତିବିଦ୍ୟାରେ ଉପଲବ୍ଧ, ଅର୍ଥନୈତିକ ଭାବେ ଲାଭଦାୟକ ଏବଂ ସଂସ୍କୃତିରେ ଗ୍ରହଣୀୟ ହେଲେ ତାହା ସମ୍ବଳ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (DSSSB / TGT PYQ) Up to what distance from the coast does a country's Territorial Water extend?</div><div class="qa-a"><b>Answer: 12 nautical miles (approx. 22.2 km) from the baseline.</b><br>ବ୍ୟାଖ୍ୟା: ୧୨ ନଟିକାଲ୍ ମାଇଲ୍ ପର୍ଯ୍ୟନ୍ତ ସାମୁଦ୍ରିକ ଅଞ୍ଚଳ ଦେଶର ଜାତୀୟ ସମ୍ବଳ ଅଟେ (ଏବଂ 200 nautical miles ପର୍ଯ୍ୟନ୍ତ Exclusive Economic Zone / EEZ ରହେ)।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (SSC / State Exam PYQ) Under which category of resources do open ocean resources beyond 200 nautical miles (EEZ) fall?</div><div class="qa-a"><b>Answer: International Resources.</b><br>ବ୍ୟାଖ୍ୟା: 200 nautical miles ବାହାରେ ଥିବା ମହାସାଗରୀୟ ସମ୍ବଳ ଆନ୍ତର୍ଜାତୀୟ ସମ୍ବଳ ଅଟେ, ଯାହାକୁ କୌଣସି ଦେଶ ବିନା ଆନ୍ତର୍ଜାତୀୟ ଅନୁମତିରେ ବ୍ୟବହାର କରିପାରିବ ନାହିଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (OAVS TGT PYQ) Which of the following is NOT included in the 'services sector' in an economy? (Real Estate, Automobile, Communications, Defence)</div><div class="qa-a"><b>Answer: Automobile.</b><br>ବ୍ୟାଖ୍ୟା: Automobile (ଅଟୋମୋବାଇଲ୍) ଶିଳ୍ପ ଉତ୍ପାଦନ କ୍ଷେତ୍ର (Secondary / Manufacturing sector) ଅନ୍ତର୍ଭୁକ୍ତ; Real Estate, Communications ଓ Defence ସେବା କ୍ଷେତ୍ର ଅନ୍ତର୍ଭୁକ୍ତ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (OAVS TGT PYQ) Public offering of shares, private sale of shares, and sale of government enterprises assets are examples of which process?</div><div class="qa-a"><b>Answer: Privatisation (ଘରୋଇକରଣ).</b><br>ବ୍ୟାଖ୍ୟା: ସରକାରୀ ଉଦ୍ୟୋଗର ଅଂଶଧନ ବା ସମ୍ପତ୍ତି ଘରୋଇ କ୍ଷେତ୍ରକୁ ବିକ୍ରି କରିବା Privatisation ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / Railway PYQ) Which state in India is the largest producer of Bauxite (ore of aluminium)?</div><div class="qa-a"><b>Answer: Odisha (accounting for more than 50–70% of India's bauxite production; Panchpatmali in Koraput is major).</b><br>ବ୍ୟାଖ୍ୟା: ବକ୍ସାଇଟ୍ ଉତ୍ପାଦନରେ ଓଡ଼ିଶା ଭାରତରେ ପ୍ରଥମ ସ୍ଥାନରେ ଅଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (SSC / TGT PYQ) Name the four types of coal in decreasing order of carbon content and quality.</div><div class="qa-a"><b>Answer: Anthracite (highest carbon ~80–95%) &gt; Bituminous &gt; Lignite (brown coal) &gt; Peat (lowest carbon).</b><br>ବ୍ୟାଖ୍ୟା: ଆନ୍ଥ୍ରାସାଇଟ୍ ସବୁଠାରୁ ଉତ୍ତମ କୋଇଲା ଏବଂ ପିଟ୍ ସବୁଠାରୁ ନିମ୍ନମାନର ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / Railway PYQ) Where was the first successful oil well in India drilled (1901)?</div><div class="qa-a"><b>Answer: Digboi (Assam).</b><br>ବ୍ୟାଖ୍ୟା: ଆସାମର ଡିଗବୋଇ ହେଉଛି ଭାରତର ସର୍ବପୁରାତନ ତୈଳ କ୍ଷେତ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (SSC / DSSSB PYQ) Which offshore oil field is the largest producer of petroleum in India?</div><div class="qa-a"><b>Answer: Mumbai High (Arabian Sea).</b><br>ବ୍ୟାଖ୍ୟା: ମୁମ୍ବାଇ ହାଇ ଭାରତର ସର୍ବାଧିକ ପେଟ୍ରୋଲିୟମ୍ ଉତ୍ପାଦନକାରୀ ଅଞ୍ଚଳ।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / TGT PYQ) Where is the headquarters of the International Solar Alliance (ISA) located?</div><div class="qa-a"><b>Answer: Gurugram (Haryana, India).</b><br>ବ୍ୟାଖ୍ୟା: ୨୦୧୫ ରେ ଭାରତ ଓ ଫ୍ରାନ୍ସ ଦ୍ୱାରା ଆରମ୍ଭ ହୋଇଥିବା International Solar Alliance ର ମୁଖ୍ୟାଳୟ ଗୁରୁଗ୍ରାମରେ ଅବସ୍ଥିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (SSC / Railway PYQ) Which radioactive element is abundantly found in the monazite sands of Kerala?</div><div class="qa-a"><b>Answer: Thorium (ଥୋରିୟମ୍).</b><br>ବ୍ୟାଖ୍ୟା: କେରଳ ଉପକୂଳର ମୋନାଜାଇଟ୍ ବାଲିରେ ଥୋରିୟମ୍ ପ୍ରଚୁର ପରିମାଣରେ ମିଳେ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / State Exam PYQ) Which was the first nuclear power station set up in India (1969)?</div><div class="qa-a"><b>Answer: Tarapur Atomic Power Station (Maharashtra).</b><br>ବ୍ୟାଖ୍ୟା: ମହାରାଷ୍ଟ୍ରର ତାରାପୁର ଭାରତର ପ୍ରଥମ ଆଣବିକ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / TGT PYQ) Which crop is known as the 'Golden Fibre' of India and which state leads in its production?</div><div class="qa-a"><b>Answer: Jute (ଝୋଟ); West Bengal is the largest producer.</b><br>ବ୍ୟାଖ୍ୟା: ଝୋଟକୁ ସୁବର୍ଣ୍ଣ ତନ୍ତୁ (Golden Fibre) କୁହାଯାଏ ଏବଂ ପଶ୍ଚିମବଙ୍ଗ ଏଥିରେ ସର୍ବାଗ୍ରେ ଅଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (SSC / Railway PYQ) Which states are the leading producers of Rice and Wheat in India?</div><div class="qa-a"><b>Answer: Rice — West Bengal (followed by UP &amp; Punjab); Wheat — Uttar Pradesh (followed by MP &amp; Punjab).</b><br>ବ୍ୟାଖ୍ୟା: ଧାନରେ ପଶ୍ଚିମବଙ୍ଗ ଓ ଗହମରେ ଉତ୍ତର ପ୍ରଦେଶ ପ୍ରମୁଖ ଉତ୍ପାଦନକାରୀ ରାଜ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (SSC / DSSSB PYQ) Which states are the leading producers of Cotton, Sugarcane, and Coffee in India?</div><div class="qa-a"><b>Answer: Cotton — Gujarat; Sugarcane — Uttar Pradesh; Coffee — Karnataka.</b><br>ବ୍ୟାଖ୍ୟା: କପାରେ ଗୁଜରାଟ, ଆଖୁରେ ଉତ୍ତର ପ୍ରଦେଶ ଏବଂ କଫିରେ କର୍ଣ୍ଣାଟକ ଅଗ୍ରଣୀ ରାଜ୍ୟ ଅଟନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (OAVS TGT PYQ) Which of the following is NOT a plantation crop? (Rubber, Tea, Maize, Coffee)</div><div class="qa-a"><b>Answer: Maize (ମକା).</b><br>ବ୍ୟାଖ୍ୟା: ଚା, କଫି ଓ ରବର ବାଣିଜ୍ୟିକ ବୃକ୍ଷରୋପଣ (Plantation) ଫସଲ, କିନ୍ତୁ ମକା ଏକ ଖାଦ୍ୟଶସ୍ୟ (Cereal) ଫସଲ।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / Railway PYQ) In which state is Gir National Park, the natural habitat of the Asiatic Lion, located?</div><div class="qa-a"><b>Answer: Gujarat.</b><br>ବ୍ୟାଖ୍ୟା: ଗୁଜରାଟର ଗିର୍ ଜଙ୍ଗଲ ଏସିଆଟିକ୍ ସିଂହ (Asiatic Lion) ଙ୍କ ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / TGT PYQ) Which revolution is associated with fish production and aquaculture in India?</div><div class="qa-a"><b>Answer: Blue Revolution (ନୀଳ ବିପ୍ଳବ).</b><br>ବ୍ୟାଖ୍ୟା: ମତ୍ସ୍ୟ ଉତ୍ପାଦନ ବୃଦ୍ଧି ପାଇଁ ନୀଳ ବିପ୍ଳବ ଆରମ୍ଭ ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (SSC / Railway PYQ) Which traditional rainwater harvesting structure is used in underground 'Tankas' in Western Rajasthan?</div><div class="qa-a"><b>Answer: Rooftop Rainwater Harvesting (ଛାତରୁ ବର୍ଷାଜଳ ସଂଗ୍ରହ କରି ଭୂଗର୍ଭ ଟାଙ୍କାରେ ରଖାଯାଏ).</b><br>ବ୍ୟାଖ୍ୟା: ରାଜସ୍ଥାନର ବିକାନେର, ଫଲୋଦି ଓ ବାଡ଼ମେରରେ ପାନୀୟ ଜଳ ପାଇଁ ଟାଙ୍କା (Tanka) ବ୍ୟବହାର ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (DSSSB / TGT PYQ) Which Indian state made rooftop rainwater harvesting compulsory by law for all houses?</div><div class="qa-a"><b>Answer: Tamil Nadu.</b><br>ବ୍ୟାଖ୍ୟା: ଭୂତଳ ଜଳ ସ୍ତର ବୃଦ୍ଧି ପାଇଁ ତାମିଲନାଡୁ ସମସ୍ତ ଘର ପାଇଁ ବର୍ଷାଜଳ ଅମଳ ବାଧ୍ୟତାମୂଳକ କରିଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / State Exam PYQ) Which copper mining area is located in Madhya Pradesh and which is in Rajasthan?</div><div class="qa-a"><b>Answer: Malanjkhand (Balaghat, Madhya Pradesh) and Khetri (Rajasthan).</b><br>ବ୍ୟାଖ୍ୟା: ମାଲାଞ୍ଜଖଣ୍ଡ ଓ ଖେତ୍ରୀ ଭାରତର ପ୍ରମୁଖ ତମ୍ବା (Copper) ଖଣି ଅଞ୍ଚଳ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / Railway PYQ) Which iron ore mineral has the highest iron content (around 72%) and magnetic properties?</div><div class="qa-a"><b>Answer: Magnetite (ମାଗ୍ନେଟାଇଟ୍).</b><br>ବ୍ୟାଖ୍ୟା: ମାଗ୍ନେଟାଇଟ୍‌ରେ ସର୍ବାଧିକ ଲୌହ ଅଂଶ ଥାଏ ଏବଂ ବୈଦ୍ୟୁତିକ ଶିଳ୍ପରେ ଏହା ଅତି ଉପଯୋଗୀ (ହେମାଟାଇଟ୍ ଭାରତରେ ସବୁଠାରୁ ଅଧିକ ବ୍ୟବହୃତ ହୁଏ)।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (SSC / TGT PYQ) Which Indian state is the largest producer of Manganese and Mica?</div><div class="qa-a"><b>Answer: Madhya Pradesh (Manganese) and Andhra Pradesh (Mica).</b><br>ବ୍ୟାଖ୍ୟା: ମାଙ୍ଗାନିଜ୍‌ରେ ମଧ୍ୟପ୍ରଦେଶ ଏବଂ ଅଭ୍ର (Mica) ରେ ଆନ୍ଧ୍ରପ୍ରଦେଶ ଅଗ୍ରଣୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / Railway PYQ) What is the term used for harvesting rainwater from rooftops and storing it in underground tanks or recharge pits?</div><div class="qa-a"><b>Answer: Rainwater Harvesting (ବର୍ଷାଜଳ ଅମଳ).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଭୂତଳ ଜଳସ୍ତର ବଢ଼ାଏ ଓ ଜଳ ସଙ୍କଟ ଦୂର କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / DSSSB PYQ) Which sector of the Indian economy is the largest consumer of water resources?</div><div class="qa-a"><b>Answer: Agriculture / Irrigation sector (କୃଷି ଓ ଜଳସେଚନ).</b><br>ବ୍ୟାଖ୍ୟା: ଭାରତରେ ଉପଲବ୍ଧ ଭୂପୃଷ୍ଠ ଓ ଭୂତଳ ଜଳର ସର୍ବାଧିକ ଅଂଶ କୃଷି ଓ ଜଳସେଚନ କାର୍ଯ୍ୟରେ ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (SSC / Railway PYQ) Which mineral belt in India is known as the 'Ruhr of India' due to rich coal and mineral deposits?</div><div class="qa-a"><b>Answer: Chotanagpur Plateau / Damodar Valley region (Jharkhand &amp; West Bengal).</b><br>ବ୍ୟାଖ୍ୟା: ଛୋଟନାଗପୁର ମାଳଭୂମି ଓ ଦାମୋଦର ଉପତ୍ୟକାରେ ପ୍ରଚୁର କୋଇଲା ଓ ଖଣିଜ ମିଳୁଥିବାରୁ ଏହାକୁ ଭାରତର ରୁହର୍ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (SSC / TGT PYQ) Which non-ferrous metal is obtained from bauxite ore and is lightweight, corrosion-resistant, and a good conductor?</div><div class="qa-a"><b>Answer: Aluminium (ଆଲୁମିନିୟମ୍).</b><br>ବ୍ୟାଖ୍ୟା: ବକ୍ସାଇଟ୍ ରୁ ଆଲୁମିନିୟମ୍ ନିଷ୍କାସନ କରାଯାଏ, ଯାହା ବିମାନ, ବୈଦ୍ୟୁତିକ ତାର ଓ ପାତ୍ର ତିଆରିରେ ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (SSC / State Exam PYQ) Which coal field in Jharkhand is the largest and most important coking coal field in India?</div><div class="qa-a"><b>Answer: Jharia Coalfield (ଝରିଆ, ଝାଡ଼ଖଣ୍ଡ).</b><br>ବ୍ୟାଖ୍ୟା: ଝରିଆ ଭାରତର ସବୁଠାରୁ ପ୍ରସିଦ୍ଧ କୋକିଙ୍ଗ୍ କୋଇଲା (Coking coal) କ୍ଷେତ୍ର ଅଟେ, ଯାହା ଲୌହ-ଇସ୍ପାତ ଶିଳ୍ପ ପାଇଁ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (OAVS / Odisha Exam PYQ) Which major coalfield and thermal power hub is located in Angul district of Odisha?</div><div class="qa-a"><b>Answer: Talcher Coalfield (ତାଳଚେର).</b><br>ବ୍ୟାଖ୍ୟା: ଓଡ଼ିଶାର ଅନୁଗୁଳ ଜିଲ୍ଲାରେ ଥିବା ତାଳଚେର ଏକ ପ୍ରମୁଖ କୋଇଲା ଓ ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (SSC / Railway PYQ) Which lignite coal mining centre is located in Tamil Nadu?</div><div class="qa-a"><b>Answer: Neyveli (ନେଭେଲି).</b><br>ବ୍ୟାଖ୍ୟା: ତାମିଲନାଡୁର ନେଭେଲି ଲିଗ୍ନାଇଟ୍ (ବାଦାମୀ କୋଇଲା) ଖଣି ଓ ତାପଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (SSC / TGT PYQ) Which is the oldest oil refinery in India (1901) and which is the largest private sector refinery?</div><div class="qa-a"><b>Answer: Oldest — Digboi (Assam); Largest — Jamnagar Refinery (Gujarat).</b><br>ବ୍ୟାଖ୍ୟା: ଡିଗବୋଇ ଭାରତର ସର୍ବପୁରାତନ ତୈଳ ବିଶୋଧନାଗାର ଏବଂ ଜାମନଗର ବିଶ୍ୱର ଅନ୍ୟତମ ବୃହତ୍ତମ ତୈଳ ବିଶୋଧନାଗାର।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / Railway PYQ) Which nuclear power plant in Tamil Nadu was built with Russian collaboration?</div><div class="qa-a"><b>Answer: Kudankulam Nuclear Power Plant (କୁଡନକୁଲମ୍).</b><br>ବ୍ୟାଖ୍ୟା: ତାମିଲନାଡୁର କୁଡନକୁଲମ୍ ଆଣବିକ ବିଦ୍ୟୁତ୍ ପ୍ରକଳ୍ପ ରୁଷିଆ ସହାୟତାରେ ନିର୍ମିତ (Rawatbhata କାନାଡା ସହାୟତାରେ)।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (SSC / DSSSB PYQ) Which geothermal energy site is located in Himachal Pradesh and which is in Ladakh?</div><div class="qa-a"><b>Answer: Manikaran (Parvati Valley, Himachal Pradesh) and Puga Valley (Ladakh).</b><br>ବ୍ୟାଖ୍ୟା: ମଣିକରଣ ଓ ପୁଗା ଉପତ୍ୟକା ଭୂ-ତାପୀୟ ଶକ୍ତି (Geothermal energy) ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / Railway PYQ) Which tidal energy regions exist in India?</div><div class="qa-a"><b>Answer: Gulf of Kachchh, Gulf of Khambhat (Gujarat), and Sundarbans (West Bengal).</b><br>ବ୍ୟାଖ୍ୟା: ଜୁଆର-ଭଟ୍ଟାରୁ ବିଦ୍ୟୁତ୍ ଉତ୍ପାଦନ (Tidal energy) ପାଇଁ ଏହି ଅଞ୍ଚଳଗୁଡ଼ିକ ଅନୁକୂଳ ଅଟନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / TGT PYQ) Which state in India has the largest wind farm cluster (Muppandal to Kanyakumari)?</div><div class="qa-a"><b>Answer: Tamil Nadu (ମୁପ୍ପାଣ୍ଡାଲ୍ ପବନ ଶକ୍ତି କେନ୍ଦ୍ର).</b><br>ବ୍ୟାଖ୍ୟା: ପବନ ଶକ୍ତି ଉତ୍ପାଦନରେ ତାମିଲନାଡୁ, ଗୁଜରାଟ, ମହାରାଷ୍ଟ୍ର ଓ କର୍ଣ୍ଣାଟକ ପ୍ରମୁଖ ରାଜ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (SSC / State Exam PYQ) Which cropping season in India starts with the onset of the monsoon (June–July) and is harvested in autumn (September–October)?</div><div class="qa-a"><b>Answer: Kharif Season (ଖରିଫ ଋତୁ — Rice, Maize, Cotton, Jute, Groundnut, Soybean).</b><br>ବ୍ୟାଖ୍ୟା: ମୌସୁମୀ ବର୍ଷା ଉପରେ ନିର୍ଭରଶୀଳ ଫସଲଗୁଡ଼ିକୁ ଖରିଫ ଫସଲ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / Railway PYQ) Which cropping season is sown in winter (October–December) and harvested in spring/summer (April–June)?</div><div class="qa-a"><b>Answer: Rabi Season (ରବି ଋତୁ — Wheat, Barley, Gram, Mustard, Peas).</b><br>ବ୍ୟାଖ୍ୟା: ଶୀତଦିନେ ବୁଣାଯାଇ ଗ୍ରୀଷ୍ମ ପୂର୍ବରୁ ଅମଳ ହେଉଥିବା ଫସଲକୁ ରବି ଫସଲ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (DSSSB / TGT PYQ) What is the short cropping season between Rabi and Kharif (March–June) called, and what crops are grown in it?</div><div class="qa-a"><b>Answer: Zaid Season (ଜାୟଦ୍ ଋତୁ — Watermelon, Muskmelon, Cucumber, Vegetables, Fodder crops).</b><br>ବ୍ୟାଖ୍ୟା: ରବି ଓ ଖରିଫ ମଧ୍ୟବର୍ତ୍ତୀ ଗ୍ରୀଷ୍ମ ସମୟକୁ ଜାୟଦ୍ ଋତୁ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / TGT PYQ) How many frost-free days and bright sunshine are required for the growth of Cotton?</div><div class="qa-a"><b>Answer: About 210 frost-free days and bright sunshine.</b><br>ବ୍ୟାଖ୍ୟା: କପା ଫସଲ ପାଇଁ ୨୧୦ଟି ତୁଷାରମୁକ୍ତ ଦିନ, ଉଚ୍ଚ ତାପମାତ୍ରା ଓ କମ୍ ବର୍ଷା ଆବଶ୍ୟକ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (SSC / Railway PYQ) Which fibre crop is known as 'Golden Fibre' and requires high temperature during growth?</div><div class="qa-a"><b>Answer: Jute (ଝୋଟ — West Bengal is the top producer).</b><br>ବ୍ୟାଖ୍ୟା: ଝୋଟରୁ ଅଖା, ଦଉଡ଼ି ଓ ବ୍ୟାଗ୍ ତିଆରି ହୁଏ; ଏହାକୁ Golden Fibre କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / State Exam PYQ) Which state is the largest producer of Tea and which is the largest producer of Coffee in India?</div><div class="qa-a"><b>Answer: Tea — Assam; Coffee — Karnataka.</b><br>ବ୍ୟାଖ୍ୟା: ଚା ଉତ୍ପାଦନରେ ଆସାମ ଏବଂ କଫି ଉତ୍ପାଦନରେ କର୍ଣ୍ଣାଟକ ପ୍ରଥମ ସ୍ଥାନରେ ଅଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (SSC / TGT PYQ) What are 'Slash and Burn' agriculture called in North-East India and in Odisha?</div><div class="qa-a"><b>Answer: 'Jhumming' in North-East India (Assam, Meghalaya, Mizoram, Nagaland) and 'Podu' or 'Bringa' in Odisha.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନାନ୍ତରିତ ଚାଷ (Shifting cultivation) କୁ ଉତ୍ତର-ପୂର୍ବରେ ଝୁମିଂ ଏବଂ ଓଡ଼ିଶାରେ ପୋଡୁ ବା ବ୍ରିଙ୍ଗା କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / Railway PYQ) What is 'Slash and Burn' agriculture called in Mexico and Brazil?</div><div class="qa-a"><b>Answer: 'Milpa' in Mexico and 'Roca' in Brazil.</b><br>ବ୍ୟାଖ୍ୟା: ବିଶ୍ୱର ଭିନ୍ନ ଭିନ୍ନ ଦେଶରେ ସ୍ଥାନାନ୍ତରିତ କୃଷିକୁ ଭିନ୍ନ ଭିନ୍ନ ନାମରେ ଡକାଯାଏ (ଯଥା: Milpa, Roca, Ladang)।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (DSSSB / TGT PYQ) What is 'Joint Forest Management' (JFM) and in which state was its first formal resolution passed (1988)?</div><div class="qa-a"><b>Answer: Community-government partnership to protect and manage degraded forests; first passed in Odisha (1988 resolution).</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନୀୟ ଗ୍ରାମ ବନ ସୁରକ୍ଷା ସମିତି ଓ ବନ ବିଭାଗର ମିଳିତ ଉଦ୍ୟମରେ ଜଙ୍ଗଲ ସୁରକ୍ଷା ବ୍ୟବସ୍ଥାକୁ JFM କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / Railway PYQ) What is 'Resource Planning' and why is it essential in a diverse country like India?</div><div class="qa-a"><b>Answer: Judicious and planned use of resources; essential because resources are unevenly distributed across regions in India.</b><br>ବ୍ୟାଖ୍ୟା: ଝାଡ଼ଖଣ୍ଡ ଓ ଓଡ଼ିଶାରେ ଖଣିଜ ପ୍ରଚୁର ଥିଲେ ମଧ୍ୟ ଭିତ୍ତିଭୂମି ଅଭାବ ଅଛି, ଏବଂ ଅରୁଣାଚଳ ପ୍ରଦେଶରେ ଜଳ ପ୍ରଚୁର ଥିଲେ ମଧ୍ୟ ବିକାଶ ଅଭାବ ଅଛି — ତେଣୁ Resource Planning ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (SSC / TGT PYQ) What did Mahatma Gandhi say about resources and greed?</div><div class="qa-a"><b>Answer: "There is enough for everybody's need and not for anybody's greed."</b><br>ବ୍ୟାଖ୍ୟା: ଗାନ୍ଧିଜୀଙ୍କ ମତରେ ପ୍ରକୃତିରେ ସମସ୍ତଙ୍କ ଆବଶ୍ୟକତା ପାଇଁ ପର୍ଯ୍ୟାପ୍ତ ସମ୍ବଳ ଅଛି, କିନ୍ତୁ କାହାର ଲୋଭ ପାଇଁ ନୁହେଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / State Exam PYQ) Which summit in 1992 adopted 'Agenda 21' for sustainable development?</div><div class="qa-a"><b>Answer: United Nations Conference on Environment and Development (UNCED / Earth Summit) at Rio de Janeiro, Brazil (1992).</b><br>ବ୍ୟାଖ୍ୟା: ୧୯୯୨ ରିଓ ପୃଥିବୀ ସମ୍ମିଳନୀରେ ଏକବିଂଶ ଶତାବ୍ଦୀର ସ୍ଥାୟୀ ବିକାଶ ପାଇଁ 'Agenda 21' ଗ୍ରହଣ କରାଯାଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (SSC / Railway PYQ) Which type of resource is a 'Flow Resource' that is continuously available if not overexploited?</div><div class="qa-a"><b>Answer: Renewable / Flow Resource (such as running water, wind, solar energy).</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରବାହିତ ଜଳ ଓ ପବନ ଭଳି ସମ୍ବଳ ନିରନ୍ତର ପ୍ରବାହିତ ହୁଏ, ତେଣୁ ଏଗୁଡ଼ିକୁ Flow resources କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (DSSSB / TGT PYQ) What is 'Stock' in resource classification?</div><div class="qa-a"><b>Answer: Materials in the environment that have the potential to satisfy human needs, but human beings do not have the appropriate technology to access them.</b><br>ବ୍ୟାଖ୍ୟା: ଉପଯୁକ୍ତ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ଅଭାବରୁ ବ୍ୟବହାର ହୋଇପାରୁନଥିବା ସମ୍ବଳକୁ Stock କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (SSC / Railway PYQ) What is 'Reserve' in resource classification?</div><div class="qa-a"><b>Answer: The subset of 'Stock' which can be put into use with existing technical 'know-how', but their use has been postponed for future needs.</b><br>ବ୍ୟାଖ୍ୟା: ଭବିଷ୍ୟତ ପାଇଁ ସଞ୍ଚି ରଖାଯାଇଥିବା ବ୍ୟବହାରଯୋଗ୍ୟ ସମ୍ବଳକୁ Reserves କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (SSC / TGT PYQ) Which state in India is the leading producer of Pulses (ଡାଲି) and Oilseeds (ତୈଳବୀଜ)?</div><div class="qa-a"><b>Answer: Madhya Pradesh / Rajasthan (leading in pulses and oilseeds/rapeseed-mustard/soybean).</b><br>ବ୍ୟାଖ୍ୟା: ମଧ୍ୟପ୍ରଦେଶ ଓ ରାଜସ୍ଥାନ ଡାଲି ଏବଂ ତୈଳବୀଜ ଉତ୍ପାଦନରେ ପ୍ରମୁଖ ରାଜ୍ୟ ଅଟନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (SSC / Railway PYQ) Which state is the largest producer of Sugarcane and Wheat in India?</div><div class="qa-a"><b>Answer: Uttar Pradesh.</b><br>ବ୍ୟାଖ୍ୟା: ଆଖୁ ଓ ଗହମ ଉତ୍ପାଦନରେ ଉତ୍ତର ପ୍ରଦେଶ ଭାରତରେ ପ୍ରଥମ ସ୍ଥାନରେ ଅଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / State Exam PYQ) Which wildlife sanctuary/national park in Odisha is famous for Wild Elephants and Tigers?</div><div class="qa-a"><b>Answer: Simlipal National Park / Tiger Reserve (Mayurbhanj, Odisha).</b><br>ବ୍ୟାଖ୍ୟା: ଶିମିଳିପାଳ ଜାତୀୟ ଉଦ୍ୟାନ ହାତୀ, ବାଘ ଓ ଜୈବ ବିବିଧତା ପାଇଁ ପ୍ରସିଦ୍ଧ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (TGT / SSC PYQ) Why is conservation of resources essential for sustainable development?</div><div class="qa-a"><b>Answer: To prevent resource depletion, environmental degradation, and ensure availability for future generations.</b><br>ବ୍ୟାଖ୍ୟା: ସମ୍ବଳର ଅତ୍ୟଧିକ ବ୍ୟବହାର ରୋକି ଭବିଷ୍ୟତ ପିଢ଼ି ପାଇଁ ସମ୍ବଳ ସୁରକ୍ଷିତ ରଖିବା ସ୍ଥାୟୀ ବିକାଶ ପାଇଁ ଅପରିହାର୍ଯ୍ୟ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
