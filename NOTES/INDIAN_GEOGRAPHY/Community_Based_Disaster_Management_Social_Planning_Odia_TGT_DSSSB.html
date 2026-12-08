@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ଗୋଷ୍ଠୀଭିତ୍ତିକ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଏବଂ ସାମାଜିକ ଯୋଜନା (Community-Based Disaster Management &amp; Social Planning) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Disaster Management): ଗୋଷ୍ଠୀଭିତ୍ତିକ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଓ ସାମାଜିକ ଯୋଜନା</h1>
+    <p>Community-Based Disaster Management (CBDM) &amp; Social Planning for Disasters | NCERT Class 9 &amp; 10 + 55 PYQ One-Liners</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ଦଳ / ଯୋଜନା (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: COMMUNITY-BASED DISASTER MANAGEMENT (CBDM) -->
+  <h2>୧. ଗୋଷ୍ଠୀଭିତ୍ତିକ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Community-Based Disaster Management - CBDM)</h2>
+
+  <p><b>CBDM କ'ଣ?</b> ବିପର୍ଯ୍ୟୟ ଆଶଙ୍କା ଆକଳନ (Risk assessment), ପ୍ରଶମନ (Mitigation), ପ୍ରସ୍ତୁତି (Preparedness), ପ୍ରତିକ୍ରିୟା (Response) ଏବଂ ପୁନରୁଦ୍ଧାର (Recovery) ପ୍ରକ୍ରିୟାରେ <mark class="vvimp">ସ୍ଥାନୀୟ ଗୋଷ୍ଠୀ ବା ଜନସାଧାରଣଙ୍କୁ କେନ୍ଦ୍ରବିନ୍ଦୁ ଭାବେ ସାମିଲ କରି ସଶକ୍ତ କରିବା (Active participation &amp; empowerment of local communities)</mark> ପଦ୍ଧତିକୁ <b>CBDM</b> କୁହାଯାଏ। <span class="badge">MOST ASKED</span></p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ସ୍ଥାନୀୟ ଗୋଷ୍ଠୀ କାହିଁକି 'ପ୍ରଥମ ପ୍ରତିକ୍ରିୟାକାରୀ' (First Responders)?</div>
+    <p>ଯେତେବେଳେ ବନ୍ୟା, ଭୂକମ୍ପ ବା ବାତ୍ୟା ଆସେ, ସରକାରୀ ଉଦ୍ଧାରକାରୀ ଦଳ (NDRF, SDRF, ସେନା, ପୋଲିସ) ପହଞ୍ଚିବା ପାଇଁ କିଛି ଘଣ୍ଟା ଲାଗିପାରେ। କିନ୍ତୁ <mark class="vvimp">ସ୍ଥାନୀୟ ପଡ଼ୋଶୀ, ଗ୍ରାମବାସୀ ଓ ଯୁବକମାନେ ବିପର୍ଯ୍ୟୟର ପ୍ରଥମ ମିନିଟ୍‌ରୁ ହିଁ (Golden Hours)</mark> ପୋତି ହୋଇଥିବା ବା ବୁଡ଼ି ଯାଉଥିବା ଲୋକଙ୍କୁ ଉଦ୍ଧାର କରନ୍ତି।</p>
+    <ul>
+      <li><b>ସ୍ଥାନୀୟ ଜ୍ଞାନ (Local Knowledge):</b> ସ୍ଥାନୀୟ ଲୋକମାନେ ନିଜ ଅଞ୍ଚଳର ଭୂ-ପ୍ରକୃତି, ନିରାପଦ ଉଚ୍ଚ ସ୍ଥାନ, ଜଳ ଉତ୍ସ ଏବଂ ଗାଁର ଦୁର୍ବଳ ଲୋକ (ବୃଦ୍ଧ, ଗର୍ଭବତୀ, ଦିବ୍ୟାଙ୍ଗ) ଙ୍କ ବିଷୟରେ ସଠିକ୍ ଜାଣନ୍ତି।</li>
+      <li><b>Top-Down ବନାମ Bottom-Up ଆଭିମୁଖ୍ୟ:</b> କେବଳ ସରକାରଙ୍କ ଉପରେ ନିର୍ଭର ନକରି (Top-down), ତଳ ସ୍ତରରୁ ଗୋଷ୍ଠୀ ନିଜେ ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା (<mark class="vvimp">Bottom-up approach</mark>) ହିଁ CBDM ର ମୂଳମନ୍ତ୍ର।</li>
+    </ul>
+  </div>
+
+  <h3>ଗ୍ରାମ/ୱାର୍ଡ ସ୍ତରୀୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା ଓ କାର୍ଯ୍ୟକାରୀ ଦଳ (VDMP &amp; Task Forces - NCERT)</h3>
+  <p>ପ୍ରତ୍ୟେକ ଗ୍ରାମ ପଞ୍ଚାୟତ ବା ୱାର୍ଡରେ <mark class="vvimp">ଗ୍ରାମ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା କମିଟି (Village Disaster Management Committee - VDMC)</mark> ଗଠନ କରାଯାଇ <mark class="imp">ଗ୍ରାମ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା (VDMP)</mark> ପ୍ରସ୍ତୁତ ହୁଏ ଏବଂ ନିମ୍ନଲିଖିତ ସ୍ୱେଚ୍ଛାସେବୀ ଦଳ (Task Forces) ଗଠିତ ହୁଏ:</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 30%;">କାର୍ଯ୍ୟକାରୀ ଦଳ (Task Force)</th>
+          <th style="width: 70%;">ମୁଖ୍ୟ ଦାୟିତ୍ୱ ଓ କାର୍ଯ୍ୟ (Roles &amp; Responsibilities)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ପୂର୍ବ ସତର୍କତା ଓ ଯୋଗାଯୋଗ ଦଳ (Early Warning &amp; Communication)</b></td>
+          <td>IMD/ପ୍ରଶାସନରୁ ବାତ୍ୟା ବା ବନ୍ୟା ସତର୍କତା ସୂଚନା ସଂଗ୍ରହ କରି ଡାକବାଜି ଯନ୍ତ୍ର, ସାଇରନ୍, ମୋବାଇଲ୍ ଓ ପାରମ୍ପରିକ ମାଧ୍ୟମରେ ଗାଁର ପ୍ରତି ଘରେ ପହଞ୍ଚାଇବା ଏବଂ ଗୁଜବ ରୋକିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ସ୍ଥାନାନ୍ତରଣ ଦଳ (Evacuation Team)</b></td>
+          <td>ବିପଦପୂର୍ଣ୍ଣ କଚ୍ଚା ଘର ଓ ତଳିଆ ଅଞ୍ଚଳରୁ ଲୋକଙ୍କୁ (ବିଶେଷକରି <mark class="vvimp">ଶିଶୁ, ବୃଦ୍ଧ, ଗର୍ଭବତୀ ମହିଳା ଓ ଦିବ୍ୟାଙ୍ଗ</mark>) ନିରାପଦ ବାତ୍ୟା/ବନ୍ୟା ଆଶ୍ରୟସ୍ଥଳୀକୁ ସ୍ଥାନାନ୍ତର କରିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ସନ୍ଧାନ ଓ ଉଦ୍ଧାର ଦଳ (Search &amp; Rescue Team)</b></td>
+          <td>ଭଗ୍ନାବଶେଷ ତଳେ ଫସି ରହିଥିବା ବା ବନ୍ୟା ଜଳରେ ବୁଡ଼ି ଯାଉଥିବା ଲୋକଙ୍କୁ ସ୍ଥାନୀୟ ଉପକରଣ (ଦଉଡ଼ି, ବାଉଁଶ, ଭେଳା, ଟର୍ଚ୍ଚ) ସାହାଯ୍ୟରେ ଉଦ୍ଧାର କରିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ପ୍ରାଥମିକ ଚିକିତ୍ସା ଦଳ (First-Aid &amp; Medical Team)</b></td>
+          <td>ଆହତ ବ୍ୟକ୍ତିଙ୍କୁ ତୁରନ୍ତ ପ୍ରାଥମିକ ଚିକିତ୍ସା (DRABC, ବ୍ୟାଣ୍ଡେଜ୍, ORS) ଦେବା ଏବଂ ଗୁରୁତର ଆହତଙ୍କୁ ନିକଟସ୍ଥ ହସ୍ପିଟାଲକୁ ପଠାଇବା।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ଆଶ୍ରୟସ୍ଥଳୀ ଓ ରିଲିଫ୍ ପରିଚାଳନା ଦଳ (Shelter &amp; Relief)</b></td>
+          <td>ଆଶ୍ରୟସ୍ଥଳୀରେ ଖାଦ୍ୟ, ସ୍ୱଚ୍ଛ ପାନୀୟ ଜଳ, ଶୌଚାଳୟ, ଆଲୋକ ଏବଂ ଶାନ୍ତି-ଶୃଙ୍ଖଳା ବଜାୟ ରଖିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୬. ପରିମଳ ଓ ଶବ ସତ୍କାର ଦଳ (Sanitation &amp; Carcass Disposal)</b></td>
+          <td>ବିପର୍ଯ୍ୟୟ ପରେ ମହାମାରୀ (ହଇଜା, ଡାଇରିଆ) ରୋକିବା ପାଇଁ ବ୍ଲିଚିଂ ପାଉଡର୍ ସିଞ୍ଚନ, ପରିମଳ ରକ୍ଷା ଏବଂ ମୃତ ପଶୁପକ୍ଷୀଙ୍କ ନିରାପଦ ସତ୍କାର କରିବା।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 2: SOCIAL PLANNING FOR DISASTERS -->
+  <h2>୨. ବିପର୍ଯ୍ୟୟ ପାଇଁ ସାମାଜିକ ଯୋଜନା (Social Planning for Disasters)</h2>
+
+  <p><b>ସାମାଜିକ ଯୋଜନା (Social Planning) କ'ଣ?</b> ବିପର୍ଯ୍ୟୟ କେବଳ ଭୌତିକ କ୍ଷତି କରେ ନାହିଁ, ଏହା ସମାଜର ସବୁଠାରୁ ଦୁର୍ବଳ ବର୍ଗ ଉପରେ ଗଭୀର ପ୍ରଭାବ ପକାଏ। ତେଣୁ ବିପର୍ଯ୍ୟୟ ଯୋଜନାରେ <mark class="vvimp">ସାମାଜିକ ନ୍ୟାୟ, ଅନ୍ତର୍ଭୁକ୍ତିକରଣ (Inclusion), ମନୋ-ସାମାଜିକ ସହାୟତା ଏବଂ ଜୀବିକା ପୁନରୁଦ୍ଧାର</mark> କୁ ସାମିଲ କରିବାକୁ <b>ସାମାଜିକ ଯୋଜନା (Social Planning for Disasters)</b> କୁହାଯାଏ।</p>
+
+  <ol>
+    <li><b>ସାମାଜିକ ସମ୍ବେଦନଶୀଳତା ଆକଳନ (Social Vulnerability Assessment):</b> ଦାରିଦ୍ର୍ୟ, ଜାତି, ଲିଙ୍ଗ, ବୟସ ଓ ଶାରୀରିକ ଅକ୍ଷମତା ଯୋଗୁଁ କେଉଁ ବର୍ଗ ଅଧିକ ବିପଦରେ ଅଛନ୍ତି ତାହା ଚିହ୍ନଟ କରିବା। <mark class="vvimp">ମହିଳା, ଶିଶୁ, ବୃଦ୍ଧ, ଦିବ୍ୟାଙ୍ଗ (PwDs) ଏବଂ ଭୂମିହୀନ ଶ୍ରମିକ</mark> ସର୍ବାଧିକ ସମ୍ବେଦନଶୀଳ ବର୍ଗ ଅଟନ୍ତି।</li>
+    <li><b>ଲିଙ୍ଗ-ସମ୍ବେଦନଶୀଳ ଯୋଜନା (Gender-Sensitive Planning):</b> ଆଶ୍ରୟସ୍ଥଳୀରେ ମହିଳା ଓ କିଶୋରୀଙ୍କ ପାଇଁ ପୃଥକ୍ ଶୌଚାଳୟ, ସୁରକ୍ଷା, ଆଲୋକ, ମାସିକ ଋତୁସ୍ରାବ ସ୍ୱଚ୍ଛତା ସାମଗ୍ରୀ ଏବଂ ଗର୍ଭବତୀ ଓ ପ୍ରସୂତି ମହିଳାଙ୍କ ପାଇଁ ସ୍ୱତନ୍ତ୍ର ଚିକିତ୍ସା ଓ ପୁଷ୍ଟିକର ଖାଦ୍ୟ ବ୍ୟବସ୍ଥା କରିବା।</li>
+    <li><b>ଦିବ୍ୟାଙ୍ଗ-ଅନୁକୂଳ ଭିତ୍ତିଭୂମି (Disability-Inclusive DRR):</b> ବାତ୍ୟା ଆଶ୍ରୟସ୍ଥଳୀ, ସ୍କୁଲ ଓ ହସ୍ପିଟାଲରେ <mark class="imp">ରାମ୍ପ (Ramps), ହ୍ୱିଲ୍-ଚେୟାର୍ ପଥ</mark> ଏବଂ ଦୃଷ୍ଟିହୀନ/ଶ୍ରବଣହୀନଙ୍କ ପାଇଁ ସ୍ୱତନ୍ତ୍ର ସତର୍କତା ବ୍ୟବସ୍ଥା ରଖିବା।</li>
+    <li><b>ମନୋ-ସାମାଜିକ ସହାୟତା ଓ ପରାମର୍ଶ (Psychosocial Support &amp; Trauma Counselling):</b> ବିପର୍ଯ୍ୟୟରେ ପ୍ରିୟଜନ ଓ ଘର ହରାଇଥିବା ଲୋକଙ୍କ ମାନସିକ ଆଘାତ (PTSD / Trauma) ଦୂର କରିବା ପାଇଁ ଶିକ୍ଷକ, ଆଶା/ଅଙ୍ଗନୱାଡ଼ି କର୍ମୀ ଓ ପରାମର୍ଶଦାତାଙ୍କ ଦ୍ୱାରା ମାନସିକ ସହାୟତା ପ୍ରଦାନ କରିବା।</li>
+    <li><b>ଶିକ୍ଷା ଓ ଶିଶୁ ସୁରକ୍ଷା (Child Protection &amp; Continuity of Education):</b> ବିପର୍ଯ୍ୟୟ ସମୟରେ ଶିଶୁ ଶ୍ରମ, ଶିଶୁ ଚାଲାଣ (Trafficking) ଓ ବାଲ୍ୟବିବାହ ରୋକିବା ଏବଂ ଅସ୍ଥାୟୀ ଶିକ୍ଷା କେନ୍ଦ୍ର ମାଧ୍ୟମରେ ପିଲାଙ୍କ ପାଠପଢ଼ା ଜାରି ରଖିବା।</li>
+    <li><b>ସାମାଜିକ ପୁଞ୍ଜି ଓ ସ୍ଥାନୀୟ ଅନୁଷ୍ଠାନର ଭୂମିକା (Role of Social Capital &amp; Local Institutions):</b> <mark class="vvimp">ପଞ୍ଚାୟତିରାଜ ଅନୁଷ୍ଠାନ (PRIs), ମହିଳା ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀ (SHGs), ଯୁବ କ୍ଲବ୍ (NYKS, NSS, NCC, Red Cross) ଏବଂ NGO</mark> ମାନଙ୍କୁ ଯୋଜନା ଓ ରିଲିଫ୍ ବଣ୍ଟନରେ ସାମିଲ କରିବା।</li>
+  </ol>
+
+  <!-- SECTION 3: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୩. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (SSC / TGT PYQ) What does 'CBDM' stand for in disaster management?</div><div class="qa-a"><b>Answer: Community-Based Disaster Management.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନୀୟ ଗୋଷ୍ଠୀ ଓ ଜନସାଧାରଣଙ୍କୁ ସକ୍ରିୟ ଭାବେ ସାମିଲ କରି ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା କରିବାକୁ CBDM କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (DSSSB / TGT PYQ) Who are considered the 'First Responders' in any disaster situation?</div><div class="qa-a"><b>Answer: The local community / neighbours / villagers living in the affected area.</b><br>ବ୍ୟାଖ୍ୟା: ବାହାରୁ ସରକାରୀ ଉଦ୍ଧାରକାରୀ ଦଳ ପହଞ୍ଚିବା ପୂର୍ବରୁ ସ୍ଥାନୀୟ ଲୋକମାନେ ହିଁ ପ୍ରଥମେ ଉଦ୍ଧାର ଓ ସହାୟତା ଆରମ୍ଭ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (SSC / Railway PYQ) Which planning approach is followed in Community-Based Disaster Management — 'Top-Down' or 'Bottom-Up'?</div><div class="qa-a"><b>Answer: Bottom-Up Approach (ତଳ ସ୍ତରରୁ ଉପରକୁ ଯୋଜନା).</b><br>ବ୍ୟାଖ୍ୟା: ଏଥିରେ ଗାଁ ଓ ୱାର୍ଡ ସ୍ତରର ଲୋକମାନେ ନିଜର ଆବଶ୍ୟକତା ଓ ବିପଦ ଅନୁଯାୟୀ ଯୋଜନା ପ୍ରସ୍ତୁତ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (OAVS / State Exam PYQ) What is 'VDMP' in rural disaster preparedness?</div><div class="qa-a"><b>Answer: Village Disaster Management Plan (prepared by the Village Disaster Management Committee — VDMC).</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରତ୍ୟେକ ଗ୍ରାମ ପାଇଁ ବିପଦ ମାନଚିତ୍ର, ନିରାପଦ ଆଶ୍ରୟସ୍ଥଳ ଓ କାର୍ଯ୍ୟକାରୀ ଦଳ ତାଲିକା ଥିବା ଯୋଜନା ହେଉଛି VDMP।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (SSC / TGT PYQ) What is the primary role of the 'Early Warning and Communication Task Force' at the village level?</div><div class="qa-a"><b>Answer: Disseminating official disaster warnings quickly to every household and preventing panic or rumours.</b><br>ବ୍ୟାଖ୍ୟା: ଡାକବାଜି ଯନ୍ତ୍ର, ସାଇରନ୍ ଓ ସ୍ଥାନୀୟ ମାଧ୍ୟମରେ ସଠିକ୍ ସତର୍କତା ସୂଚନା ପହଞ୍ଚାଇବା ଏହାର ମୁଖ୍ୟ କାର୍ଯ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (SSC / Railway PYQ) Which groups of people are given top priority by the 'Evacuation Team' during a cyclone or flood?</div><div class="qa-a"><b>Answer: Vulnerable groups — children, elderly persons, pregnant/lactating women, and Persons with Disabilities (PwDs).</b><br>ବ୍ୟାଖ୍ୟା: ଏମାନେ ଶୀଘ୍ର ନିଜେ ସୁରକ୍ଷିତ ସ୍ଥାନକୁ ଯାଇପାରନ୍ତି ନାହିଁ, ତେଣୁ ପ୍ରଥମେ ଏମାନଙ୍କୁ ସ୍ଥାନାନ୍ତର କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / DSSSB PYQ) What is 'Social Vulnerability' in disaster planning?</div><div class="qa-a"><b>Answer: The heightened susceptibility of certain social groups to disaster impacts due to poverty, gender inequality, age, disability, or social marginalization.</b><br>ବ୍ୟାଖ୍ୟା: ସାମାଜିକ ଓ ଆର୍ଥିକ ଦୁର୍ବଳ ବର୍ଗ ବିପର୍ଯ୍ୟୟ ଦ୍ୱାରା ସର୍ବାଧିକ ପ୍ରଭାବିତ ହୁଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (SSC / TGT PYQ) What is 'Social Planning for Disasters'?</div><div class="qa-a"><b>Answer: Integrating social equity, inclusion of vulnerable groups, psychosocial support, health, education, and livelihood protection into disaster management plans.</b><br>ବ୍ୟାଖ୍ୟା: କେବଳ ଭିତ୍ତିଭୂମି ନୁହେଁ ବରଂ ମଣିଷର ସାମାଜିକ ଓ ମାନସିକ ଆବଶ୍ୟକତା ପୂରଣ କରିବା ଏହାର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / Railway PYQ) What is 'Psychosocial Support' in post-disaster recovery?</div><div class="qa-a"><b>Answer: Emotional, psychological, and social care provided to disaster survivors to help them overcome trauma, grief, and stress (PTSD).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପରେ ମାନସିକ ଆଘାତରୁ ମୁକ୍ତି ପାଇଁ ପରାମର୍ଶ ଓ ସାମାଜିକ ସହାୟତା ଅତ୍ୟନ୍ତ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (OAVS TGT PYQ) What is the full form of 'NSS' and what is its symbol?</div><div class="qa-a"><b>Answer: National Service Scheme (launched in 1969); its symbol is the Rath Wheel (Konark Sun Temple wheel).</b><br>ବ୍ୟାଖ୍ୟା: NSS ସ୍ୱେଚ୍ଛାସେବୀମାନେ ବିପର୍ଯ୍ୟୟ ସଚେତନତା ଓ ରିଲିଫ୍ କାର୍ଯ୍ୟରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଭୂମିକା ନିଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / State Exam PYQ) Which local self-government institutions play a key role in grassroot disaster management in rural and urban areas?</div><div class="qa-a"><b>Answer: Panchayati Raj Institutions (PRIs — Gram Panchayats) in rural areas and Urban Local Bodies (ULBs — Municipalities) in cities.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନୀୟ ସରକାର ଲୋକଙ୍କ ସବୁଠାରୁ ନିକଟତର ହୋଇଥିବାରୁ ରିଲିଫ୍ ଓ ପୁନରୁଦ୍ଧାରରେ ମୁଖ୍ୟ ଭୂମିକା ନିଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (DSSSB / TGT PYQ) How do Women's Self-Help Groups (SHGs) contribute to Community-Based Disaster Management?</div><div class="qa-a"><b>Answer: Through micro-savings/credit for livelihood recovery, managing community kitchens, spreading awareness, and supporting vulnerable women and children.</b><br>ବ୍ୟାଖ୍ୟା: ମହିଳା ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀ ସାମାଜିକ ପୁଞ୍ଜି (Social Capital) ର ଏକ ଶକ୍ତିଶାଳୀ ମାଧ୍ୟମ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / TGT PYQ) What is 'Participatory Rural Appraisal' (PRA) in CBDM?</div><div class="qa-a"><b>Answer: A set of participatory tools (like social mapping, resource mapping, seasonal calendars) enabling villagers to analyze their own hazards and capacities.</b><br>ବ୍ୟାଖ୍ୟା: PRA ମାଧ୍ୟମରେ ଗ୍ରାମବାସୀ ନିଜେ ନିଜ ଗାଁର ବିପଦ ଓ ସମ୍ବଳ ମାନଚିତ୍ର ଅଙ୍କନ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / Railway PYQ) What is a 'Social Map' and 'Resource Map' in village disaster planning?</div><div class="qa-a"><b>Answer: Social Map shows houses, vulnerable families, and community buildings; Resource Map shows safe shelters, boats, wells, health centres, and rescue tools.</b><br>ବ୍ୟାଖ୍ୟା: ଏହି ଦୁଇଟି ମାନଚିତ୍ର ଜରୁରୀକାଳୀନ ଉଦ୍ଧାର ଓ ରିଲିଫ୍ ବଣ୍ଟନକୁ ସହଜ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (SSC / State Exam PYQ) Why is 'Gender-Sensitive' planning essential in relief camps and cyclone shelters?</div><div class="qa-a"><b>Answer: To ensure privacy, separate toilets, safety/lighting, maternal healthcare, and menstrual hygiene facilities for women and adolescent girls.</b><br>ବ୍ୟାଖ୍ୟା: ଆଶ୍ରୟସ୍ଥଳୀରେ ମହିଳାଙ୍କ ସୁରକ୍ଷା ଓ ସମ୍ମାନ ରକ୍ଷା କରିବା ସାମାଜିକ ଯୋଜନାର ଅବିଚ୍ଛେଦ୍ୟ ଅଙ୍ଗ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (DSSSB / TGT PYQ) What makes a cyclone shelter or school 'Disability-Inclusive'?</div><div class="qa-a"><b>Answer: Presence of ramps, accessible toilets, tactile paths, and visual/audio warning systems for Persons with Disabilities (PwDs).</b><br>ବ୍ୟାଖ୍ୟା: Sendai Framework ମଧ୍ୟ ସବୁ ବର୍ଗଙ୍କ ଅନ୍ତର୍ଭୁକ୍ତିକରଣ (Inclusive DRR) ଉପରେ ଗୁରୁତ୍ୱ ଦିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / TGT PYQ) What is 'Social Capital' in disaster resilience?</div><div class="qa-a"><b>Answer: The networks of trust, mutual help, norms, and community organizations (SHGs, youth clubs, cooperatives) that enable collective action during crises.</b><br>ବ୍ୟାଖ୍ୟା: ଯେଉଁ ସମାଜରେ ଏକତା ଓ ପାରସ୍ପରିକ ବିଶ୍ୱାସ ଅଧିକ, ସେମାନେ ବିପର୍ଯ୍ୟୟରୁ ଶୀଘ୍ର ମୁକୁଳିପାରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / Railway PYQ) Which scheme launched by NDMA trains community volunteers in basic disaster response, rescue, and first aid?</div><div class="qa-a"><b>Answer: Aapda Mitra Scheme (ଆପଦା ମିତ୍ର).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପ୍ରବଣ ଜିଲ୍ଲାଗୁଡ଼ିକରେ ସ୍ଥାନୀୟ ସ୍ୱେଚ୍ଛାସେବୀଙ୍କୁ ପ୍ରଶିକ୍ଷଣ ଦେଇ ପ୍ରସ୍ତୁତ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / State Exam PYQ) What is the primary task of the 'Sanitation and Carcass Disposal Task Force' after floods or cyclones?</div><div class="qa-a"><b>Answer: Disinfecting water sources, maintaining hygiene in relief camps, and safely burying dead animals to prevent epidemics.</b><br>ବ୍ୟାଖ୍ୟା: ବନ୍ୟା ପରେ ଜଳବାହିତ ସଂକ୍ରମଣ ରୋକିବା ପାଇଁ ଏହା ଅତ୍ୟନ୍ତ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (SSC / TGT PYQ) Why should relief distribution in disaster-affected communities be transparent and participatory?</div><div class="qa-a"><b>Answer: To prevent favouritism, corruption, and social conflict, ensuring aid reaches the neediest families fairly.</b><br>ବ୍ୟାଖ୍ୟା: ଗ୍ରାମ କମିଟି ଓ ସ୍ଥାନୀୟ ପ୍ରତିନିଧିଙ୍କ ଉପସ୍ଥିତିରେ ରିଲିଫ୍ ବଣ୍ଟନ କଲେ ସ୍ୱଚ୍ଛତା ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (SSC / Railway PYQ) Which social risks increase for children after a major disaster if social protection is weak?</div><div class="qa-a"><b>Answer: School dropout, child labour, child trafficking, malnutrition, and psychological trauma.</b><br>ବ୍ୟାଖ୍ୟା: ଶିଶୁ ସୁରକ୍ଷା କମିଟି ଓ ଅସ୍ଥାୟୀ ଶିକ୍ଷା କେନ୍ଦ୍ର ମାଧ୍ୟମରେ ପିଲାଙ୍କୁ ସୁରକ୍ଷା ଦିଆଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (DSSSB / TGT PYQ) What is 'Livelihood Restoration' in post-disaster social planning?</div><div class="qa-a"><b>Answer: Helping affected farmers, fishermen, artisans, and workers restart income-generating activities through seeds, boats/nets, tools, credit, and MGNREGA work.</b><br>ବ୍ୟାଖ୍ୟା: କେବଳ ଖାଦ୍ୟ ରିଲିଫ୍ ଯଥେଷ୍ଟ ନୁହେଁ; ଜୀବିକା ଫେରାଇ ଆଣିଲେ ଲୋକେ ଆତ୍ମନିର୍ଭରଶୀଳ ହୁଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / TGT PYQ) What is the role of 'ASHA' and 'Anganwadi' workers in community disaster management?</div><div class="qa-a"><b>Answer: Providing maternal/child healthcare, nutrition support, immunization, ORS distribution, and psychosocial care at the village level.</b><br>ବ୍ୟାଖ୍ୟା: ଆଶା ଓ ଅଙ୍ଗନୱାଡ଼ି କର୍ମୀ ଗ୍ରାମାଞ୍ଚଳର ସ୍ୱାସ୍ଥ୍ୟ ଓ ସାମାଜିକ ଯୋଜନାର ମେରୁଦଣ୍ଡ ଅଟନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (SSC / State Exam PYQ) What is 'Mock Drill' at the community level?</div><div class="qa-a"><b>Answer: Rehearsing emergency evacuation, warning communication, and rescue procedures with villagers before an actual disaster strikes.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା କାର୍ଯ୍ୟକାରୀ ଦଳର ଦକ୍ଷତା ପରୀକ୍ଷା କରେ ଓ ଲୋକଙ୍କ ମନରୁ ଭୟ ଦୂର କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / Railway PYQ) Which international humanitarian organization works closely with local communities worldwide during disasters and conflicts?</div><div class="qa-a"><b>Answer: Red Cross / Red Crescent Societies (Indian Red Cross Society in India).</b><br>ବ୍ୟାଖ୍ୟା: ରେଡ୍ କ୍ରସ୍ ପ୍ରାଥମିକ ଚିକିତ୍ସା, ରକ୍ତଦାନ, ରିଲିଫ୍ ଓ ସଚେତନତା କାର୍ଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / TGT PYQ) What is 'Capacity Building' of a community in disaster management?</div><div class="qa-a"><b>Answer: Enhancing the skills, knowledge, training, tools, and organizational strength of local people to manage disaster risks effectively.</b><br>ବ୍ୟାଖ୍ୟା: କ୍ଷମତା ବିକାଶ ଦ୍ୱାରା ସମ୍ପ୍ରଦାୟ ବାହ୍ୟ ସହାୟତା ଉପରେ ନିର୍ଭରଶୀଳତା କମାଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (DSSSB / TGT PYQ) Why is 'Community Ownership' crucial for the sustainability of disaster mitigation projects?</div><div class="qa-a"><b>Answer: When communities participate in planning and feel ownership, they maintain cyclone shelters, embankments, and warning systems long-term.</b><br>ବ୍ୟାଖ୍ୟା: ଲୋକଙ୍କ ମାଲିକାନା ଭାବନା ବିନା ସରକାରୀ ସମ୍ପତ୍ତିର ରକ୍ଷଣାବେକ୍ଷଣ କଷ୍ଟକର ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (SSC / State Exam PYQ) What is 'Seasonal Calendar' in Participatory Rural Appraisal (PRA)?</div><div class="qa-a"><b>Answer: A community-drawn chart mapping months of recurring hazards (floods, cyclones, droughts, epidemics) alongside agricultural and livelihood activities.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା କେଉଁ ମାସରେ କେଉଁ ବିପଦ ଆସେ ତାହା ଆଗୁଆ ଜଣାଇ ପ୍ରସ୍ତୁତିରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (SSC / Railway PYQ) What is 'Venn Diagram' (Chapati Diagram) used for in community disaster planning?</div><div class="qa-a"><b>Answer: Mapping local institutions (Panchayat, School, PHC, SHGs, NGOs) and their importance/linkages with the community during emergencies.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ସ୍ଥାନୀୟ ଅନୁଷ୍ଠାନଗୁଡ଼ିକ ମଧ୍ୟରେ ସମନ୍ୱୟ ସ୍ଥାପନ କରିବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / TGT PYQ) What is the role of 'NYKS' (Nehru Yuva Kendra Sangathan) in disaster management?</div><div class="qa-a"><b>Answer: Mobilizing rural youth clubs for disaster preparedness awareness, blood donation, evacuation, and relief distribution.</b><br>ବ୍ୟାଖ୍ୟା: ଗ୍ରାମୀଣ ଯୁବକମାନଙ୍କୁ ସଂଗଠିତ କରିବାରେ NYKS ପ୍ରମୁଖ ଭୂମିକା ନିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (SSC / State Exam PYQ) What is 'Disaster-Induced Displacement' and how should social planning address it?</div><div class="qa-a"><b>Answer: Forced movement of people from their homes due to disasters; addressed through dignified temporary shelters, land/housing rehabilitation, and social security.</b><br>ବ୍ୟାଖ୍ୟା: ବିସ୍ଥାପିତ ପରିବାରଙ୍କ ଥଇଥାନ ଓ ଜୀବିକା ସୁରକ୍ଷା ସାମାଜିକ ଯୋଜନାର ମୁଖ୍ୟ ଅଂଶ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (DSSSB / TGT PYQ) What is 'Information, Education and Communication' (IEC) in community disaster preparedness?</div><div class="qa-a"><b>Answer: Using posters, street plays (Nukkad Natak), folk songs, radio, TV, and social media in local languages to educate people on disaster safety.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନୀୟ ଭାଷାରେ ସଚେତନତା ସୃଷ୍ଟି କଲେ ସାଧାରଣ ଲୋକ ସହଜରେ ବୁଝିପାରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / TGT PYQ) How do local schools contribute to Community-Based Disaster Management?</div><div class="qa-a"><b>Answer: Schools serve as hubs for student safety training, mock drills, awareness rallies, and often act as temporary relief shelters during emergencies.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷକ ଓ ଛାତ୍ରଛାତ୍ରୀ ପରିବାର ଏବଂ ସମାଜକୁ ସଚେତନ କରିବାର ଶ୍ରେଷ୍ଠ ମାଧ୍ୟମ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (SSC / Railway PYQ) What is 'Community Contingency Fund' (Grain Bank / Emergency Fund)?</div><div class="qa-a"><b>Answer: A local fund or food-grain reserve created by villagers/SHGs to meet immediate emergency needs before government relief arrives.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ତୁରନ୍ତ ଖାଦ୍ୟ ଓ ଔଷଧ କିଣିବାରେ ଗ୍ରାମବାସୀଙ୍କୁ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / State Exam PYQ) What is 'Indigenous / Traditional Coping Mechanism' in disaster-prone communities?</div><div class="qa-a"><b>Answer: Time-tested local practices such as building houses on stilts in flood zones, storing dry food, or observing animal behaviour before storms.</b><br>ବ୍ୟାଖ୍ୟା: ପାରମ୍ପରିକ ଜ୍ଞାନ ଗୋଷ୍ଠୀର ସହନଶୀଳତା ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (DSSSB / TGT PYQ) Why is coordination between Government Agencies and NGOs/CBOs important in disaster management?</div><div class="qa-a"><b>Answer: To avoid duplication of relief efforts, ensure wider reach to remote/marginalized communities, and combine technical resources with grassroots trust.</b><br>ବ୍ୟାଖ୍ୟା: ସରକାରୀ ପ୍ରଶାସନ ଓ ସ୍ୱେଚ୍ଛାସେବୀ ସଂଗଠନର ସମନ୍ୱୟ ରିଲିଫ୍ କାର୍ଯ୍ୟକୁ ପ୍ରଭାବଶାଳୀ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (SSC / TGT PYQ) What is 'MGNREGA' role in drought mitigation and rural social planning?</div><div class="qa-a"><b>Answer: Provides guaranteed wage employment to rural households during lean/drought seasons while creating water conservation assets (ponds, check dams, canals).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଗ୍ରାମୀଣ ରୋଜଗାର ସୁରକ୍ଷା ସହିତ ମରୁଡ଼ି ପ୍ରଶମନ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / Railway PYQ) What is 'Public Distribution System' (PDS) role during disasters?</div><div class="qa-a"><b>Answer: Ensures food security by supplying subsidized food grains (rice, wheat) to affected and poor families during emergencies.</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ସମୟରେ ଖାଦ୍ୟାଭାବ ଓ କଳାବଜାରୀ ରୋକିବାରେ PDS ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (SSC / State Exam PYQ) What is 'PTSD' in the context of disaster survivors?</div><div class="qa-a"><b>Answer: Post-Traumatic Stress Disorder — a mental health condition triggered by experiencing or witnessing a terrifying disaster event.</b><br>ବ୍ୟାଖ୍ୟା: ନିୟମିତ ପରାମର୍ଶ ଓ ସାମାଜିକ ସହାୟତା ଦ୍ୱାରା ଏହାର ଚିକିତ୍ସା କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (DSSSB / TGT PYQ) Which principle of the Sendai Framework emphasizes the role of local communities and local authorities?</div><div class="qa-a"><b>Answer: Shared responsibility and empowering local authorities and communities through resources, incentives, and decision-making responsibilities.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ଥାନୀୟ ସ୍ତରରେ କ୍ଷମତା ଓ ସମ୍ବଳ ପ୍ରଦାନ ବିପର୍ଯ୍ୟୟ ଆଶଙ୍କା ହ୍ରାସ ପାଇଁ ଅପରିହାର୍ଯ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (SSC / TGT PYQ) What is 'Search and Rescue' training in CBDM?</div><div class="qa-a"><b>Answer: Training local volunteers to safely locate, extricate, and transport trapped or injured victims using improvised local equipment without endangering themselves.</b><br>ବ୍ୟାଖ୍ୟା: ସୁରକ୍ଷିତ ଉଦ୍ଧାର କୌଶଳ ଜାଣିଥିଲେ ଉଦ୍ଧାରକାରୀଙ୍କ ଜୀବନ ମଧ୍ୟ ସୁରକ୍ଷିତ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / Railway PYQ) What is the purpose of 'Disaster Shelter Management Committees' in coastal states like Odisha?</div><div class="qa-a"><b>Answer: Local community committees responsible for maintaining Multipurpose Cyclone Shelters (MCS) during normal times and managing evacuees during cyclones.</b><br>ବ୍ୟାଖ୍ୟା: ଓଡ଼ିଶାରେ ବାତ୍ୟା ଆଶ୍ରୟସ୍ଥଳୀ ପରିଚାଳନା କମିଟି CBDM ର ଏକ ସଫଳ ମଡେଲ୍ ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (SSC / State Exam PYQ) What is 'Social Audit' in post-disaster relief and reconstruction?</div><div class="qa-a"><b>Answer: Public verification of relief funds, beneficiary lists, and reconstruction works by the community to ensure accountability and prevent corruption.</b><br>ବ୍ୟାଖ୍ୟା: ଗ୍ରାମସଭା ମାଧ୍ୟମରେ ସାମାଜିକ ସମୀକ୍ଷା (Social Audit) କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (DSSSB / TGT PYQ) Why are landless agricultural labourers and daily-wage earners highly vulnerable to disasters?</div><div class="qa-a"><b>Answer: Because disasters destroy their immediate source of daily income and they lack savings or assets to fall back on.</b><br>ବ୍ୟାଖ୍ୟା: ତେଣୁ ସାମାଜିକ ସୁରକ୍ଷା ଯୋଜନା ଓ ତୁରନ୍ତ ରୋଜଗାର ସୃଷ୍ଟି ଏମାନଙ୍କ ପାଇଁ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (SSC / TGT PYQ) What is 'Community Health Worker' role in preventing post-flood epidemics?</div><div class="qa-a"><b>Answer: Promoting boiled/chlorinated water, distributing ORS and halogen tablets, and referring fever/diarrhoea cases early.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରାଥମିକ ସ୍ତରରେ ରୋଗ ଚିହ୍ନଟ ହେଲେ ମହାମାରୀ ରୋକାଯାଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / Railway PYQ) What does 'CBO' stand for in community-based disaster planning?</div><div class="qa-a"><b>Answer: Community-Based Organization (e.g., youth clubs, farmers' clubs, SHGs, resident welfare associations).</b><br>ବ୍ୟାଖ୍ୟା: CBO ଗୁଡ଼ିକ ସ୍ଥାନୀୟ ଲୋକଙ୍କୁ ଏକଜୁଟ କରିବାରେ ପ୍ରମୁଖ ଭୂମିକା ନିଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (SSC / State Exam PYQ) What is 'Transect Walk' in Participatory Rural Appraisal (PRA)?</div><div class="qa-a"><b>Answer: A systematic walk through a village by community members and planners to observe and record local hazards, land use, and vulnerabilities directly.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଗାଁର ବାସ୍ତବ ସ୍ଥିତି ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (DSSSB / TGT PYQ) Why should disaster warnings be communicated in simple local languages and multiple formats?</div><div class="qa-a"><b>Answer: So that illiterate, elderly, and differently-abled people can clearly understand the danger and take timely action.</b><br>ବ୍ୟାଖ୍ୟା: କେବଳ ବୈଷୟିକ ଭାଷାରେ ସତର୍କତା ଜାରି କଲେ ସାଧାରଣ ଲୋକ ବୁଝିପାରନ୍ତି ନାହିଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (SSC / TGT PYQ) What is 'Child-Centred Disaster Risk Reduction' (CCDRR)?</div><div class="qa-a"><b>Answer: Recognizing children's specific vulnerabilities and actively involving children and youth as agents of change in disaster preparedness.</b><br>ବ୍ୟାଖ୍ୟା: ପିଲାମାନେ ଶିଖିଲେ ସେମାନେ ନିଜ ପରିବାରକୁ ମଧ୍ୟ ସଚେତନ କରାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / Railway PYQ) Which youth organization in schools and colleges actively participates in disaster relief and civil defence?</div><div class="qa-a"><b>Answer: NCC (National Cadet Corps), NSS (National Service Scheme), and Bharat Scouts &amp; Guides.</b><br>ବ୍ୟାଖ୍ୟା: ଏହି ଛାତ୍ର ସଂଗଠନଗୁଡ଼ିକ ବିପର୍ଯ୍ୟୟ ସମୟରେ ଶୃଙ୍ଖଳା ଓ ସେବା ଯୋଗାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (SSC / State Exam PYQ) What is 'Sphere Standards' in humanitarian disaster relief?</div><div class="qa-a"><b>Answer: Minimum international standards for humanitarian response in four key sectors: Water/Sanitation (WASH), Food Security/Nutrition, Shelter, and Health.</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପୀଡ଼ିତଙ୍କୁ ସମ୍ମାନଜନକ ଓ ମାନକ ରିଲିଫ୍ ଯୋଗାଇବା ପାଇଁ ଏହା ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (DSSSB / TGT PYQ) What does 'WASH' stand for in emergency relief and social planning?</div><div class="qa-a"><b>Answer: Water, Sanitation, and Hygiene.</b><br>ବ୍ୟାଖ୍ୟା: ଆଶ୍ରୟସ୍ଥଳୀରେ ସ୍ୱଚ୍ଛ ଜଳ ଓ ପରିମଳ ବ୍ୟବସ୍ଥା ରୋଗ ସଂକ୍ରମଣ ରୋକେ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (SSC / TGT PYQ) How does 'Micro-insurance' help low-income communities recover from disasters?</div><div class="qa-a"><b>Answer: Provides affordable insurance coverage for crops, livestock, housing, and health so poor families do not fall into debt traps after a disaster.</b><br>ବ୍ୟାଖ୍ୟା: କ୍ଷୁଦ୍ର ବୀମା ଗରିବ ପରିବାରର ଆର୍ଥିକ ସହନଶୀଳତା ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / Railway PYQ) What is the key takeaway of 'Community-Based Disaster Management'?</div><div class="qa-a"><b>Answer: Disasters happen at the local level; therefore, empowering the local community is the first and most effective line of defence.</b><br>ବ୍ୟାଖ୍ୟା: ସଚେତନ ଓ ସଂଗଠିତ ଗୋଷ୍ଠୀ ଯେକୌଣସି ବିପର୍ଯ୍ୟୟର କ୍ଷତିକୁ ସର୍ବନିମ୍ନ କରିପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) How are CBDM and Social Planning linked to Sustainable Development?</div><div class="qa-a"><b>Answer: By protecting vulnerable populations, livelihoods, and local ecosystems, they ensure disasters do not wipe out hard-earned socio-economic development gains.</b><br>ବ୍ୟାଖ୍ୟା: ସାମାଜିକ ନ୍ୟାୟ ଓ ଗୋଷ୍ଠୀ ସହଭାଗିତା ବିନା ସ୍ଥାୟୀ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଅସମ୍ଭବ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>

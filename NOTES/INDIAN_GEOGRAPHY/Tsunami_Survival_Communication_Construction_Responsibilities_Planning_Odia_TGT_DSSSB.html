@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Tsunami, Survival Skills, Communication, Safe Construction, Sharing Responsibilities &amp; Planning Ahead) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Disaster Management — CBSE Class 9 &amp; 10 Units 5–10)</h1>
+    <p>5. Tsunami | 6. Survival Skills | 7. Alternative Communication | 8. Safe Construction | 9. Sharing Responsibilities | 10. Planning Ahead | + 55 PYQ One-Liners</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ତାରିଖ / ମାନଦଣ୍ଡ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- UNIT 5: TSUNAMI -->
+  <h2>୫. ସୁନାମି: ଘାତକ ସାମୁଦ୍ରିକ ତରଙ୍ଗ (Tsunami: The Killer Sea Waves)</h2>
+
+  <ul>
+    <li><b>ଅର୍ଥ ଓ ଉତ୍ପତ୍ତି:</b> 'Tsunami' ଏକ <mark class="vvimp">ଜାପାନୀ ଶବ୍ଦ (Japanese word — 'Tsu' = ବନ୍ଦର/Harbour + 'Nami' = ତରଙ୍ଗ/Wave)</mark>। ଏହାକୁ <b>"Harbour Waves"</b> ମଧ୍ୟ କୁହାଯାଏ। <span class="badge">OAVS PYQ</span></li>
+    <li><b>ମୁଖ୍ୟ କାରଣ:</b> ସମୁଦ୍ର ତଳ ଭୂକମ୍ପ (<mark class="imp">Submarine Earthquakes — ସର୍ବାଧିକ ସାଧାରଣ କାରଣ</mark>), ସମୁଦ୍ର ଗର୍ଭରେ ଆଗ୍ନେୟଗିରି ଉଦ୍‌ଗୀରଣ (ଯଥା: 1883 Krakatoa), ସମୁଦ୍ର ତଳ ଭୂସ୍ଖଳନ ଓ ଉଲ୍କାପାତ।</li>
+    <li><b>ତରଙ୍ଗର ବୈଶିଷ୍ଟ୍ୟ:</b> ଗଭୀର ସମୁଦ୍ରରେ ସୁନାମି ତରଙ୍ଗର ବେଗ ଅତି ଅଧିକ (<mark class="fact">700–800 km/hr</mark>, ଜେଟ୍ ବିମାନ ଭଳି) ଏବଂ ତରଙ୍ଗଦୈର୍ଘ୍ୟ (Wavelength) ବହୁତ ଲମ୍ବା (<mark class="fact">100–200 km</mark>), କିନ୍ତୁ ଉଚ୍ଚତା କମ୍ (<mark class="fact">ପ୍ରାୟ 1 m</mark>) ଥାଏ। ଉପକୂଳର ଅଗଭୀର ଜଳରେ ପହଞ୍ଚିଲେ ଏହାର ବେଗ କମେ ଏବଂ <mark class="vvimp">ଉଚ୍ଚତା 15 ରୁ 30 ମିଟର ପର୍ଯ୍ୟନ୍ତ</mark> ବଢ଼ି ବିନାଶ ଘଟାଏ।</li>
+    <li><b>୨୦୦୪ ଭାରତ ମହାସାଗର ସୁନାମି:</b> <mark class="vvimp">୨୬ ଡିସେମ୍ବର ୨୦୦୪ (26 December 2004)</mark> ରେ ଇଣ୍ଡୋନେସିଆର ସୁମାତ୍ରା ଉପକୂଳ ନିକଟରେ <mark class="fact">9.1–9.3 Richter magnitude</mark> ଭୂକମ୍ପ ଯୋଗୁଁ ଭୟଙ୍କର ସୁନାମି ଆସିଥିଲା (ଭାରତର ତାମିଲନାଡୁ, ଆନ୍ଧ୍ରପ୍ରଦେଶ, କେରଳ, ପୁଡୁଚେରୀ ଓ ଆଣ୍ଡାମାନ-ନିକୋବର କ୍ଷତିଗ୍ରସ୍ତ ହୋଇଥିଲା ଏବଂ ଇନ୍ଦିରା ପଏଣ୍ଟ ବୁଡ଼ିଯାଇଥିଲା) ।</li>
+    <li><b>ପ୍ରାକୃତିକ ସଙ୍କେତ ଓ ସୁରକ୍ଷା:</b> ଉପକୂଳରୁ ସମୁଦ୍ର ଜଳ ହଠାତ୍ ପଛକୁ ଘୁଞ୍ଚିଯିବା (Drawback of sea water), ଅସ୍ୱାଭାବିକ ଗର୍ଜନ ଓ ଭୂକମ୍ପ କମ୍ପନ ସୁନାମିର ପୂର୍ବ ସଙ୍କେତ। ତୁରନ୍ତ ଉଚ୍ଚ ସ୍ଥାନକୁ ଯିବା ଉଚିତ।</li>
+  </ul>
+
+  <!-- UNIT 6: SURVIVAL SKILLS -->
+  <h2>୬. ଜୀବନ ରକ୍ଷା କୌଶଳ: ବିପର୍ଯ୍ୟୟ ସମୟରେ ଓ ପରେ (Survival Skills: During and After Disaster)</h2>
+
+  <ul>
+    <li><b>୧. ସନ୍ଧାନ ଓ ଉଦ୍ଧାର କୌଶଳ (Search &amp; Rescue Skills):</b>
+      <ul>
+        <li><b>ସୁରକ୍ଷା ନିୟମ:</b> ଉଦ୍ଧାରକାରୀ ପ୍ରଥମେ ନିଜ ସୁରକ୍ଷା (<mark class="imp">Helmet, Gloves, Gum-boots, Whistle, Torch</mark>) ସୁନିଶ୍ଚିତ କରିବା ଉଚିତ। ଭଗ୍ନାବଶେଷ ତଳେ ଫସିଥିବା ଲୋକଙ୍କୁ ଖୋଜିବା ପାଇଁ <mark class="imp">"Calling and Listening" (ଡାକିବା ଓ ଶୁଣିବା)</mark> ପଦ୍ଧତି ବ୍ୟବହୃତ ହୁଏ।</li>
+        <li><b>ଆହତଙ୍କୁ ବୋହିବା ପଦ୍ଧତି (Carrying Techniques):</b> (i) <i>One-rescuer methods:</i> Cradle carry, Human crutch, Fireman's lift, Dragging; (ii) <i>Two-rescuer methods:</i> Two-handed seat, Four-handed seat, Chair carry; (iii) <i>Improvised Stretcher:</i> ବାଉଁଶ, କମ୍ବଳ, ସାର୍ଟ ବା ଦଉଡ଼ି ସାହାଯ୍ୟରେ ତିଆରି ଷ୍ଟ୍ରେଚର୍।</li>
+      </ul>
+    </li>
+    <li><b>୨. ପ୍ରାଥମିକ ଚିକିତ୍ସା (First Aid — Golden Rules &amp; ABC/DRABC):</b>
+      <ul>
+        <li><b>ABC / DRABC:</b> <mark class="vvimp">Danger, Response, Airway (ଶ୍ୱାସପଥ ଖୋଲିବା), Breathing (କୃତ୍ରିମ ଶ୍ୱାସ / CPR), Circulation (ରକ୍ତସ୍ରାବ ବନ୍ଦ କରିବା)</mark>।</li>
+        <li><b>ରକ୍ତସ୍ରାବ ବନ୍ଦ କରିବା (Bleeding):</b> କ୍ଷତ ସ୍ଥାନରେ ସିଧାସଳଖ ଚାପ (Direct pressure), ଉଚ୍ଚକୁ ଟେକି ରଖିବା (Elevation) ଓ ପ୍ରେସର୍ ବ୍ୟାଣ୍ଡେଜ୍।</li>
+        <li><b>ଅସ୍ଥି ଭଗ୍ନ (Fracture):</b> ଭାଙ୍ଗିଥିବା ହାଡ଼କୁ ହଲଚଲ ନକରି କାଠ ପଟା ବା କାର୍ଡବୋର୍ଡ (<mark class="vvimp">Splint — ସ୍ପ୍ଲିଣ୍ଟ</mark>) ବାନ୍ଧି ସ୍ଥିର ରଖିବା।</li>
+        <li><b>ପୋଡ଼ା ଘା (Burns):</b> ଥଣ୍ଡା ପାଣି ଢାଳିବା (କେବେବି ବରଫ, ଟୁଥପେଷ୍ଟ, ତେଲ ବା ଘିଅ ଲଗାଇବା ଅନୁଚିତ)।</li>
+        <li><b>ସାପ କାମୁଡ଼ା (Snakebite):</b> ରୋଗୀକୁ ଶାନ୍ତ ରଖିବା, କାମୁଡ଼ା ଅଙ୍ଗକୁ ସ୍ଥିର ରଖି ତୁରନ୍ତ ହସ୍ପିଟାଲ ନେବା (କେବେବି ପାଟିରେ ବିଷ ଶୋଷିବା ବା କ୍ଷତ କାଟିବା ଅନୁଚିତ)।</li>
+        <li><b>ପାଣିରେ ବୁଡ଼ିବା (Drowning):</b> ଦଉଡ଼ି, ବାଉଁଶ ବା ଖାଲି ପ୍ଲାଷ୍ଟିକ୍ ବୋତଲ/ଜାରିକେନ୍ ଫିଙ୍ଗି ଉଦ୍ଧାର କରିବା (ନିଜେ ପହଁରା ନଜାଣିଲେ ପାଣିକୁ ଡେଇଁବା ଅନୁଚିତ); ଉଦ୍ଧାର ପରେ ପେଟରୁ ପାଣି ବାହାର କରି CPR ଦେବା।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- UNIT 7: ALTERNATIVE COMMUNICATION SYSTEM -->
+  <h2>୭. ବିକଳ୍ପ ଯୋଗାଯୋଗ ପ୍ରଣାଳୀ (Alternative Communication System)</h2>
+
+  <p>ବିପର୍ଯ୍ୟୟ ସମୟରେ ସାଧାରଣ ଯୋଗାଯୋଗ ମାଧ୍ୟମ (ମୋବାଇଲ୍ ଟାୱାର୍, ଲ୍ୟାଣ୍ଡଲାଇନ୍, ଇଣ୍ଟରନେଟ୍, ବିଦ୍ୟୁତ୍) ନଷ୍ଟ ହୋଇଯାଏ। ସେତେବେଳେ ନିମ୍ନଲିଖିତ <mark class="vvimp">ବିକଳ୍ପ ଯୋଗାଯୋଗ ପ୍ରଣାଳୀ (Alternative Communication Systems)</mark> ଜୀବନ ରକ୍ଷାକାରୀ ସାବ୍ୟସ୍ତ ହୁଏ: <span class="badge">MOST ASKED</span></p>
+
+  <ol>
+    <li><b>ରେଡିଓ ଯୋଗାଯୋଗ (Radio Communication):</b>
+      <ul>
+        <li><b>ୱାକି-ଟକି (Walkie-Talkie / VHF-UHF Two-way Radio):</b> ପୋଲିସ, NDRF, SDRF ଓ ପ୍ରଶାସନ ଦ୍ୱାରା ସ୍ୱଳ୍ପ ଦୂରତାରେ ତୁରନ୍ତ ଯୋଗାଯୋଗ ପାଇଁ ବ୍ୟବହୃତ।</li>
+        <li><mark class="vvimp">ହାମ୍ ରେଡିଓ (HAM Radio / Amateur Radio):</mark> ଅ-ବ୍ୟବସାୟିକ ରେଡିଓ ତରଙ୍ଗ ବ୍ୟବହାର କରି ବିଦ୍ୟୁତ୍ ଓ ଇଣ୍ଟରନେଟ୍ ନଥିଲେ ମଧ୍ୟ ବ୍ୟାଟେରୀ ସାହାଯ୍ୟରେ ଦେଶ-ବିଦେଶ ସହିତ ଯୋଗାଯୋଗ କରିପାରେ। (<mark class="fact">୨୦୦୧ ଭୁଜ୍ ଭୂକମ୍ପ ଓ ୧୯୯୯ ଓଡ଼ିଶା ମହାବାତ୍ୟା</mark> ସମୟରେ HAM Radio ଅତ୍ୟନ୍ତ ଉପଯୋଗୀ ହୋଇଥିଲା)। <span class="badge">EXAM IMP</span></li>
+      </ul>
+    </li>
+    <li><b>ଉପଗ୍ରହ ଆଧାରିତ ଯୋଗାଯୋଗ (Satellite-Based Communication):</b>
+      <ul>
+        <li><mark class="vvimp">ସାଟେଲାଇଟ୍ ଫୋନ୍ (Satellite Phones):</mark> ସ୍ଥଳଭାଗର ଟାୱାର୍ ଉପରେ ନିର୍ଭର ନକରି ସିଧାସଳଖ କୃତ୍ରିମ ଉପଗ୍ରହ (INSAT/GSAT) ସହିତ ସଂଯୋଗ କରେ (ପର୍ବତ, ସମୁଦ୍ର ଓ ବିପର୍ଯ୍ୟୟ ଅଞ୍ଚଳରେ ସର୍ବୋତ୍ତମ)।</li>
+        <li><b>VSAT (Very Small Aperture Terminal) ଓ POLNET:</b> ରିମୋଟ୍ ଅଞ୍ଚଳ ଓ ପୋଲିସ/ପ୍ରଶାସନ କଣ୍ଟ୍ରୋଲ୍ ରୁମ୍ ମଧ୍ୟରେ ଡାଟା ଓ ଭଏସ୍ ଯୋଗାଯୋଗ ପାଇଁ।</li>
+      </ul>
+    </li>
+    <li><b>ଅନ୍ୟ ବିକଳ୍ପ ମାଧ୍ୟମ:</b> ଟ୍ରାନ୍ଜିଷ୍ଟର ରେଡିଓ (Battery-operated radio — IMD ବୁଲେଟିନ୍ ଶୁଣିବା ପାଇଁ), ସାଇରନ୍, ହ୍ୱିସିଲ୍, ଫ୍ଲାସ୍ ଲାଇଟ୍ ଓ ସ୍ଥାନୀୟ ସ୍ୱେଚ୍ଛାସେବୀ ବାର୍ତ୍ତାବାହକ (Runners)।</li>
+  </ol>
+
+  <!-- UNIT 8: SAFE CONSTRUCTION PRACTICES -->
+  <h2>୮. ନିରାପଦ ନିର୍ମାଣ ପଦ୍ଧତି (Safe Construction Practices)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ବିପଦ (Hazard)</th>
+          <th style="width: 76%;">ନିରାପଦ ନିର୍ମାଣ ପଦ୍ଧତି (Safe Construction Guidelines - NCERT Class 10)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଭୂକମ୍ପ-ପ୍ରତିରୋଧୀ ନିର୍ମାଣ (Earthquake-Resistant)</b></td>
+          <td>• <b>ଆକୃତି (Configuration):</b> ଜଟିଳ L, T ବା U ଆକୃତି ବଦଳରେ <mark class="vvimp">ସରଳ ଆୟତାକାର ବା ବର୍ଗାକାର (Simple Rectangular / Symmetrical)</mark> କୋଠା ନିର୍ମାଣ କରିବା।<br>• <b>ମୂଳଦୁଆ ଓ ମାଟି:</b> କଠିନ ମାଟିରେ ଗଭୀର ମୂଳଦୁଆ ଦେବା (ନରମ ପଟୁ/ବାଲିଆ ମାଟିରେ <mark class="imp">Liquefaction</mark> ଆଶଙ୍କା ଥାଏ)।<br>• <b>ବ୍ୟାଣ୍ଡସ୍ (Seismic Bands):</b> କାନ୍ଥକୁ ଏକାଠି ବାନ୍ଧି ରଖିବା ପାଇଁ <mark class="vvimp">Plinth Band, Lintel Band ଏବଂ Roof Band</mark> ବ୍ୟବହାର କରିବା।<br>• ହାଲୁକା ଛାତ ସାମଗ୍ରୀ ବ୍ୟବହାର କରିବା ଓ <mark class="imp">BIS କୋଡ୍ (IS 1893, IS 4326)</mark> ପାଳନ କରିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ବାତ୍ୟା-ପ୍ରତିରୋଧୀ ନିର୍ମାଣ (Cyclone-Resistant)</b></td>
+          <td>• ସମୁଦ୍ର କୂଳରୁ ଦୂରରେ ଓ ଉଚ୍ଚ ସ୍ଥାନରେ ଘର ନିର୍ମାଣ କରିବା।<br>• ସମତଳ ଛାତ ବଦଳରେ <mark class="vvimp">୪-ଢାଲୁଆ ପିରାମିଡ୍ / ହିପ୍ ଛାତ (Hip Roof — 30°–45° slope)</mark> ତିଆରି କରିବା ଏବଂ ଛାତକୁ କାନ୍ଥ ଓ ମୂଳଦୁଆ ସହିତ ଷ୍ଟିଲ୍ ବୋଲ୍ଟ/ଷ୍ଟ୍ରାପ୍ ଦ୍ୱାରା ଦୃଢ଼ ଭାବେ ବାନ୍ଧିବା।<br>• ଝରକା ଓ କବାଟରେ ମଜବୁତ୍ ସଟର୍ ଲଗାଇବା।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ବନ୍ୟା-ପ୍ରତିରୋଧୀ ନିର୍ମାଣ (Flood-Resistant)</b></td>
+          <td>• ନଦୀ ଶଯ୍ୟା ଓ ପ୍ଲାବନ ଭୂମି (Floodplain) ରେ ଘର ନକରି ଉଚ୍ଚ ପ୍ଲିନ୍ଥ (<mark class="imp">Raised Plinth / Stilts — ଖୁଣ୍ଟ ଉପରେ ଘର</mark>) ନିର୍ମାଣ କରିବା।<br>• ଜଳ ନିଷ୍କାସନ ବ୍ୟବସ୍ଥା ଓ ଜଳ-ପ୍ରତିରୋଧୀ ସିମେଣ୍ଟ/ଇଟା ବ୍ୟବହାର କରିବା।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ଭୂସ୍ଖଳନ-ପ୍ରତିରୋଧୀ ନିର୍ମାଣ (Landslide-Resistant)</b></td>
+          <td>• 30° ରୁ ଅଧିକ ଖଡ଼ା ଢାଲରେ ନିର୍ମାଣ ନକରିବା; <mark class="imp">Retaining Walls (ପ୍ରତିରୋଧକ କାନ୍ଥ)</mark> ଓ ସଠିକ୍ ଜଳ ନିଷ୍କାସନ ନାଳ ତିଆରି କରିବା।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- UNIT 9: SHARING RESPONSIBILITIES -->
+  <h2>୯. ଦାୟିତ୍ୱ ବଣ୍ଟନ (Sharing Responsibilities - Institutional Framework)</h2>
+
+  <p>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା କେବଳ ଗୋଟିଏ ସଂସ୍ଥାର କାମ ନୁହେଁ; ଏହା ଜାତୀୟ ସ୍ତରରୁ ଗ୍ରାମ ସ୍ତର ପର୍ଯ୍ୟନ୍ତ ବିଭିନ୍ନ ଅନୁଷ୍ଠାନ ମଧ୍ୟରେ ଦାୟିତ୍ୱ ବଣ୍ଟନ ଉପରେ ଆଧାରିତ (<mark class="vvimp">Disaster Management Act, 2005</mark>):</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">ସ୍ତର / ସଂସ୍ଥା</th>
+          <th style="width: 24%;">ମୁଖ୍ୟ / ଅଧ୍ୟକ୍ଷ</th>
+          <th style="width: 48%;">ମୁଖ୍ୟ ଦାୟିତ୍ୱ (Responsibilities)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ଜାତୀୟ ସ୍ତର — NDMA</b><br>(National Disaster Management Authority)</td>
+          <td><mark class="vvimp">ପ୍ରଧାନମନ୍ତ୍ରୀ (Prime Minister)</mark></td>
+          <td>ଜାତୀୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ନୀତି, ଯୋଜନା ଓ ମାର୍ଗଦର୍ଶିକା ପ୍ରସ୍ତୁତ କରିବା; NEC (National Executive Committee — Home Secretary ଅଧ୍ୟକ୍ଷ) କାର୍ଯ୍ୟକାରୀ କରେ।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ରାଜ୍ୟ ସ୍ତର — SDMA</b><br>(State Disaster Management Authority)</td>
+          <td><mark class="vvimp">ମୁଖ୍ୟମନ୍ତ୍ରୀ (Chief Minister)</mark></td>
+          <td>ରାଜ୍ୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା ପ୍ରସ୍ତୁତ କରିବା, ବିଭିନ୍ନ ବିଭାଗ ମଧ୍ୟରେ ସମନ୍ୱୟ ଓ SDRF ପରିଚାଳନା।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ଜିଲ୍ଲା ସ୍ତର — DDMA</b><br>(District Disaster Management Authority)</td>
+          <td><mark class="vvimp">ଜିଲ୍ଲାପାଳ (District Collector / DM)</mark></td>
+          <td>ଜିଲ୍ଲା ସ୍ତରରେ ଯୋଜନା କାର୍ଯ୍ୟକାରୀ କରିବା, ରିଲିଫ୍, ଉଦ୍ଧାର, ଆଶ୍ରୟସ୍ଥଳୀ ଓ କ୍ଷୟକ୍ଷତି ଆକଳନର ମୁଖ୍ୟ ସମନ୍ୱୟକାରୀ।</td>
+        </tr>
+        <tr>
+          <td><b>୪. ସ୍ଥାନୀୟ ସ୍ୱାୟତ୍ତ ଶାସନ (PRIs &amp; ULBs)</b></td>
+          <td>ସରପଞ୍ଚ / ମେୟର / କାଉନସିଲର୍</td>
+          <td>ଗ୍ରାମ ଓ ୱାର୍ଡ ସ୍ତରରେ ଲୋକଙ୍କୁ ସଚେତନ କରିବା, ସ୍ଥାନାନ୍ତର, ରିଲିଫ୍ ବଣ୍ଟନ ଓ ସ୍ଥାନୀୟ ଭିତ୍ତିଭୂମି ରକ୍ଷଣାବେକ୍ଷଣ।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ସଶସ୍ତ୍ର ବାହିନୀ, NDRF, NCC, NSS ଓ NGO</b></td>
+          <td>ବିଶେଷଜ୍ଞ ଓ ସ୍ୱେଚ୍ଛାସେବୀ</td>
+          <td>NDRF ଓ ସଶସ୍ତ୍ର ବାହିନୀ ବଡ଼ ଧରଣର ଉଦ୍ଧାର ଓ ରିଲିଫ୍ ଯୋଗାନ୍ତି; NCC, NSS, Red Cross ଓ NGO ପ୍ରାଥମିକ ଚିକିତ୍ସା, ସଚେତନତା ଓ ପୁନରୁଦ୍ଧାରରେ ସାହାଯ୍ୟ କରନ୍ତି।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- UNIT 10: PLANNING AHEAD -->
+  <h2>୧୦. ଆଗୁଆ ଯୋଜନା (Planning Ahead - School, Home &amp; Community)</h2>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): "By failing to prepare, you are preparing to fail" — ଆଗୁଆ ଯୋଜନାର ସୋପାନ</div>
+    <ol>
+      <li><b>୧. ବିଦ୍ୟାଳୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଯୋଜନା (School Disaster Management Plan - SDMP):</b>
+        <ul>
+          <li>ସ୍କୁଲ କୋଠା ଓ ପରିସରର ବିପଦ ଚିହ୍ନଟ (Hazard Hunt — ଢିଲା ପଙ୍ଖା, କାଚ ଝରକା, ଅବରୋଧିତ ସିଡ଼ି)।</li>
+          <li><b>ସ୍କୁଲ କମିଟି ଓ ଦଳ ଗଠନ:</b> ପ୍ରଧାନଶିକ୍ଷକଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ଶିକ୍ଷକ ଓ ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ନେଇ <mark class="imp">Awareness Team, Evacuation Team, First-Aid Team, Search &amp; Rescue Team ଏବଂ Fire Safety Team</mark> ଗଠନ।</li>
+          <li><b>Evacuation Map ଓ Assembly Point:</b> ପ୍ରତି ଶ୍ରେଣୀଗୃହରେ ବାହାରିବା ନକ୍ସା ଲଗାଇବା, ଖୋଲା ପଡ଼ିଆରେ Assembly Point ଚିହ୍ନଟ କରିବା ଏବଂ ନିୟମିତ <mark class="vvimp">Mock Drills</mark> କରିବା।</li>
+        </ul>
+      </li>
+      <li><b>୨. ପାରିବାରିକ ବିପର୍ଯ୍ୟୟ ଯୋଜନା (Family Disaster Plan):</b> ପରିବାରର ସମସ୍ତ ସଦସ୍ୟଙ୍କ ପାଇଁ ଜରୁରୀକାଳୀନ ଯୋଗାଯୋଗ ନମ୍ବର (112, 101, 108), ନିରାପଦ ମିଳନ ସ୍ଥାନ, ଗ୍ୟାସ୍/ବିଦ୍ୟୁତ୍ ମୁଖ୍ୟ ସୁଇଚ୍ ବନ୍ଦ କରିବା ଶିକ୍ଷା ଏବଂ <mark class="vvimp">Emergency Survival Kit (Go-Bag)</mark> ପ୍ରସ୍ତୁତ ରଖିବା।</li>
+      <li><b>୩. ପୂର୍ବ ସତର୍କତା ଓ ଜନସଚେତନତା:</b> ଗୁଜବରୁ ଦୂରେଇ ରହି IMD ଓ ସରକାରୀ ସୂଚନା ଅନୁସରଣ କରିବା ଏବଂ ନିୟମିତ ଅଭ୍ୟାସ ଦ୍ୱାରା ବିପର୍ଯ୍ୟୟ ସହନଶୀଳ ସମାଜ ଗଠନ କରିବା।</li>
+    </ol>
+  </div>
+
+  <!-- SECTION 7: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୧୧. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (OAVS TGT PYQ) What does the Japanese word 'Tsunami' literally mean?</div><div class="qa-a"><b>Answer: Harbour Waves ('Tsu' = harbour, 'Nami' = wave).</b><br>ବ୍ୟାଖ୍ୟା: ଜାପାନୀ ଭାଷାରେ 'Tsunami' ର ଅର୍ଥ ହେଉଛି ବନ୍ଦର ତରଙ୍ଗ (Harbour waves)।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (SSC / TGT PYQ) What is the most common cause of a Tsunami?</div><div class="qa-a"><b>Answer: Undersea (submarine) earthquakes causing vertical displacement of the seafloor.</b><br>ବ୍ୟାଖ୍ୟା: ସମୁଦ୍ର ତଳେ ଭୂକମ୍ପ ହେଲେ ସମୁଦ୍ର ଶଯ୍ୟା ଉପର-ତଳ ହୋଇ ବିଶାଳ ସୁନାମି ତରଙ୍ଗ ସୃଷ୍ଟି କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (SSC / Railway PYQ) On which date did the devastating Indian Ocean Tsunami strike India and neighbouring countries?</div><div class="qa-a"><b>Answer: 26th December 2004 (triggered by a 9.1–9.3 magnitude earthquake off Sumatra, Indonesia).</b><br>ବ୍ୟାଖ୍ୟା: ୨୦୦୪ ଡିସେମ୍ବର ୨୬ ସୁନାମି ଭାରତର ପୂର୍ବ ଉପକୂଳ ଓ ଆଣ୍ଡାମାନ-ନିକୋବରରେ ବ୍ୟାପକ କ୍ଷତି କରିଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (DSSSB / TGT PYQ) How do the speed and height of a tsunami wave change as it moves from deep ocean to shallow coastal waters?</div><div class="qa-a"><b>Answer: Speed decreases (from ~700–800 km/hr to ~30–50 km/hr) while wave height increases dramatically (up to 15–30 metres).</b><br>ବ୍ୟାଖ୍ୟା: ଅଗଭୀର ଉପକୂଳରେ ତରଙ୍ଗର ବେଗ କମି ଶକ୍ତି ସଙ୍କୁଚିତ ହେବାରୁ ଉଚ୍ଚତା ବହୁତ ବଢ଼ିଯାଏ (Shoaling effect)।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (SSC / State Exam PYQ) What is a major natural warning sign of an approaching tsunami at the beach?</div><div class="qa-a"><b>Answer: Sudden and unusual receding (drawback) of sea water exposing the ocean floor, accompanied by a loud roaring sound.</b><br>ବ୍ୟାଖ୍ୟା: ସମୁଦ୍ର ପାଣି ହଠାତ୍ ପଛକୁ ଘୁଞ୍ଚିଗଲେ କୌତୂହଳବଶତଃ ବେଳାଭୂମିକୁ ନଯାଇ ତୁରନ୍ତ ଉଚ୍ଚ ସ୍ଥାନକୁ ଦୌଡ଼ିବା ଉଚିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (SSC / TGT PYQ) Which search method is commonly used by rescuers to locate conscious victims trapped under collapsed buildings?</div><div class="qa-a"><b>Answer: Calling and Listening method (tapping on pipes/walls and listening for responses in silence).</b><br>ବ୍ୟାଖ୍ୟା: ନିରବତା ବଜାୟ ରଖି ଡାକିବା ଓ ଶୁଣିବା ଦ୍ୱାରା ଭଗ୍ନାବଶେଷ ତଳେ ଥିବା ଜୀବିତ ବ୍ୟକ୍ତିଙ୍କୁ ଚିହ୍ନଟ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / Railway PYQ) What is a 'Splint' used for in first aid?</div><div class="qa-a"><b>Answer: Immobilizing and supporting a fractured (broken) bone to prevent further injury and pain during transport.</b><br>ବ୍ୟାଖ୍ୟା: କାଠ ପଟା, ବାଉଁଶ ବା ମୋଟା କାର୍ଡବୋର୍ଡକୁ ସ୍ପ୍ଲିଣ୍ଟ ଭାବେ ବ୍ୟବହାର କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (DSSSB / TGT PYQ) What is the correct first-aid treatment for minor thermal burns?</div><div class="qa-a"><b>Answer: Pour cool (not ice-cold) clean water over the burn for 10–15 minutes and cover with a sterile, non-stick clean cloth.</b><br>ବ୍ୟାଖ୍ୟା: ପୋଡ଼ା ଘା ଉପରେ କେବେବି ବରଫ, ଟୁଥପେଷ୍ଟ, ଘିଅ ବା ମଲମ ଲଗାଇବା ଅନୁଚିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / State Exam PYQ) What is the 'Recovery Position' in first aid?</div><div class="qa-a"><b>Answer: Placing an unconscious but breathing victim on their side so the airway stays open and fluids/vomit can drain safely without choking.</b><br>ବ୍ୟାଖ୍ୟା: ଅଚେତ କିନ୍ତୁ ଶ୍ୱାସ ନେଉଥିବା ବ୍ୟକ୍ତିଙ୍କ ଶ୍ୱାସପଥ ଖୋଲା ରଖିବା ପାଇଁ Recovery Position ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (SSC / TGT PYQ) What does 'CPR' stand for in emergency life-saving skills?</div><div class="qa-a"><b>Answer: Cardiopulmonary Resuscitation (chest compressions and rescue breaths when heart/breathing stops).</b><br>ବ୍ୟାଖ୍ୟା: ହୃଦ୍‌ସ୍ପନ୍ଦନ ଓ ଶ୍ୱାସକ୍ରିୟା ବନ୍ଦ ହୋଇଗଲେ CPR ଜୀବନ ରକ୍ଷା କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / Railway PYQ) What is 'HAM Radio' (Amateur Radio) and why is it vital during disasters?</div><div class="qa-a"><b>Answer: Non-commercial radio communication operated by licensed enthusiasts using specific frequency bands; works independently of mobile networks and power grids.</b><br>ବ୍ୟାଖ୍ୟା: ବିଦ୍ୟୁତ୍ ଓ ଟେଲିକମ୍ ଟାୱାର୍ ନଷ୍ଟ ହୋଇଗଲେ ମଧ୍ୟ HAM Radio ବ୍ୟାଟେରୀ ସାହାଯ୍ୟରେ ଯୋଗାଯୋଗ ରଖେ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (SSC / DSSSB PYQ) Which communication device communicates directly with orbiting satellites without needing ground-based cellular towers?</div><div class="qa-a"><b>Answer: Satellite Phone (ସାଟେଲାଇଟ୍ ଫୋନ୍).</b><br>ବ୍ୟାଖ୍ୟା: ଦୁର୍ଗମ ପାର୍ବତ୍ୟ ଓ ବିପର୍ଯ୍ୟୟ ପ୍ରଭାବିତ ଅଞ୍ଚଳରେ ସାଟେଲାଇଟ୍ ଫୋନ୍ ସବୁଠାରୁ ନିର୍ଭରଯୋଗ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / TGT PYQ) What does 'VSAT' stand for in emergency satellite communication?</div><div class="qa-a"><b>Answer: Very Small Aperture Terminal.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା କଣ୍ଟ୍ରୋଲ୍ ରୁମ୍ ଓ ରିମୋଟ୍ ଅଞ୍ଚଳ ମଧ୍ୟରେ ଦ୍ରୁତ ଉପଗ୍ରହ ଯୋଗାଯୋଗ ସ୍ଥାପନ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / State Exam PYQ) Which organisation in India is responsible for the National Emergency Communication Network (NECN) and POLNET?</div><div class="qa-a"><b>Answer: Ministry of Home Affairs (MHA) / Directorate of Coordination Police Wireless (DCPW) and NDMA.</b><br>ବ୍ୟାଖ୍ୟା: POLNET ପୋଲିସ ଓ ପ୍ରଶାସନକୁ ଉପଗ୍ରହ ମାଧ୍ୟମରେ ଯୋଡ଼ି ରଖେ।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (DSSSB / TGT PYQ) Which building plan shape is safest against earthquakes — L-shaped, U-shaped, T-shaped, or Simple Rectangular?</div><div class="qa-a"><b>Answer: Simple Rectangular (or square/symmetrical) shape.</b><br>ବ୍ୟାଖ୍ୟା: L, T ବା U ଆକୃତିର କୋଠାରେ କୋଣଗୁଡ଼ିକରେ ଅଧିକ ଚାପ (Torsion) ପଡ଼ି ଭାଙ୍ଗିବାର ଆଶଙ୍କା ଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (SSC / TGT PYQ) What are 'Seismic Bands' in earthquake-resistant masonry buildings?</div><div class="qa-a"><b>Answer: Horizontal reinforced concrete or wooden bands (Plinth band, Lintel band, Roof band) that tie all walls together to prevent collapse.</b><br>ବ୍ୟାଖ୍ୟା: Lintel band ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କାରଣ ଏହା କବାଟ-ଝରକା ଉପର କାନ୍ଥକୁ ମଜବୁତ୍ ରଖେ।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / Railway PYQ) What is 'Soil Liquefaction' during an earthquake?</div><div class="qa-a"><b>Answer: A phenomenon where saturated, loose sandy soil temporarily loses strength and behaves like a liquid during earthquake shaking, causing buildings to sink or tilt.</b><br>ବ୍ୟାଖ୍ୟା: ନଦୀ କୂଳ ଓ ଉପକୂଳ ବାଲିଆ ମାଟିରେ Liquefaction ଆଶଙ୍କା ଅଧିକ ଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / State Exam PYQ) Which roof shape is recommended in cyclone-prone coastal areas?</div><div class="qa-a"><b>Answer: Hip Roof (pyramidal 4-sloped roof at 30°–45° angle) securely anchored to walls.</b><br>ବ୍ୟାଖ୍ୟା: ଚାରିପଟୁ ଢାଲୁଆ ହୋଇଥିବାରୁ Hip roof ଉପରେ ପବନର ଉତ୍ତୋଳନ ଚାପ (Uplift pressure) କମ୍ ପଡ଼େ।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / TGT PYQ) How should houses be constructed in flood-prone areas to minimize water damage?</div><div class="qa-a"><b>Answer: On raised plinths or stilts above the highest recorded flood level, using water-resistant materials.</b><br>ବ୍ୟାଖ୍ୟା: ଉଚ୍ଚ ପ୍ଲିନ୍ଥ ବା ଖୁଣ୍ଟ ଉପରେ ଘର କଲେ ବନ୍ୟା ଜଳ ଘର ଭିତରକୁ ପଶିପାରେ ନାହିଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (SSC / Railway PYQ) Under the Disaster Management Act 2005, who are the chairpersons at National (NDMA), State (SDMA), and District (DDMA) levels?</div><div class="qa-a"><b>Answer: NDMA — Prime Minister; SDMA — Chief Minister; DDMA — District Collector / Magistrate.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ତ୍ରି-ସ୍ତରୀୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଦାୟିତ୍ୱ ବଣ୍ଟନ ବ୍ୟବସ୍ଥା ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (DSSSB / TGT PYQ) Who heads the National Executive Committee (NEC) under the Disaster Management Act, 2005?</div><div class="qa-a"><b>Answer: Union Home Secretary (କେନ୍ଦ୍ର ଗୃହ ସଚିବ).</b><br>ବ୍ୟାଖ୍ୟା: NEC ଜାତୀୟ ନୀତି ଓ ଯୋଜନାକୁ ବାସ୍ତବ କ୍ଷେତ୍ରରେ କାର୍ଯ୍ୟକାରୀ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / TGT PYQ) What is the primary role of the 'School Disaster Management Committee' (SDMC)?</div><div class="qa-a"><b>Answer: Preparing the School Disaster Management Plan (SDMP), conducting safety audits, forming student-teacher task forces, and holding regular mock drills.</b><br>ବ୍ୟାଖ୍ୟା: ବିଦ୍ୟାଳୟ ସୁରକ୍ଷା ଯୋଜନା ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଜୀବନ ରକ୍ଷା ପାଇଁ ଅତ୍ୟନ୍ତ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / State Exam PYQ) What is a 'Hazard Hunt' in school and home safety planning?</div><div class="qa-a"><b>Answer: Inspecting classrooms and homes to identify and fix potential falling or fire hazards (e.g., unsecured cupboards, loose ceiling fans, exposed wires).</b><br>ବ୍ୟାଖ୍ୟା: ଭୂକମ୍ପ ସମୟରେ ଭାରୀ ଆଲମାରୀ ପଡ଼ିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ ସେଗୁଡ଼ିକୁ କାନ୍ଥରେ ବାନ୍ଧି ରଖିବା ଉଚିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (SSC / Railway PYQ) What is an 'Assembly Point' in evacuation planning?</div><div class="qa-a"><b>Answer: A pre-designated safe, open area away from buildings, trees, and electric poles where everyone gathers for headcount after evacuating.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍କୁଲ ପଡ଼ିଆ ବା ଖୋଲା ସ୍ଥାନକୁ Assembly Point ଭାବେ ଚିହ୍ନଟ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / TGT PYQ) Why should 'Headcount / Roll Call' be conducted immediately at the Assembly Point after an evacuation?</div><div class="qa-a"><b>Answer: To verify that every student, teacher, or family member has evacuated safely and to identify if anyone is missing or trapped inside.</b><br>ବ୍ୟାଖ୍ୟା: କେହି ଭିତରେ ରହିଯାଇଥିଲେ ତୁରନ୍ତ ଉଦ୍ଧାର ଦଳକୁ ସୂଚନା ଦିଆଯାଇପାରିବ।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / Railway PYQ) Which Indian organization provides real-time tsunami advisories for the entire Indian Ocean Rim countries?</div><div class="qa-a"><b>Answer: ITEWC (Indian Tsunami Early Warning Centre) at INCOIS, Hyderabad.</b><br>ବ୍ୟାଖ୍ୟା: UNESCO-IOC ଦ୍ୱାରା ଏହା ଭାରତ ମହାସାଗରୀୟ ଅଞ୍ଚଳର Regional Tsunami Service Provider ଭାବେ ସ୍ୱୀକୃତ।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (DSSSB / TGT PYQ) What is 'DART' system used in tsunami detection?</div><div class="qa-a"><b>Answer: Deep-ocean Assessment and Reporting of Tsunamis (bottom pressure recorders and surface buoys transmitting real-time sea-level data via satellite).</b><br>ବ୍ୟାଖ୍ୟା: ସମୁଦ୍ର ତଳ ଚାପ ପରିବର୍ତ୍ତନ ମାପି DART ବୟା ସୁନାମିର ଆଗୁଆ ସୂଚନା ଦିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (SSC / TGT PYQ) What is the 'Fireman's Lift' technique in rescue operations?</div><div class="qa-a"><b>Answer: A one-rescuer carrying technique where an unconscious or injured victim is lifted over the rescuer's shoulders, leaving one hand free.</b><br>ବ୍ୟାଖ୍ୟା: ଧୂଆଁପୂର୍ଣ୍ଣ ଘର ବା ସିଡ଼ିରୁ ଆହତ ବ୍ୟକ୍ତିଙ୍କୁ ଶୀଘ୍ର ବାହାର କରିବା ପାଇଁ ଏହା ଉପଯୋଗୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (SSC / State Exam PYQ) Which rescue carry is best for a conscious victim with an injured leg who can walk with support?</div><div class="qa-a"><b>Answer: Human Crutch (ମାନବ ଆଶାବାଡ଼ି).</b><br>ବ୍ୟାଖ୍ୟା: ଉଦ୍ଧାରକାରୀ ଆହତ ବ୍ୟକ୍ତିଙ୍କ ବାହୁକୁ ନିଜ କାନ୍ଧରେ ପକାଇ ଚାଲିବାରେ ସାହାଯ୍ୟ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / Railway PYQ) What should be done first if a person is suffering from severe external bleeding?</div><div class="qa-a"><b>Answer: Apply firm, direct pressure on the wound using a clean cloth/pad and elevate the injured limb above heart level.</b><br>ବ୍ୟାଖ୍ୟା: ଅତ୍ୟଧିକ ରକ୍ତସ୍ରାବ ରୋକିବା ଦ୍ୱାରା ରୋଗୀକୁ ଶକ୍ (Shock) ରୁ ରକ୍ଷା କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (DSSSB / TGT PYQ) What is 'ORS' and why is it critical in post-disaster medical kits?</div><div class="qa-a"><b>Answer: Oral Rehydration Salts — prevents and treats dehydration caused by diarrhoea, cholera, and heatstroke after floods/cyclones.</b><br>ବ୍ୟାଖ୍ୟା: ବନ୍ୟା ପରେ ଦୂଷିତ ଜଳ ଯୋଗୁଁ ହେଉଥିବା ଡାଇରିଆରେ ORS ଜୀବନ ରକ୍ଷା କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (SSC / TGT PYQ) Why is a battery-operated transistor radio recommended in every household emergency kit?</div><div class="qa-a"><b>Answer: Because during cyclones and floods, power and internet fail, while radio broadcasts remain operational for official alerts.</b><br>ବ୍ୟାଖ୍ୟା: ଆକାଶବାଣୀ ଓ ସ୍ଥାନୀୟ ରେଡିଓ ବାତ୍ୟା ସମୟରେ ନିରବଚ୍ଛିନ୍ନ ସୂଚନା ଦିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / Railway PYQ) Which frequency bands are commonly used in Amateur (HAM) Radio communication?</div><div class="qa-a"><b>Answer: HF (High Frequency — for long-distance communication), VHF (Very High Frequency), and UHF (Ultra High Frequency — for local communication).</b><br>ବ୍ୟାଖ୍ୟା: HF ତରଙ୍ଗ ଆୟନମଣ୍ଡଳରୁ ପ୍ରତିଫଳିତ ହୋଇ ବହୁ ଦୂର ପର୍ଯ୍ୟନ୍ତ ବାର୍ତ୍ତା ପଠାଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (SSC / State Exam PYQ) In India, which Ministry issues licences for operating Amateur (HAM) Radio stations?</div><div class="qa-a"><b>Answer: Ministry of Communications (Wireless Planning and Coordination — WPC Wing).</b><br>ବ୍ୟାଖ୍ୟା: WPC ୱିଙ୍ଗ୍ ଦ୍ୱାରା ପରୀକ୍ଷା ଓ ଲାଇସେନ୍ସ ପ୍ରଦାନ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (DSSSB / TGT PYQ) Why are large glass windows and heavy overhangs discouraged in earthquake-prone buildings?</div><div class="qa-a"><b>Answer: Glass shatters easily causing severe cuts, and heavy unsupported overhangs collapse during seismic shaking.</b><br>ବ୍ୟାଖ୍ୟା: ହାଲୁକା ସାମଗ୍ରୀ ଓ ସୁରକ୍ଷିତ ଝରକା ବ୍ୟବହାର କରିବା ଉଚିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / TGT PYQ) What is 'Soft Storey' failure in multi-storey buildings during earthquakes?</div><div class="qa-a"><b>Answer: Collapse of an open ground floor (used for parking with fewer walls/columns) when the upper rigid floors sway during an earthquake.</b><br>ବ୍ୟାଖ୍ୟା: ତଳ ମହଲାର ସ୍ତମ୍ଭ (Columns) ଗୁଡ଼ିକୁ ଅଧିକ ମଜବୁତ୍ (Shear walls) କରିବା ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (SSC / Railway PYQ) What is the role of 'Panchayati Raj Institutions' (PRIs) in disaster management?</div><div class="qa-a"><b>Answer: Grassroots planning (VDMP), early warning dissemination, managing local shelters, relief distribution, and coordinating with DDMA.</b><br>ବ୍ୟାଖ୍ୟା: ପଞ୍ଚାୟତ ପ୍ରତିନିଧିମାନେ ଗ୍ରାମବାସୀ ଓ ଜିଲ୍ଲା ପ୍ରଶାସନ ମଧ୍ୟରେ ସେତୁ ଭଳି କାମ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / State Exam PYQ) What is the role of 'Corporate Sector / Private Sector' in disaster management?</div><div class="qa-a"><b>Answer: Supporting mitigation and relief through CSR funds, providing logistics/telecom support, and ensuring Business Continuity Planning (BCP).</b><br>ବ୍ୟାଖ୍ୟା: ଘରୋଇ କମ୍ପାନୀଗୁଡ଼ିକ ବୈଷୟିକ ସହାୟତା ଓ ଆର୍ଥିକ ସମ୍ବଳ ଯୋଗାଇ ପାରିବେ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (DSSSB / TGT PYQ) What is 'Incident Command System' (ICS) / 'Incident Response System' (IRS) in India?</div><div class="qa-a"><b>Answer: A standardized, on-scene emergency management structure defining clear roles, chain of command, and resource coordination among agencies.</b><br>ବ୍ୟାଖ୍ୟା: NDMA ଦ୍ୱାରା IRS ଲାଗୁ କରାଯାଇଛି ଯାହାଦ୍ୱାରା ବିଭିନ୍ନ ବିଭାଗ ମଧ୍ୟରେ ଦ୍ୱନ୍ଦ୍ୱ ରହେ ନାହିଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / TGT PYQ) Why should important family documents (Aadhaar, land records, bank passbook, educational certificates) be kept in waterproof bags and digital cloud storage?</div><div class="qa-a"><b>Answer: To prevent loss or damage during floods/fires and enable quick access to relief, compensation, and rehabilitation services.</b><br>ବ୍ୟାଖ୍ୟା: DigiLocker ରେ ଦସ୍ତାବିଜ୍ ସୁରକ୍ଷିତ ରଖିବା ଏକ ଉତ୍ତମ ଅଭ୍ୟାସ।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (SSC / Railway PYQ) What should a family do with electricity, gas, and water main valves before evacuating a house during a flood or cyclone?</div><div class="qa-a"><b>Answer: Switch off the main electrical power, turn off the LPG gas regulator, and close main water valves.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ବିଦ୍ୟୁତ୍ ଆଘାତ ଓ ଗ୍ୟାସ୍ ଲିକେଜ୍ ଦୁର୍ଘଟଣାକୁ ରୋକିଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / State Exam PYQ) What is 'Buddy System' in school and community disaster preparedness?</div><div class="qa-a"><b>Answer: Pairing students or community members (especially pairing a vulnerable/disabled person with an able-bodied peer) so no one is left behind during evacuation.</b><br>ବ୍ୟାଖ୍ୟା: Buddy System ବିପର୍ଯ୍ୟୟ ସମୟରେ ପରସ୍ପରର ସୁରକ୍ଷା ସୁନିଶ୍ଚିତ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (DSSSB / TGT PYQ) What is 'Non-Structural Mitigation' inside a classroom or home?</div><div class="qa-a"><b>Answer: Securing tall bookshelves/cabinets to walls, placing heavy objects on lower shelves, and hanging light frames securely.</b><br>ବ୍ୟାଖ୍ୟା: ଭୂକମ୍ପ ସମୟରେ ଅଧିକାଂଶ ଆଘାତ ଘର ଭିତରର ଆସବାବପତ୍ର ପଡ଼ିବା ଯୋଗୁଁ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / TGT PYQ) Which direction should coastal residents move when a Tsunami warning is issued?</div><div class="qa-a"><b>Answer: Inland and toward higher ground (away from beaches, rivers, and estuaries connected to the sea).</b><br>ବ୍ୟାଖ୍ୟା: ସମୁଦ୍ର କୂଳରୁ ଅତିକମରେ 2–3 km ଭିତରକୁ ବା 30 ମିଟର ଉଚ୍ଚ ସ୍ଥାନକୁ ଯିବା ନିରାପଦ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (SSC / Railway PYQ) Can a tsunami consist of multiple waves arriving hours apart?</div><div class="qa-a"><b>Answer: Yes, a tsunami is a series of waves ('wave train'), and the first wave is often NOT the largest; people must wait for official 'all-clear' before returning.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରଥମ ଲହରୀ ପରେ ତୁରନ୍ତ ଘରକୁ ଫେରିବା ଅତ୍ୟନ୍ତ ବିପଜ୍ଜନକ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / State Exam PYQ) What is the purpose of 'Triage Tags' (Red, Yellow, Green, Black) in mass casualty disasters?</div><div class="qa-a"><b>Answer: Red = Immediate life-threatening care; Yellow = Urgent (can wait briefly); Green = Minor injuries ('walking wounded'); Black = Deceased/unsalvageable.</b><br>ବ୍ୟାଖ୍ୟା: ସୀମିତ ଡାକ୍ତରୀ ସମ୍ବଳ ମଧ୍ୟରେ ସର୍ବାଧିକ ଜୀବନ ରକ୍ଷା ପାଇଁ ଏହି ରଙ୍ଗ କୋଡ୍ ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (DSSSB / TGT PYQ) Why should floodwater never be walked or driven through?</div><div class="qa-a"><b>Answer: Just 6 inches (15 cm) of fast-flowing water can knock an adult off their feet, and 2 feet (60 cm) can sweep away a car; water may also hide open manholes or live wires.</b><br>ବ୍ୟାଖ୍ୟା: "Turn Around, Don't Drown" ବନ୍ୟା ସୁରକ୍ଷାର ମୁଖ୍ୟ ସୂତ୍ର ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / TGT PYQ) What is 'Disaster Preparedness Audit' in schools?</div><div class="qa-a"><b>Answer: Periodic checking of fire extinguishers, first-aid boxes, evacuation routes, emergency contact lists, and mock drill readiness in schools.</b><br>ବ୍ୟାଖ୍ୟା: ନିୟମିତ ଯାଞ୍ଚ ଦ୍ୱାରା ବିଦ୍ୟାଳୟ ସବୁବେଳେ ଜରୁରୀକାଳୀନ ପରିସ୍ଥିତି ପାଇଁ ପ୍ରସ୍ତୁତ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (SSC / Railway PYQ) Which UN program promotes 'Making Cities Resilient' (MCR2030) through local planning and safe construction?</div><div class="qa-a"><b>Answer: UNDRR (United Nations Office for Disaster Risk Reduction).</b><br>ବ୍ୟାଖ୍ୟା: ସହରୀ ଭିତ୍ତିଭୂମି ଓ ଯୋଜନାକୁ ବିପର୍ଯ୍ୟୟ-ପ୍ରତିରୋଧୀ କରିବା ଏହାର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / State Exam PYQ) What is 'Tourniquet' and when should it be used in first aid?</div><div class="qa-a"><b>Answer: A tight band applied above a limb wound ONLY as a last resort when severe, life-threatening arterial bleeding cannot be stopped by direct pressure.</b><br>ବ୍ୟାଖ୍ୟା: Tourniquet ଲଗାଇବା ସମୟ ଲେଖି ରଖିବା ଜରୁରୀ ଏବଂ ତୁରନ୍ତ ଡାକ୍ତରୀ ସହାୟତା ନେବା ଉଚିତ।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (DSSSB / TGT PYQ) Why are 'Mock Drills' conducted without prior warning sometimes in advanced preparedness?</div><div class="qa-a"><b>Answer: To test realistic reaction times, identify bottlenecks in evacuation, and build automatic muscle memory during real emergencies.</b><br>ବ୍ୟାଖ୍ୟା: ଅଭ୍ୟାସ ଦ୍ୱାରା ଭୟ ଓ ବିଭ୍ରାନ୍ତି ଦୂର ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (SSC / TGT PYQ) What is 'Emergency Lighting' in public buildings and schools?</div><div class="qa-a"><b>Answer: Battery-backed lights and illuminated 'EXIT' signs that turn on automatically during power failures to guide safe evacuation.</b><br>ବ୍ୟାଖ୍ୟା: ରାତିରେ ଭୂକମ୍ପ ବା ଅଗ୍ନିକାଣ୍ଡ ସମୟରେ ଏହା ଅତ୍ୟନ୍ତ ଉପଯୋଗୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (SSC / Railway PYQ) Which agency in India manages the 'National Database for Emergency Management' (NDEM)?</div><div class="qa-a"><b>Answer: ISRO (NRSC — National Remote Sensing Centre) in collaboration with MHA and NDMA.</b><br>ବ୍ୟାଖ୍ୟା: NDEM ସାଟେଲାଇଟ୍ ଓ GIS ତଥ୍ୟ ପ୍ରଦାନ କରି ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / State Exam PYQ) What is 'Safe School Initiative' (National School Safety Policy Guidelines, 2016) by NDMA?</div><div class="qa-a"><b>Answer: Mandatory guidelines requiring all schools in India to have structural safety, non-structural safety, SDMP, and regular mock drills.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରତି ବିଦ୍ୟାଳୟକୁ ଶିଶୁମାନଙ୍କ ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ନିରାପଦ କରିବା ଏହାର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) What is the golden message of 'Planning Ahead' in Disaster Management?</div><div class="qa-a"><b>Answer: Disasters cannot always be prevented, but through advance planning, safe construction, survival skills, and shared responsibility, their human and economic toll can be drastically reduced.</b><br>ବ୍ୟାଖ୍ୟା: ସତର୍କତା, ପ୍ରସ୍ତୁତି ଓ ସମନ୍ୱୟ ହିଁ ଜୀବନ ରକ୍ଷାର ସର୍ବୋତ୍ତମ ଉପାୟ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>

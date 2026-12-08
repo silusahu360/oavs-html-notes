@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Disaster Management: Becoming a Disaster Manager &amp; Components) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଭୂଗୋଳ ଓ ପରିବେଶ (Disaster Management): ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା — ପରିଚାଳକ ଓ ଉପାଦାନ</h1>
+    <p>Becoming a Disaster Manager &amp; Components of Disaster Management (Prevention, Mitigation, Preparedness, Response, Recovery &amp; Reconstruction) | NCERT + OAVS / SSC / DSSSB PYQs</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ଆଇନ / ଢାଞ୍ଚା (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: BASIC CONCEPTS & DEFINITIONS -->
+  <h2>୧. ବିପଦ, ବିପର୍ଯ୍ୟୟ ଓ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାର ମୌଳିକ ଧାରଣା (Core Concepts)</h2>
+
+  <ul>
+    <li><b>ବିପଦ (Hazard):</b> ଏକ ବିପଜ୍ଜନକ ଘଟଣା, ପଦାର୍ଥ ବା ମାନବୀୟ କାର୍ଯ୍ୟକଳାପ ଯାହା ଜୀବନହାନି, ଆଘାତ, ସମ୍ପତ୍ତି ନଷ୍ଟ, ଜୀବିକା ବାଧା ବା ପରିବେଶ କ୍ଷତି ଘଟାଇପାରେ। ଏହା <mark class="imp">ପ୍ରାକୃତିକ (Natural — ଭୂକମ୍ପ, ବାତ୍ୟା, ବନ୍ୟା, ମରୁଡ଼ି, ଭୂସ୍ଖଳନ, ସୁନାମି)</mark> କିମ୍ବା <mark class="imp">ମାନବକୃତ (Man-made / Anthropogenic — ଶିଳ୍ପ/ରାସାୟନିକ ଦୁର୍ଘଟନା, ତେଲ କ୍ଷରଣ / Oil spill, ଆଣବିକ/ଅଗ୍ନିକାଣ୍ଡ, ଯୁଦ୍ଧ)</mark> ହୋଇପାରେ। <span class="badge">OAVS PYQ</span></li>
+    <li><b>ବିପର୍ଯ୍ୟୟ (Disaster):</b> ଯେତେବେଳେ କୌଣସି ବିପଦ (Hazard) ଏକ <mark class="vvimp">ଅସୁରକ୍ଷିତ ସମ୍ପ୍ରଦାୟ (Vulnerable community)</mark> ଉପରେ ଆଘାତ କରେ — ଯାହାର ମୁକାବିଲା କରିବା ପାଇଁ ସ୍ଥାନୀୟ କ୍ଷମତା (Capacity) ପର୍ଯ୍ୟାପ୍ତ ନଥାଏ — ଏବଂ ବ୍ୟାପକ ଜୀବନ, ସମ୍ପତ୍ତି ଓ ପରିବେଶ କ୍ଷତି ଘଟେ, ତାହାକୁ <b>ବିପର୍ଯ୍ୟୟ (Disaster)</b> କୁହାଯାଏ। <mark class="fact">Disaster = Hazard + Vulnerability − Capacity</mark>।</li>
+    <li><b>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା (Disaster Management - OAVS PYQ):</b> ଜରୁରୀକାଳୀନ ପରିସ୍ଥିତିର ସମସ୍ତ ମାନବୀୟ ଦିଗ ସହିତ ମୁକାବିଲା କରିବା ପାଇଁ <mark class="vvimp">ସମ୍ବଳ ଏବଂ ଦାୟିତ୍ୱର ସଂଗଠନ ଓ ପରିଚାଳନା (Organization and management of resources and responsibilities for dealing with all humanitarian aspects of emergencies)</mark> କୁ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା କୁହାଯାଏ।</li>
+    <li><b>ସେଣ୍ଡାଇ ଢାଞ୍ଚା (Sendai Framework for Disaster Risk Reduction - 2015–2030):</b> <mark class="vvimp">୨୦୧୫ ରୁ ୨୦୩୦</mark> ସମୟ ପାଇଁ ସଦସ୍ୟ ରାଷ୍ଟ୍ରମାନଙ୍କୁ ବିପର୍ଯ୍ୟୟ ଆଶଙ୍କା ହ୍ରାସ (DRR) ପାଇଁ ଠୋସ୍ ପଦକ୍ଷେପ ପ୍ରଦାନ କରେ (ଜାପାନର ସେଣ୍ଡାଇ ଠାରେ ଗୃହୀତ)। <span class="badge">OAVS PYQ</span></li>
+  </ul>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Hazard, Vulnerability, Capacity ଏବଂ Risk ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ</div>
+    <ul>
+      <li><b>ବିପଦ (Hazard):</b> ବନ୍ୟା ବା ଭୂକମ୍ପ ଭଳି ପ୍ରାକୃତିକ ବା ମାନବକୃତ ବିପଦ।</li>
+      <li><b>ସମ୍ବେଦନଶୀଳତା / ଅସୁରକ୍ଷା (Vulnerability):</b> କୌଣସି ବିପଦ ଦ୍ୱାରା ଏକ ସମ୍ପ୍ରଦାୟ ବା ବ୍ୟବସ୍ଥା <mark class="vvimp">କେତେ ପରିମାଣରେ କ୍ଷତିଗ୍ରସ୍ତ (Extent to which a community is likely to be damaged)</mark> ହେବାର ସମ୍ଭାବନା ଅଛି।</li>
+      <li><b>କ୍ଷମତା (Capacity):</b> ବିପଦକୁ ମୁକାବିଲା କରିବା ଓ କ୍ଷତି ସହ୍ୟ କରିବା ପାଇଁ ସମ୍ପ୍ରଦାୟ ବା ସଂସ୍ଥା ପାଖରେ ଥିବା ଶକ୍ତି, ସମ୍ବଳ ଓ ଦକ୍ଷତା।</li>
+      <li><b>ଆଶଙ୍କା (Risk - OAVS PYQ):</b> ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଅଞ୍ଚଳରେ ଓ ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ମଧ୍ୟରେ ଏକ ବିପଦ ଘଟିବା ଯୋଗୁଁ <mark class="vvimp">ପ୍ରତ୍ୟାଶିତ କ୍ଷତିର ପରିମାଣ (Measure of expected losses due to a hazardous event occurring in a given area over a specific time period)</mark>।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 2: BECOMING A DISASTER MANAGER -->
+  <h2>୨. ଜଣେ ବିପର୍ଯ୍ୟୟ ପରିଚାଳକ ହେବା (Becoming a Disaster Manager)</h2>
+
+  <p>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଏକ ବହୁ-ବିଷୟକ (Multidisciplinary) ଓ ଜନକଲ୍ୟାଣକାରୀ କ୍ଷେତ୍ର। ଜଣେ ଦକ୍ଷ ବିପର୍ଯ୍ୟୟ ପରିଚାଳକ (Disaster Manager) ହେବା ପାଇଁ ଶିକ୍ଷାଗତ ଯୋଗ୍ୟତା, ବୈଷୟିକ ଜ୍ଞାନ, ନେତୃତ୍ୱ ଦକ୍ଷତା ଏବଂ କାର୍ଯ୍ୟକ୍ଷେତ୍ରରେ ନିୟୋଜିତ ହେବାର ପଥ ବିଷୟରେ ଜାଣିବା ଆବଶ୍ୟକ:</p>
+
+  <h3>କ. ଆବଶ୍ୟକ ଶିକ୍ଷାଗତ ଯୋଗ୍ୟତା ଓ ପ୍ରଶିକ୍ଷଣ (Education &amp; Training Pathways)</h3>
+  <ul>
+    <li><b>ସ୍ନାତକ ଓ ସ୍ନାତକୋତ୍ତର ସ୍ତର (UG &amp; PG):</b> <mark class="imp">Geography, Environmental Science, Geology, Sociology, Economics, Public Administration, Civil Engineering ବା Social Work</mark> ରେ ସ୍ନାତକ ପରେ <mark class="vvimp">MBA / M.Sc. / MA in Disaster Management</mark> କିମ୍ବା PG Diploma କରାଯାଇପାରେ।</li>
+    <li><b>ପ୍ରମୁଖ ପ୍ରଶିକ୍ଷଣ ଓ ଗବେଷଣା ସଂସ୍ଥା:</b> <mark class="vvimp">NIDM (National Institute of Disaster Management — New Delhi)</mark>, IITs, TISS (Tata Institute of Social Sciences), ଏବଂ ଓଡ଼ିଶାରେ <mark class="vvimp">OSDMA (Odisha State Disaster Management Authority — ବିଶ୍ୱର ପ୍ରଥମ ରାଜ୍ୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ପ୍ରାଧିକରଣ)</mark>। <span class="badge">ODISHA / EXAM IMP</span></li>
+    <li><b>ଜରୁରୀକାଳୀନ ପ୍ରତିକ୍ରିୟା ଓ DRABC ପ୍ରୋଟୋକଲ୍ (OAVS PYQ):</b> ପ୍ରଥମ ସହାୟତା ଓ ଜୀବନ ରକ୍ଷା ପ୍ରକ୍ରିୟାରେ <mark class="vvimp">DRABC</mark> ର ଅର୍ଥ ହେଉଛି — <mark class="fact">Danger, Response, Airway, Breathing, Circulation</mark>। ଉଦ୍ଧାରକାରୀ (Rescuer) ଙ୍କ ବ୍ୟକ୍ତିଗତ ସୁରକ୍ଷା ପାଇଁ <mark class="imp">Helmet, Whistle, Gum-boots</mark> ଇତ୍ୟାଦି ବ୍ୟବହୃତ ହୁଏ।</li>
+  </ul>
+
+  <h3>ଖ. ଜଣେ ବିପର୍ଯ୍ୟୟ ପରିଚାଳକଙ୍କ ମୁଖ୍ୟ ଦକ୍ଷତା ଓ କାର୍ଯ୍ୟକ୍ଷେତ୍ର (Core Skills &amp; Career Roles)</h3>
+  <ul>
+    <li><b>ମୁଖ୍ୟ ଦକ୍ଷତା:</b> ବିପଦ ଓ ଆଶଙ୍କା ମାନଚିତ୍ରଣ (Hazard &amp; Risk Mapping / GIS), ଜରୁରୀକାଳୀନ ଯୋଜନା (<mark class="imp">Emergency Planning — ଭବିଷ୍ୟତର ଆକସ୍ମିକ ପରିସ୍ଥିତି ଓ ପ୍ରାକୃତିକ/ମାନବକୃତ ବିପର୍ଯ୍ୟୟ ପାଇଁ ବ୍ୟବସ୍ଥିତ ପ୍ରସ୍ତୁତି</mark>), Incident Command System (ICS), ଯୋଗାଯୋଗ ଓ ସମନ୍ୱୟ (NGO, NDRF, SDRF, Police, Health, Administration), ଏବଂ ମାନସିକ ସ୍ଥିରତା।</li>
+    <li><b>କାର୍ଯ୍ୟକ୍ଷେତ୍ର:</b> NDMA / SDMA / OSDMA, NDRF / SDRF, ଜିଲ୍ଲା ପ୍ରଶାସନ (DDMA), ଆନ୍ତର୍ଜାତୀୟ ସଂସ୍ଥା (<mark class="imp">UNDRR, IFRC, UNICEF, Red Cross</mark>), କର୍ପୋରେଟ୍ CSR (Business Continuity Planning) ଏବଂ NGO।</li>
+  </ul>
+
+  <!-- SECTION 3: COMPONENTS OF DISASTER MANAGEMENT -->
+  <h2>୩. ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାର ମୁଖ୍ୟ ଉପାଦାନ (Components of Disaster Management Cycle)</h2>
+
+  <p>ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାକୁ ମୁଖ୍ୟତଃ ଦୁଇଟି ବଡ଼ ପର୍ଯ୍ୟାୟରେ ବିଭକ୍ତ କରାଯାଏ: <mark class="vvimp">ବିପର୍ଯ୍ୟୟ ପୂର୍ବ (Pre-Disaster — Prevention, Mitigation, Preparedness)</mark> ଏବଂ <mark class="vvimp">ବିପର୍ଯ୍ୟୟ ସମୟ ଓ ପରବର୍ତ୍ତୀ (During &amp; Post-Disaster — Response, Recovery, Reconstruction)</mark>।</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ଉପାଦାନ (Component)</th>
+          <th style="width: 18%;">ପର୍ଯ୍ୟାୟ</th>
+          <th style="width: 58%;">ଅର୍ଥ ଓ ମୁଖ୍ୟ କାର୍ଯ୍ୟକଳାପ (OAVS / NCERT Key Points)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ନିରାକରଣ (Prevention)</b></td>
+          <td>Pre-Disaster</td>
+          <td>ବିପଦର ପ୍ରଭାବକୁ <mark class="vvimp">ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ଏଡ଼ାଇବା ବା ରୋକିବା (Complete avoidance of adverse impact)</mark> — ଯଥା: ନଦୀବନ୍ଧ ମଜବୁତ୍ କରିବା, ଭୂକମ୍ପପ୍ରବଣ ଅଞ୍ଚଳରେ ଅଟ୍ଟାଳିକା ନିର୍ମାଣ ନିୟମ, ଜଙ୍ଗଲ ସୁରକ୍ଷା।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ପ୍ରଶମନ / ହ୍ରାସ (Mitigation - OAVS PYQ)</b></td>
+          <td>Pre-Disaster</td>
+          <td>ବିପଦର <mark class="vvimp">ତୀବ୍ରତା ଓ କ୍ଷତି କମାଇବା ପାଇଁ ନିଆଯାଉଥିବା ପଦକ୍ଷେପ (Measures taken to reduce the effect of the hazard)</mark> ଏବଂ ବିପଦ ସମ୍ମୁଖୀନ ଉପାଦାନ (Elements exposed to threat) ଉପରେ ଧ୍ୟାନ ଦେବା। (Structural — Cyclone shelters, embankments; Non-structural — Zoning laws, awareness)। <span class="badge">OAVS PYQ</span></td>
+        </tr>
+        <tr>
+          <td><b>୩. ପ୍ରସ୍ତୁତି (Preparedness)</b></td>
+          <td>Pre-Disaster</td>
+          <td>ବିପର୍ଯ୍ୟୟ ଘଟିଲେ କିପରି ଶୀଘ୍ର ଓ ପ୍ରଭାବଶାଳୀ ପ୍ରତିକ୍ରିୟା ଦିଆଯିବ ସେଥିପାଇଁ <mark class="imp">ଅଗୁଆ ପ୍ରସ୍ତୁତି (Early warning systems, Mock drills, Evacuation plans, Stockpiling)</mark> — ଯଥା: ଶ୍ରେଣୀରେ ଭୂକମ୍ପ Mock Drill ("Drop, Cover, Hold")। <span class="badge">OAVS PYQ</span></td>
+        </tr>
+        <tr>
+          <td><b>୪. ପ୍ରତିକ୍ରିୟା (Response)</b></td>
+          <td>During / Immediate Post</td>
+          <td>ବିପର୍ଯ୍ୟୟ ଘଟିବା ତୁରନ୍ତ ପରେ <mark class="vvimp">ଜୀବନ ରକ୍ଷା, ଉଦ୍ଧାର (Search &amp; Rescue), ଜରୁରୀ ଚିକିତ୍ସା, ଖାଦ୍ୟ, ପାନୀୟ ଜଳ ଓ ଅସ୍ଥାୟୀ ଆଶ୍ରୟ</mark> ଯୋଗାଇବା।</td>
+        </tr>
+        <tr>
+          <td><b>୫. ପୁନରୁଦ୍ଧାର (Recovery)</b></td>
+          <td>Post-Disaster</td>
+          <td>କ୍ଷତିଗ୍ରସ୍ତ ଜୀବିକା, ସେବା ଓ ସମ୍ପ୍ରଦାୟର ଜୀବନଧାରଣକୁ <mark class="imp">ସ୍ୱାଭାବିକ ସ୍ଥିତିକୁ ଫେରାଇ ଆଣିବା (Restoring normal living conditions &amp; livelihood)</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୬. ପୁନଃନିର୍ମାଣ (Reconstruction)</b></td>
+          <td>Post-Disaster</td>
+          <td>ଘର, ରାସ୍ତା, ସ୍କୁଲ, ହସ୍ପିଟାଲ ଓ ଭିତ୍ତିଭୂମିକୁ <mark class="vvimp">ପୂର୍ବ ଅପେକ୍ଷା ଅଧିକ ସୁରକ୍ଷିତ ଓ ବିପର୍ଯ୍ୟୟ-ପ୍ରତିରୋଧୀ (Build Back Better — BBB)</mark> ଭାବେ ପୁନଃନିର୍ମାଣ କରିବା।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 4: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୪. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (OAVS TGT PYQ) How is 'Disaster Management' defined in disaster studies?</div><div class="qa-a"><b>Answer: The organisation and management of resources and responsibilities for dealing with all humanitarian aspects of emergencies.</b><br>ବ୍ୟାଖ୍ୟା: ଜରୁରୀକାଳୀନ ସ୍ଥିତିରେ ଜୀବନ ଓ ସମ୍ପତ୍ତି ରକ୍ଷା ପାଇଁ ସମ୍ବଳ ଓ ଦାୟିତ୍ୱର ସୁବ୍ୟବସ୍ଥିତ ପରିଚାଳନାକୁ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (OAVS TGT PYQ) What is defined as a measure of expected losses due to a hazardous event occurring in a given area over a specific time period?</div><div class="qa-a"><b>Answer: Risk (ଆଶଙ୍କା).</b><br>ବ୍ୟାଖ୍ୟା: ବିପଦ, ସମ୍ବେଦନଶୀଳତା ଓ କ୍ଷମତା ଉପରେ ଆଧାର କରି ଆଶଙ୍କା (Risk) ନିର୍ଣ୍ଣୟ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (OAVS TGT PYQ) Which of the following is NOT true for 'Mitigation' in disaster management? (Measures taken to reduce hazard effect; focused on elements exposed to threat; extent to which a community is likely to be damaged)</div><div class="qa-a"><b>Answer: "Extent to which a community is likely to be damaged" (that defines Vulnerability, not Mitigation).</b><br>ବ୍ୟାଖ୍ୟା: Mitigation ର ଅର୍ଥ ବିପଦର ପ୍ରଭାବ କମାଇବା; କ୍ଷତିଗ୍ରସ୍ତ ହେବାର ସମ୍ଭାବନାକୁ Vulnerability କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (OAVS TGT PYQ) What is 'Emergency Planning'?</div><div class="qa-a"><b>Answer: The process of preparing systematically for future contingencies, including major incidents and natural and man-made disasters.</b><br>ବ୍ୟାଖ୍ୟା: ଭବିଷ୍ୟତର ଯେକୌଣସି ବିପଦ ପାଇଁ ପୂର୍ବରୁ ଯୋଜନା ଓ ପ୍ରସ୍ତୁତି କରିବା ହେଉଛି Emergency Planning।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (OAVS TGT PYQ) Which steps lessen the impact of disasters in the disaster management cycle?</div><div class="qa-a"><b>Answer: Preparedness, Response, Recovery, and Reconstruction (along with Prevention and Mitigation).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପୂର୍ବ ଓ ପରବର୍ତ୍ତୀ ପର୍ଯ୍ୟାୟର ଏହି ପଦକ୍ଷେପଗୁଡ଼ିକ କ୍ଷତି କମାଇବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (OAVS TGT PYQ) What is the full form of the first-aid action plan 'DRABC'?</div><div class="qa-a"><b>Answer: Danger, Response, Airway, Breathing, Circulation.</b><br>ବ୍ୟାଖ୍ୟା: ଜରୁରୀକାଳୀନ ସ୍ଥିତିରେ ପ୍ରଥମ ସହାୟତା ଦେବା ସମୟରେ DRABC କ୍ରମ ଅନୁସରଣ କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (OAVS TGT PYQ) What does 'UNDMT' stand for?</div><div class="qa-a"><b>Answer: United Nations Disaster Management Team.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ବିପର୍ଯ୍ୟୟ ସମୟରେ ଜାତିସଂଘର ସମନ୍ୱିତ ସହାୟତା ଦଳକୁ ବୁଝାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (OAVS TGT PYQ) Which of the following is an international organisation for disaster relief? (IFRC, etc.)</div><div class="qa-a"><b>Answer: IFRC (International Federation of Red Cross and Red Crescent Societies).</b><br>ବ୍ୟାଖ୍ୟା: IFRC ବିଶ୍ୱର ସର୍ବବୃହତ ମାନବୀୟ ଓ ବିପର୍ଯ୍ୟୟ ସହାୟତା ନେଟୱାର୍କ ମଧ୍ୟରୁ ଅନ୍ୟତମ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (OAVS TGT PYQ) For which time period does the 'Sendai Framework for Disaster Risk Reduction' provide concrete actions?</div><div class="qa-a"><b>Answer: 2015–2030.</b><br>ବ୍ୟାଖ୍ୟା: ୨୦୧୫ ରେ ସେଣ୍ଡାଇ ଠାରେ ଗୃହୀତ ଏହି ଢାଞ୍ଚା ୨୦୩୦ ପର୍ଯ୍ୟନ୍ତ ବିପର୍ଯ୍ୟୟ ଆଶଙ୍କା ହ୍ରାସ ଲକ୍ଷ୍ୟ ରଖିଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (OAVS TGT PYQ) Which of the following is NOT a geological hazard? (Landslide, Flood, Volcanic eruption, Oil spill)</div><div class="qa-a"><b>Answer: Oil spill (ତେଲ କ୍ଷରଣ — ଏହା ଏକ ମାନବକୃତ / ସାମୁଦ୍ରିକ ପ୍ରଦୂଷଣ ବିପଦ).</b><br>ବ୍ୟାଖ୍ୟା: ଭୂସ୍ଖଳନ ଓ ଆଗ୍ନେୟଗିରି ଉଦ୍‌ଗୀରଣ ଭୂତାତ୍ତ୍ୱିକ ବିପଦ (Geological hazards)।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (OAVS TGT PYQ) "Drop down on your knee. Cover your head, neck and face by going under the table" — this drill is for which disaster?</div><div class="qa-a"><b>Answer: Earthquake (ଭୂକମ୍ପ — Drop, Cover, and Hold).</b><br>ବ୍ୟାଖ୍ୟା: ଭୂକମ୍ପ ସମୟରେ ପଡ଼ୁଥିବା ବସ୍ତୁରୁ ନିଜକୁ ରକ୍ଷା କରିବା ପାଇଁ ଏହି Mock drill କରାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (OAVS TGT PYQ) Which disaster is closely associated with a 'storm surge'?</div><div class="qa-a"><b>Answer: Tropical Cyclone (କ୍ରାନ୍ତୀୟ ବାତ୍ୟା).</b><br>ବ୍ୟାଖ୍ୟା: ବାତ୍ୟା ସମୟରେ ପ୍ରବଳ ପବନ ଓ ନିମ୍ନଚାପ ଯୋଗୁଁ ସମୁଦ୍ର ଜଳ ଉପକୂଳକୁ ମାଡ଼ିଆସିବାକୁ Storm surge କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (OAVS TGT PYQ) Harbour waves are also known as what?</div><div class="qa-a"><b>Answer: Tsunamis (ସୁନାମି — ଜାପାନୀ ଶବ୍ଦ 'Tsu' = ବନ୍ଦର ଓ 'Nami' = ତରଙ୍ଗ).</b><br>ବ୍ୟାଖ୍ୟା: ସମୁଦ୍ର ତଳେ ଭୂକମ୍ପ ବା ଆଗ୍ନେୟଗିରି ଉଦ୍‌ଗୀରଣ ଯୋଗୁଁ ସୁନାମି ତରଙ୍ଗ ସୃଷ୍ଟି ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (OAVS TGT PYQ) Two of the major natural hazards frequently faced by Bengal (West Bengal) are:</div><div class="qa-a"><b>Answer: Cyclones and Floods (ବାତ୍ୟା ଏବଂ ବନ୍ୟା).</b><br>ବ୍ୟାଖ୍ୟା: ବଙ୍ଗୋପସାଗରୀୟ ବାତ୍ୟା ଓ ନଦୀ ବନ୍ୟା ପଶ୍ଚିମବଙ୍ଗ ଓ ଓଡ଼ିଶାର ପ୍ରମୁଖ ବିପଦ।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (OAVS TGT PYQ) Which equipment is NOT used by a rescuer for personal safety during rescue operations?</div><div class="qa-a"><b>Answer: Non-protective/improper items (whereas Helmet, Whistle, and Gum-boots are essential personal equipment for rescuers).</b><br>ବ୍ୟାଖ୍ୟା: ଉଦ୍ଧାରକାରୀଙ୍କ ସୁରକ୍ଷା ପାଇଁ Helmet, Whistle, Gum-boots ଓ Gloves ବ୍ୟବହୃତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (SSC / TGT PYQ) Which Act in India provides the statutory framework for Disaster Management at National, State, and District levels?</div><div class="qa-a"><b>Answer: Disaster Management Act, 2005.</b><br>ବ୍ୟାଖ୍ୟା: ୨୦୦୫ ମସିହାର ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ଆଇନ ଅଧୀନରେ NDMA, SDMA ଓ DDMA ଗଠିତ ହୋଇଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / Railway PYQ) Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA)?</div><div class="qa-a"><b>Answer: The Prime Minister of India (ପ୍ରଧାନମନ୍ତ୍ରୀ).</b><br>ବ୍ୟାଖ୍ୟା: NDMA ର ସଭାପତି ପ୍ରଧାନମନ୍ତ୍ରୀ ଏବଂ ରାଜ୍ୟ ସ୍ତରରେ SDMA ର ସଭାପତି ମୁଖ୍ୟମନ୍ତ୍ରୀ ହୋଇଥାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / DSSSB PYQ) Who chairs the District Disaster Management Authority (DDMA) in a district?</div><div class="qa-a"><b>Answer: The District Collector / District Magistrate (ଜିଲ୍ଲାପାଳ).</b><br>ବ୍ୟାଖ୍ୟା: ଜିଲ୍ଲା ସ୍ତରରେ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାର ମୁଖ୍ୟ ସମନ୍ୱୟକାରୀ ଜିଲ୍ଲାପାଳ ହୋଇଥାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (Odisha / SSC PYQ) Which state set up the first State Disaster Management Authority in India after the 1999 Super Cyclone?</div><div class="qa-a"><b>Answer: Odisha — OSDMA (Odisha State Disaster Management Authority).</b><br>ବ୍ୟାଖ୍ୟା: ୧୯୯୯ ମହାବାତ୍ୟା ପରେ ଓଡ଼ିଶାରେ OSDMA ପ୍ରତିଷ୍ଠା ହୋଇଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (SSC / Railway PYQ) What does 'NDRF' stand for?</div><div class="qa-a"><b>Answer: National Disaster Response Force (established under the DM Act, 2005).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ସମୟରେ ବିଶେଷଜ୍ଞ ଉଦ୍ଧାର କାର୍ଯ୍ୟ ପାଇଁ NDRF ବାହିନୀ କାର୍ଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (SSC / TGT PYQ) What is the difference between a 'Hazard' and a 'Disaster'?</div><div class="qa-a"><b>Answer: A hazard is a dangerous event or condition with potential to cause harm; it becomes a disaster when it strikes a vulnerable community exceeding its coping capacity.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରତ୍ୟେକ ବିପଦ ବିପର୍ଯ୍ୟୟ ନୁହେଁ, କିନ୍ତୁ ଅସୁରକ୍ଷିତ ଅଞ୍ଚଳରେ ବଡ଼ କ୍ଷତି ଘଟାଇଲେ ତାହା ବିପର୍ଯ୍ୟୟ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / Railway PYQ) What is 'Vulnerability' in disaster studies?</div><div class="qa-a"><b>Answer: The degree to which a community, structure, or region is susceptible to damaging effects of a hazard.</b><br>ବ୍ୟାଖ୍ୟା: ଦୁର୍ବଳ ଘର, ଦାରିଦ୍ର୍ୟ ଓ ସଚେତନତା ଅଭାବ ସମ୍ବେଦନଶୀଳତା (Vulnerability) ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / DSSSB PYQ) What is 'Capacity' in disaster risk reduction?</div><div class="qa-a"><b>Answer: The combination of all strengths, attributes, and resources available within a community to manage and reduce disaster risks.</b><br>ବ୍ୟାଖ୍ୟା: ତାଲିମ, ଆଶ୍ରୟସ୍ଥଳ ଓ ସଚେତନତା ସମ୍ପ୍ରଦାୟର କ୍ଷମତା ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (SSC / TGT PYQ) What is 'Prevention' in the disaster management cycle?</div><div class="qa-a"><b>Answer: Activities aimed at completely avoiding the adverse impact of hazards and related disasters.</b><br>ବ୍ୟାଖ୍ୟା: ବିପଦର ପ୍ରଭାବକୁ ସମ୍ପୂର୍ଣ୍ଣ ରୋକିବା ହେଉଛି Prevention।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / Railway PYQ) What is the difference between 'Structural' and 'Non-structural' mitigation measures?</div><div class="qa-a"><b>Answer: Structural mitigation involves physical construction (embankments, cyclone shelters, earthquake-resistant buildings); Non-structural involves policies, land-use zoning, early warning, and public awareness.</b><br>ବ୍ୟାଖ୍ୟା: ଉଭୟ ମିଶି ବିପର୍ଯ୍ୟୟ କ୍ଷତି କମାନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / State Exam PYQ) What does 'Preparedness' involve in disaster management?</div><div class="qa-a"><b>Answer: Knowledge and capacities developed to effectively anticipate, respond to, and recover from hazard impacts (e.g., early warning, mock drills, emergency stockpiles).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପୂର୍ବରୁ ପ୍ରସ୍ତୁତ ରହିଲେ ଜୀବନହାନି କମ୍ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (SSC / TGT PYQ) What is the 'Response' phase of disaster management?</div><div class="qa-a"><b>Answer: Actions taken immediately before, during, or directly after a disaster to save lives, reduce health impacts, ensure public safety, and meet basic subsistence needs.</b><br>ବ୍ୟାଖ୍ୟା: ଉଦ୍ଧାର (Search &amp; Rescue), ଚିକିତ୍ସା ଓ ରିଲିଫ୍ ଏହି ପର୍ଯ୍ୟାୟରେ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (SSC / Railway PYQ) What is the 'Recovery' phase in disaster management?</div><div class="qa-a"><b>Answer: Restoring and improving livelihoods, services, and living conditions of a disaster-affected community.</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପରେ ଜୀବନଜୀବିକାକୁ ସ୍ୱାଭାବିକ କରିବା Recovery ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (DSSSB / TGT PYQ) What is meant by 'Build Back Better' (BBB) during reconstruction?</div><div class="qa-a"><b>Answer: Rebuilding infrastructure and communities after a disaster so they are more resilient and less vulnerable to future hazards than before.</b><br>ବ୍ୟାଖ୍ୟା: ପୁନଃନିର୍ମାଣ ସମୟରେ ଅଧିକ ମଜବୁତ୍ ଓ ସୁରକ୍ଷିତ ଢାଞ୍ଚା ଗଢ଼ିବା BBB ର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / TGT PYQ) Which national institute in India provides training, research, and capacity building in disaster management?</div><div class="qa-a"><b>Answer: NIDM (National Institute of Disaster Management, New Delhi).</b><br>ବ୍ୟାଖ୍ୟା: NIDM ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ପ୍ରଶିକ୍ଷଣ ଓ ଗବେଷଣାର ପ୍ରମୁଖ ଜାତୀୟ ସଂସ୍ଥା।</div></div>
+    <div class="qa-card"><div class="qa-q">31. (SSC / Railway PYQ) Which meteorological agency in India issues warnings for tropical cyclones and severe weather?</div><div class="qa-a"><b>Answer: IMD (India Meteorological Department — founded in 1875, headquarters in New Delhi).</b><br>ବ୍ୟାଖ୍ୟା: IMD ର ସଠିକ୍ ଚେତାବନୀ ବାତ୍ୟା ସମୟରେ ଜୀବନ ରକ୍ଷା କରିବାରେ ବଡ଼ ଭୂମିକା ନିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (SSC / State Exam PYQ) Which agency monitors earthquakes and seismic zones in India?</div><div class="qa-a"><b>Answer: NCS (National Center for Seismology) under the Ministry of Earth Sciences, along with IMD.</b><br>ବ୍ୟାଖ୍ୟା: ଭାରତକୁ ଭୂକମ୍ପ ପ୍ରବଣତା ଅନୁଯାୟୀ Zones II, III, IV, ଏବଂ V ରେ ବିଭକ୍ତ କରାଯାଇଛି (Zone V ସର୍ବାଧିକ ସକ୍ରିୟ)।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (DSSSB / TGT PYQ) Which seismic zone in India is the most seismically active and vulnerable to severe earthquakes?</div><div class="qa-a"><b>Answer: Zone V (including parts of Himalayas, North-East India, Kachchh in Gujarat, and Andaman &amp; Nicobar).</b><br>ବ୍ୟାଖ୍ୟା: Zone V ଅଞ୍ଚଳରେ ଭୂକମ୍ପ-ପ୍ରତିରୋଧୀ ନିର୍ମାଣ (Earthquake-resistant structures) ଅତ୍ୟନ୍ତ ଜରୁରୀ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (SSC / TGT PYQ) What is a 'Cloudburst'?</div><div class="qa-a"><b>Answer: Extremely heavy rainfall over a localized area in a short duration (typically &gt;100 mm in an hour), often causing flash floods and landslides in hilly regions.</b><br>ବ୍ୟାଖ୍ୟା: ହିମାଳୟ ଓ ପାର୍ବତ୍ୟ ଅଞ୍ଚଳରେ ମେଘଫଟା ବର୍ଷା (Cloudburst) ହଠାତ୍ ବନ୍ୟା ଓ ଭୂସ୍ଖଳନ ସୃଷ୍ଟି କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / Railway PYQ) What is a 'Flash Flood'?</div><div class="qa-a"><b>Answer: A sudden, rapid, and extreme flood occurring within a few hours of intense rainfall, dam failure, or cloudburst.</b><br>ବ୍ୟାଖ୍ୟା: ଏଥିରେ ସତର୍କତା ପାଇଁ ଖୁବ୍ କମ୍ ସମୟ ମିଳେ।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / State Exam PYQ) What are the three main types of 'Drought' (ମରୁଡ଼ି)?</div><div class="qa-a"><b>Answer: Meteorological Drought (rainfall deficiency), Hydrological Drought (decline in surface/groundwater levels), and Agricultural Drought (insufficient soil moisture for crops).</b><br>ବ୍ୟାଖ୍ୟା: ମରୁଡ଼ି ଏକ ଧୀର ଓ ଦୀର୍ଘକାଳୀନ ବିପର୍ଯ୍ୟୟ (Creeping disaster) ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (DSSSB / TGT PYQ) What is a 'Landslide' and what are its major triggers?</div><div class="qa-a"><b>Answer: Downward movement of rock, debris, or earth down a slope; triggered by heavy rainfall, earthquakes, deforestation, or road cutting on steep slopes.</b><br>ବ୍ୟାଖ୍ୟା: ପାର୍ବତ୍ୟ ଅଞ୍ଚଳରେ ଜଙ୍ଗଲ କ୍ଷୟ ଓ ଢାଲ କାଟିବା ଭୂସ୍ଖଳନ ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / TGT PYQ) Which gas leaked in the 'Bhopal Gas Tragedy' (December 1984), a major industrial disaster in India?</div><div class="qa-a"><b>Answer: MIC (Methyl Isocyanate).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଭାରତର ଇତିହାସରେ ଏକ ଭୟଙ୍କର ରାସାୟନିକ ଓ ଶିଳ୍ପ ବିପର୍ଯ୍ୟୟ ଥିଲା।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (SSC / Railway PYQ) What is 'GIS' and 'Remote Sensing' used for in disaster management?</div><div class="qa-a"><b>Answer: Mapping hazard zones, monitoring floods/cyclones/forest fires, assessing damage, and planning rescue and relief routes.</b><br>ବ୍ୟାଖ୍ୟା: ଅତ୍ୟାଧୁନିକ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ବିପର୍ଯ୍ୟୟ ପରିଚାଳନାକୁ ଅଧିକ ଦ୍ରୁତ ଓ ସଠିକ୍ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / State Exam PYQ) What is 'Community-Based Disaster Management' (CBDM)?</div><div class="qa-a"><b>Answer: Involving local communities in assessing their own risks, preparing disaster plans, and conducting response/recovery because locals are the 'first responders'.</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ସମୟରେ ସ୍ଥାନୀୟ ଲୋକ ଓ ସ୍ୱେଚ୍ଛାସେବୀ (Aapda Mitra) ହିଁ ପ୍ରଥମେ ସହାୟତା କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (DSSSB / TGT PYQ) What is an 'Early Warning System' (EWS)?</div><div class="qa-a"><b>Answer: An integrated system of hazard monitoring, forecasting, and communication that enables timely action before a hazard strikes.</b><br>ବ୍ୟାଖ୍ୟା: ସଠିକ୍ ଓ ସମୟୋପଯୋଗୀ ସୂଚନା ଲୋକଙ୍କୁ ନିରାପଦ ସ୍ଥାନକୁ ଯିବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / TGT PYQ) Which natural phenomenon in the Pacific Ocean causes large ocean waves triggered by undersea earthquakes?</div><div class="qa-a"><b>Answer: Tsunami (ସୁନାମି).</b><br>ବ୍ୟାଖ୍ୟା: ସୁନାମି ସମୟରେ ଗଭୀର ସମୁଦ୍ରରେ ତରଙ୍ଗର ବେଗ ଅଧିକ ଓ ଉଚ୍ଚତା କମ୍ ଥାଏ, କିନ୍ତୁ ଅଗଭୀର ଉପକୂଳରେ ଏହାର ଉଚ୍ଚତା ବହୁତ ବଢ଼ିଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (SSC / Railway PYQ) Which scale is commonly used to measure the 'Magnitude' (energy released) of an earthquake?</div><div class="qa-a"><b>Answer: Richter Scale (and Moment Magnitude Scale — Mw); intensity of damage is measured by the Mercalli Scale.</b><br>ବ୍ୟାଖ୍ୟା: Magnitude ଭୂକମ୍ପର ଶକ୍ତିକୁ ଏବଂ Intensity କ୍ଷତିର ତୀବ୍ରତାକୁ ବୁଝାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / State Exam PYQ) What is the point inside the Earth where an earthquake originates called, and what is the point directly above it on the surface called?</div><div class="qa-a"><b>Answer: Focus (Hypocentre) inside the Earth; Epicentre directly above on the Earth's surface.</b><br>ବ୍ୟାଖ୍ୟା: Epicentre ନିକଟରେ ଭୂକମ୍ପର କମ୍ପନ ସର୍ବାଧିକ ଅନୁଭୂତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (DSSSB / TGT PYQ) Which academic disciplines help prepare a student for a career as a Disaster Manager?</div><div class="qa-a"><b>Answer: Geography, Environmental Science, Geology, Sociology, Economics, Public Administration, Civil Engineering, and specialized Disaster Management courses (MBA/M.Sc./MA).</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ବୈଷୟିକ ଓ ସାମାଜିକ ଉଭୟ ଜ୍ଞାନ ଆବଶ୍ୟକ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / TGT PYQ) What is 'Business Continuity Planning' (BCP) in disaster management?</div><div class="qa-a"><b>Answer: Planning by organisations and institutions to ensure essential functions and services continue during and after a disruption or disaster.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ସଂସ୍ଥାଗୁଡ଼ିକୁ ଆର୍ଥିକ ଓ କାର୍ଯ୍ୟକ୍ଷମ କ୍ଷତିରୁ ରକ୍ଷା କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (SSC / Railway PYQ) Which UN agency coordinates global disaster risk reduction and the Sendai Framework?</div><div class="qa-a"><b>Answer: UNDRR (United Nations Office for Disaster Risk Reduction).</b><br>ବ୍ୟାଖ୍ୟା: UNDRR ବିଶ୍ୱସ୍ତରରେ ବିପର୍ଯ୍ୟୟ ଆଶଙ୍କା ହ୍ରାସ କାର୍ଯ୍ୟକ୍ରମକୁ ସମନ୍ୱିତ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / State Exam PYQ) What is a 'Mock Drill' in school and community disaster preparedness?</div><div class="qa-a"><b>Answer: A simulated practice exercise of emergency procedures (like evacuation or 'Drop, Cover, Hold') to build readiness and reduce panic.</b><br>ବ୍ୟାଖ୍ୟା: ନିୟମିତ Mock Drill ଛାତ୍ରଛାତ୍ରୀ ଓ ନାଗରିକଙ୍କୁ ସତର୍କ ଓ ଦକ୍ଷ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (DSSSB / TGT PYQ) Why is coastal mangrove plantation (like in Odisha and Sundarbans) an effective disaster mitigation measure?</div><div class="qa-a"><b>Answer: Mangroves act as a natural bio-shield that absorbs wave energy and reduces the impact of storm surges and cyclones.</b><br>ବ୍ୟାଖ୍ୟା: ହେନ୍ତାଳ ବନ ଉପକୂଳକୁ ବାତ୍ୟା ଓ ଜୁଆର ମାଡ଼ରୁ ସୁରକ୍ଷା ଦିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / TGT PYQ) What is 'NDMA' and who heads it?</div><div class="qa-a"><b>Answer: National Disaster Management Authority; headed by the Prime Minister of India.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଜାତୀୟ ସ୍ତରରେ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ନୀତି ଓ ମାର୍ଗଦର୍ଶିକା ପ୍ରସ୍ତୁତ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (SSC / Railway PYQ) What is 'SDMA' and who is its ex-officio chairperson?</div><div class="qa-a"><b>Answer: State Disaster Management Authority; headed by the Chief Minister of the State.</b><br>ବ୍ୟାଖ୍ୟା: ରାଜ୍ୟ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା ପ୍ରାଧିକରଣ ରାଜ୍ୟର ନୀତି ଓ ପ୍ରସ୍ତୁତି କାର୍ଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (SSC / State Exam PYQ) What does 'DDMA' stand for?</div><div class="qa-a"><b>Answer: District Disaster Management Authority (headed by the District Collector/Magistrate).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଜିଲ୍ଲା ସ୍ତରରେ ଜରୁରୀକାଳୀନ ଯୋଜନା ଓ ସମନ୍ୱୟ କାର୍ଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (DSSSB / TGT PYQ) What is the main objective of 'Disaster Risk Reduction' (DRR)?</div><div class="qa-a"><b>Answer: To prevent new disaster risks, reduce existing risks, and manage residual risk, thereby strengthening resilience and sustainable development.</b><br>ବ୍ୟାଖ୍ୟା: ବିପର୍ଯ୍ୟୟ କ୍ଷତି କମାଇ ସ୍ଥାୟୀ ବିକାଶ ରକ୍ଷା କରିବା DRR ର ମୂଳ ଉଦ୍ଦେଶ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / TGT PYQ) Which type of hazard is caused by human actions or technological failures?</div><div class="qa-a"><b>Answer: Man-made / Anthropogenic / Technological Hazard (e.g., industrial chemical leaks, oil spills, fires, nuclear accidents).</b><br>ବ୍ୟାଖ୍ୟା: ସୁରକ୍ଷା ନିୟମ ପାଳନ ଓ ସତର୍କତା ଦ୍ୱାରା ଏଗୁଡ଼ିକୁ ରୋକାଯାଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) Why is disaster management integrated into school and teacher training curricula?</div><div class="qa-a"><b>Answer: To build early awareness, safety habits, and community resilience among students and society from a young age.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷକ ଓ ଛାତ୍ରଛାତ୍ରୀ ସଚେତନ ହେଲେ ସମଗ୍ର ସମାଜ ବିପର୍ଯ୍ୟୟ ମୁକାବିଲା ପାଇଁ ପ୍ରସ୍ତୁତ ହୁଏ।</div></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ସମ୍ବଳ ଭାବେ ଜନସାଧାରଣ (People as Resource) | TGT / DSSSB / SSC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 24.5px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ଅର୍ଥନୀତି (Economics — NCERT Class 9): ସମ୍ବଳ ଭାବେ ଜନସାଧାରଣ (People as Resource)</h1>
+    <p>Economic &amp; Non-Economic Activities, Population, Education, Health &amp; Unemployment/Employment | + 55 PYQ One-Liners (English Q &amp; Odia Explanation)</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ଯୋଜନା / ତଥ୍ୟାଙ୍କ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1: ECONOMIC & NON-ECONOMIC ACTIVITIES -->
+  <h2>୧. ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ ବନାମ ଅଣ-ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ (Economic vs Non-Economic Activities)</h2>
+
+  <p><b>'ସମ୍ବଳ ଭାବେ ଜନସାଧାରଣ' (People as Resource)</b> ଅର୍ଥ କାର୍ଯ୍ୟରତ ଲୋକଙ୍କ ବର୍ତ୍ତମାନର ଉତ୍ପାଦନ କ୍ଷମତା ଓ ଦକ୍ଷତାକୁ ଦୃଷ୍ଟିରେ ରଖି ଜନସଂଖ୍ୟାକୁ ଏକ <mark class="vvimp">ସକାରାତ୍ମକ ସମ୍ବଳ (Positive Asset / Human Capital)</mark> ଭାବେ ବୁଝିବା। ଯେତେବେଳେ ଶିକ୍ଷା, ତାଲିମ ଓ ସ୍ୱାସ୍ଥ୍ୟସେବାରେ ନିବେଶ କରାଯାଏ, ସେତେବେଳେ ଏହା ଦେଶର ଜାତୀୟ ଆୟ ଓ ଉତ୍ପାଦନ ବଢ଼ାଏ। <span class="badge">NCERT CLASS 9</span></p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Market Activities vs Non-Market Activities</div>
+    <ul>
+      <li><b>ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ (Economic Activities):</b> ଯେଉଁ କାର୍ଯ୍ୟଗୁଡ଼ିକ ଦେଶର <mark class="vvimp">ଜାତୀୟ ଆୟ (National Income)</mark> ରେ ମୂଲ୍ୟ ଯୋଗ କରନ୍ତି, ସେଗୁଡ଼ିକୁ ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ କୁହାଯାଏ। ଏହାର ଦୁଇଟି ଭାଗ:
+        <ul>
+          <li><b>ବଜାର କାର୍ଯ୍ୟକଳାପ (Market Activities):</b> ବେତନ ବା ଲାଭ (Pay or profit) ଉଦ୍ଦେଶ୍ୟରେ କରାଯାଉଥିବା କାର୍ଯ୍ୟ — ଦ୍ରବ୍ୟ ବା ସେବା ଉତ୍ପାଦନ (ଯଥା: ଶିକ୍ଷକତା, ଡାକ୍ତରୀ, କାରଖାନାରେ କାମ, ଦୋକାନୀ) ।</li>
+          <li><b>ଅ-ବଜାର କାର୍ଯ୍ୟକଳାପ (Non-Market Activities):</b> <mark class="vvimp">ନିଜ ବ୍ୟବହାର ବା ଆତ୍ମ-ନିର୍ବାହ (Self-consumption)</mark> ପାଇଁ କରାଯାଉଥିବା ଉତ୍ପାଦନ (ଯଥା: ନିଜ ଘର ଖାଇବା ପାଇଁ ଚାଷ ବା ପନିପରିବା ଉତ୍ପାଦନ, ସ୍ଥିର ସମ୍ପତ୍ତିର ଆତ୍ମ-ଉତ୍ପାଦନ) ।</li>
+        </ul>
+      </li>
+      <li><b>ଅଣ-ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ (Non-Economic Activities):</b> ଯେଉଁ କାର୍ଯ୍ୟଗୁଡ଼ିକ <mark class="vvimp">ଆର୍ଥିକ ପାରିଶ୍ରମିକ ବା ଲାଭ ବିନା</mark> ସ୍ନେହ, କର୍ତ୍ତବ୍ୟ, ଧର୍ମ ବା ସାମାଜିକ ସେବା ପାଇଁ କରାଯାଏ ଏବଂ <mark class="fact">ଜାତୀୟ ଆୟରେ ଗଣାଯାଏ ନାହିଁ</mark> — ଯଥା: ମା' ଘରେ ରୋଷେଇ କରିବା, ପିଲାଙ୍କ ଯତ୍ନ ନେବା, ସ୍ୱେଚ୍ଛାସେବୀ ସେବା।</li>
+    </ul>
+  </div>
+
+  <h3>ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପର ୩ଟି ମୁଖ୍ୟ କ୍ଷେତ୍ର (3 Sectors of Economic Activities)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">କ୍ଷେତ୍ର (Sector)</th>
+          <th style="width: 76%;">ଅନ୍ତର୍ଭୁକ୍ତ କାର୍ଯ୍ୟକଳାପ ଓ ବୈଶିଷ୍ଟ୍ୟ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ପ୍ରାଥମିକ କ୍ଷେତ୍ର (Primary Sector)</b></td>
+          <td>ପ୍ରକୃତିରୁ ସିଧାସଳଖ ସମ୍ବଳ ସଂଗ୍ରହ — <mark class="imp">କୃଷି (Agriculture), ବନୀକରଣ (Forestry), ପଶୁପାଳନ (Animal Husbandry), ମତ୍ସ୍ୟ ଚାଷ (Fishing), କୁକୁଡ଼ା ପାଳନ, ଖଣି ଖନନ (Mining) ଓ କ୍ୱାରିଂ</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ର (Secondary Sector)</b></td>
+          <td>ପ୍ରାଥମିକ କ୍ଷେତ୍ରର ଦ୍ରବ୍ୟକୁ ପ୍ରକ୍ରିୟାକରଣ କରି ନୂଆ ଦ୍ରବ୍ୟ ପ୍ରସ୍ତୁତ କରିବା — <mark class="vvimp">ଉତ୍ପାଦନ ଶିଳ୍ପ (Manufacturing)</mark> ଓ ନିର୍ମାଣ।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ତୃତୀୟକ କ୍ଷେତ୍ର (Tertiary Sector)</b></td>
+          <td>କୌଣସି କଞ୍ଚାମାଲ ନୁହେଁ ବରଂ <mark class="vvimp">ସେବା (Services)</mark> ପ୍ରଦାନ କରେ ଏବଂ ପ୍ରାଥମିକ ଓ ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ରକୁ ସହାୟତା କରେ — <mark class="imp">ବାଣିଜ୍ୟ, ପରିବହନ, ଯୋଗାଯୋଗ, ବ୍ୟାଙ୍କିଙ୍ଗ୍, ବୀମା, ଶିକ୍ଷା, ସ୍ୱାସ୍ଥ୍ୟ, ପର୍ଯ୍ୟଟନ ଓ IT/ସେବା</mark>।</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 2: POPULATION AS A RESOURCE -->
+  <h2>୨. ଜନସଂଖ୍ୟା: ଏକ ଦାୟିତ୍ୱ ନା ଏକ ସମ୍ବଳ? (Population as a Resource)</h2>
+
+  <ul>
+    <li>ବହୁ ଜନସଂଖ୍ୟାକୁ କେବଳ ଏକ ବୋଝ ବା ଦାୟିତ୍ୱ (Liability) ଭାବିବା ଠିକ୍ ନୁହେଁ। <mark class="vvimp">ଶିକ୍ଷା, ତାଲିମ ଓ ସ୍ୱାସ୍ଥ୍ୟସେବା</mark> ମାଧ୍ୟମରେ ଜନସଂଖ୍ୟାର ଗୁଣବତ୍ତା ବଢ଼ାଇଲେ ଏହା <mark class="vvimp">ମାନବ ପୁଞ୍ଜି (Human Capital)</mark> ରେ ପରିଣତ ହୁଏ।</li>
+    <li>ଭୌତିକ ପୁଞ୍ଜି (Physical Capital — ଯନ୍ତ୍ର, କୋଠା) ଅପେକ୍ଷା <mark class="imp">ମାନବ ପୁଞ୍ଜି ଶ୍ରେଷ୍ଠ</mark>, କାରଣ ଜମି ଓ ପୁଞ୍ଜିକୁ ମନୁଷ୍ୟ ହିଁ ବ୍ୟବହାର କରିପାରେ; ନିଜେ ଜମି ବା ପୁଞ୍ଜି ନିଜକୁ ବ୍ୟବହାର କରିପାରେ ନାହିଁ (ଯଥା: ଜାପାନ ପ୍ରାକୃତିକ ସମ୍ବଳର ଅଭାବ ସତ୍ତ୍ୱେ ମାନବ ସମ୍ବଳ ବଳରେ ବିକଶିତ ହୋଇଛି) । <span class="badge">MOST ASKED</span></li>
+    <li>ଜନସଂଖ୍ୟାର ଗୁଣବତ୍ତା ମୁଖ୍ୟତଃ <mark class="vvimp">ସାକ୍ଷରତା/ଶିକ୍ଷା ହାର, ଲୋକଙ୍କ ସ୍ୱାସ୍ଥ୍ୟ ଓ ଆୟୁଷ (Life Expectancy), ଏବଂ ଦେଶର ଲୋକଙ୍କ ଦକ୍ଷତା (Skill Formation)</mark> ଉପରେ ନିର୍ଭର କରେ।</li>
+  </ul>
+
+  <!-- SECTION 3: EDUCATION -->
+  <h2>୩. ଶିକ୍ଷା (Role of Education in Human Capital Formation)</h2>
+
+  <ul>
+    <li><b>ଶିକ୍ଷାର ଅର୍ଥନୈତିକ ଓ ସାମାଜିକ ମୂଲ୍ୟ:</b> ଶିକ୍ଷା ବ୍ୟକ୍ତିର <mark class="vvimp">ଆୟ (Income), ଉତ୍ପାଦନଶୀଳତା ଓ ସାମାଜିକ ମର୍ଯ୍ୟାଦା</mark> ବଢ଼ାଏ; ଏହା କେବଳ ବ୍ୟକ୍ତି ପାଇଁ ନୁହେଁ ବରଂ ସମାଜ ଓ ଦେଶ ପାଇଁ ମଧ୍ୟ ଲାଭଦାୟକ (ସକାରାତ୍ମକ ବାହ୍ୟ ପ୍ରଭାବ / Positive externality) ।</li>
+    <li><b>ଭାରତରେ ଶିକ୍ଷା ବିକାଶର ପ୍ରମୁଖ ପଦକ୍ଷେପ (NCERT Class 9):</b>
+      <ul>
+        <li><mark class="vvimp">ସର୍ବ ଶିକ୍ଷା ଅଭିଯାନ (SSA):</mark> ୬ ରୁ ୧୪ ବର୍ଷ ବୟସର ସମସ୍ତ ଶିଶୁଙ୍କୁ ପ୍ରାଥମିକ ଶିକ୍ଷା ପ୍ରଦାନ କରିବା ଲକ୍ଷ୍ୟ।</li>
+        <li><mark class="vvimp">ପିଏମ୍ ପୋଷଣ / ମଧ୍ୟାହ୍ନ ଭୋଜନ ଯୋଜନା (Mid-Day Meal / PM POSHAN):</mark> ବିଦ୍ୟାଳୟରେ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଉପସ୍ଥାନ (Attendance) ବଢ଼ାଇବା, ପିଲାଙ୍କୁ ସ୍କୁଲରେ ଧରି ରଖିବା (Retention) ଏବଂ <mark class="imp">ପୁଷ୍ଟି ସ୍ଥିତି (Nutritional status)</mark> ସୁଧାରିବା ପାଇଁ। <span class="badge">MOST ASKED</span></li>
+        <li><b>ନବୋଦୟ ବିଦ୍ୟାଳୟ (Navodaya Vidyalayas):</b> ଗ୍ରାମାଞ୍ଚଳର ପ୍ରତିଭାବାନ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଉନ୍ନତମାନର ଆବାସିକ ବିଦ୍ୟାଳୟ।</li>
+        <li><b>ବୃତ୍ତିଗତ ଶିକ୍ଷା (Vocational Streams):</b> ବିଦ୍ୟାଳୟ ସ୍ତରରେ ବୃତ୍ତିଗତ ଶିକ୍ଷା ବଢ଼ାଇ ଅଧିକ ଲୋକଙ୍କୁ କର୍ମସଂସ୍ଥାନ ଉପଯୋଗୀ ଦକ୍ଷତା ପ୍ରଦାନ କରିବା।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 4: HEALTH -->
+  <h2>୪. ସ୍ୱାସ୍ଥ୍ୟ (Role of Health in Human Capital Formation)</h2>
+
+  <ul>
+    <li><b>ସ୍ୱାସ୍ଥ୍ୟ କାହିଁକି ଜରୁରୀ?</b> ଜଣେ ସୁସ୍ଥ ବ୍ୟକ୍ତି ହିଁ ନିଜର ସମ୍ପୂର୍ଣ୍ଣ ଦକ୍ଷତା ସହିତ କାମ କରି ଉତ୍ପାଦନ ଓ ଆୟ ବଢ଼ାଇପାରିବେ। <mark class="vvimp">"Health is wealth" / ସୁସ୍ଥ ଶ୍ରମଶକ୍ତି ହିଁ ଦେଶର ପ୍ରକୃତ ସମ୍ପଦ</mark>। ଅସୁସ୍ଥ ଲୋକ ଅର୍ଥନୀତି ପାଇଁ ଏକ ବୋଝ ହୋଇଯାଆନ୍ତି।</li>
+    <li><b>ଭାରତରେ ସ୍ୱାସ୍ଥ୍ୟସେବାର ସଫଳତା ଓ ଲକ୍ଷ୍ୟ:</b>
+      <ul>
+        <li><mark class="fact">ଆୟୁଷ (Life Expectancy)</mark> ବଢ଼ି ୬୭ ବର୍ଷରୁ ଅଧିକ ହୋଇଛି; <mark class="fact">ଶିଶୁ ମୃତ୍ୟୁ ହାର (Infant Mortality Rate - IMR)</mark> ଏବଂ <mark class="fact">ଜନ୍ମ ହାର ଓ ମୃତ୍ୟୁ ହାର</mark> କମିଛି।</li>
+        <li><mark class="vvimp">ଜାତୀୟ ସ୍ୱାସ୍ଥ୍ୟ ମିଶନ (National Health Mission - NHM)</mark> ମାଧ୍ୟମରେ ପ୍ରାଥମିକ, ଦ୍ୱିତୀୟକ ଓ ତୃତୀୟକ ସ୍ୱାସ୍ଥ୍ୟସେବା ସୁଦୃଢ଼ କରାଯାଇଛି।</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- SECTION 5: UNEMPLOYMENT & EMPLOYMENT -->
+  <h2>୫. ନିଯୁକ୍ତି ଏବଂ ବେକାରୀ (Employment &amp; Unemployment - NCERT Class 9)</h2>
+
+  <p><b>ବେକାରୀ (Unemployment) କ'ଣ?</b> ଯେତେବେଳେ <mark class="vvimp">ପ୍ରଚଳିତ ମଜୁରୀ ହାରରେ (at the prevailing wage rates) କାମ କରିବାକୁ ଇଚ୍ଛୁକ ଓ ସକ୍ଷମ ବ୍ୟକ୍ତି କାମ ପାଆନ୍ତି ନାହିଁ</mark>, ତାହାକୁ ବେକାରୀ କୁହାଯାଏ। (ଭାରତରେ ସାଧାରଣତଃ <mark class="fact">୧୫ ରୁ ୫୯ ବର୍ଷ</mark> ବୟସ ବର୍ଗକୁ କାର୍ଯ୍ୟକ୍ଷମ ଜନସଂଖ୍ୟା ଧରାଯାଏ; ଯେଉଁମାନେ କାମ କରିବାକୁ ଚାହାଁନ୍ତି ନାହିଁ — ଯଥା: ଗୃହିଣୀ, ଛାତ୍ରଛାତ୍ରୀ, ବୃଦ୍ଧ — ସେମାନଙ୍କୁ ବେକାର ଗଣାଯାଏ ନାହିଁ) । <span class="badge">MOST ASKED</span></p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ଗ୍ରାମାଞ୍ଚଳ ଓ ସହରାଞ୍ଚଳ ବେକାରୀର ପ୍ରକାରଭେଦ (NCERT Class 9)</div>
+    <ul>
+      <li><b>୧. ଋତୁକାଳୀନ ବେକାରୀ (Seasonal Unemployment):</b> ବର୍ଷର କେତେକ ନିର୍ଦ୍ଦିଷ୍ଟ ମାସରେ କାମ ମିଳେ ଓ ବାକି ସମୟରେ କାମ ନଥାଏ। ଏହା ମୁଖ୍ୟତଃ <mark class="vvimp">ଗ୍ରାମାଞ୍ଚଳ / କୃଷି କ୍ଷେତ୍ର (Rural / Agriculture)</mark> ରେ ଦେଖାଯାଏ (ବୁଣିବା ଓ ଅମଳ ସମୟରେ କାମ ଥାଏ, ଅନ୍ୟ ସମୟରେ କମ୍ ଥାଏ) ।</li>
+      <li><b>୨. ପ୍ରଚ୍ଛନ୍ନ ବା ଛଦ୍ମ ବେକାରୀ (Disguised Unemployment):</b> ଯେତେ ଲୋକ କାମରେ ଲାଗିଛନ୍ତି, ପ୍ରକୃତରେ ସେତିକି ଲୋକଙ୍କ ଆବଶ୍ୟକତା ନଥାଏ — <mark class="vvimp">ଅତିରିକ୍ତ ଲୋକଙ୍କୁ ହଟାଇଦେଲେ ମଧ୍ୟ ମୋଟ ଉତ୍ପାଦନ (Total output) କମେ ନାହିଁ</mark> (ଯଥା: ୫ ଜଣ ଲୋକଙ୍କ କାମ ଆବଶ୍ୟକ ଥିବା ଏକ ଛୋଟ ଚାଷଜମିରେ ୮ ଜଣ ପରିବାର ସଦସ୍ୟ କାମ କରିବା — ଏଠାରେ ୩ ଜଣ ପ୍ରଚ୍ଛନ୍ନ ବେକାର) । ଏହା ମଧ୍ୟ ମୁଖ୍ୟତଃ <mark class="imp">ଗ୍ରାମାଞ୍ଚଳ / କୃଷି</mark> ରେ ଦେଖାଯାଏ। <span class="badge">MOST ASKED</span></li>
+      <li><b>୩. ଶିକ୍ଷିତ ବେକାରୀ (Educated Unemployment):</b> ମାଟ୍ରିକ୍, ସ୍ନାତକ ବା ପୋଷ୍ଟ-ଗ୍ରାଜୁଏଟ୍ ଡିଗ୍ରୀ ଥିବା ଶିକ୍ଷିତ ଯୁବକ-ଯୁବତୀ ଉପଯୁକ୍ତ ଚାକିରି ନପାଇବା। ଏହା ମୁଖ୍ୟତଃ <mark class="vvimp">ସହରାଞ୍ଚଳ (Urban areas)</mark> ରେ ଏକ ବଡ଼ ସମସ୍ୟା।</li>
+    </ul>
+  </div>
+
+  <ul>
+    <li><b>ବେକାରୀର ପ୍ରଭାବ ଓ କର୍ମସଂସ୍ଥାନ:</b> ବେକାରୀ ଦ୍ୱାରା ମାନବ ସମ୍ବଳର ଅପଚୟ ହୁଏ, ଦାରିଦ୍ର୍ୟ ଓ ନିରାଶା ବଢ଼େ, ଅର୍ଥନୀତିର ଅଭିବୃଦ୍ଧି କମେ। କୃଷିର ବୈବିଧୀକରଣ (Horticulture, Dairy, Poultry, Sericulture), କ୍ଷୁଦ୍ର ଓ କୁଟୀର ଶିଳ୍ପ, ଏବଂ ସେବା କ୍ଷେତ୍ରର ବିକାଶ ଦ୍ୱାରା କର୍ମସଂସ୍ଥାନ ସୃଷ୍ଟି ହୁଏ।</li>
+  </ul>
+
+  <!-- SECTION 6: 55 ENGLISH ONE-LINERS WITH ODIA EXPLANATIONS -->
+  <h2>୬. SSC, Railway, DSSSB ଓ ରାଜ୍ୟ TGT ପରୀକ୍ଷା ପାଇଁ ୫୫ଟି One-Liner ପ୍ରଶ୍ନ (English) ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. (SSC / TGT PYQ) What does the term 'People as Resource' mean in NCERT Class 9 Economics?</div><div class="qa-a"><b>Answer: A way of referring to a country's working people in terms of their existing productive skills and abilities (human capital).</b><br>ବ୍ୟାଖ୍ୟା: ଜନସଂଖ୍ୟାକୁ କେବଳ ବୋଝ ନଭାବି ଶିକ୍ଷା, ତାଲିମ ଓ ସ୍ୱାସ୍ଥ୍ୟ ମାଧ୍ୟମରେ ଦେଶର ଉତ୍ପାଦନଶୀଳ ସମ୍ବଳରେ ପରିଣତ କରିବା ଏହାର ଅର୍ଥ।</div></div>
+    <div class="qa-card"><div class="qa-q">2. (SSC / Railway PYQ) Which two components are essential for turning population into 'Human Capital'?</div><div class="qa-a"><b>Answer: Education (and skill training) and Health.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷା ଓ ସ୍ୱାସ୍ଥ୍ୟରେ ନିବେଶ କରି ଲୋକଙ୍କ ଦକ୍ଷତା ଓ କାର୍ଯ୍ୟକ୍ଷମତା ବଢ଼ାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">3. (DSSSB / TGT PYQ) Why is Human Capital considered superior to other resources like land and physical capital?</div><div class="qa-a"><b>Answer: Because human resource can make use of land and capital, whereas land and capital cannot become useful on their own.</b><br>ବ୍ୟାଖ୍ୟା: ଜାପାନ ଭଳି ଦେଶ ପ୍ରାକୃତିକ ସମ୍ବଳ ନଥାଇ ମଧ୍ୟ ମାନବ ସମ୍ବଳ ବଳରେ ବିକଶିତ ହୋଇଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">4. (SSC / TGT PYQ) What is the difference between 'Market Activities' and 'Non-Market Activities'?</div><div class="qa-a"><b>Answer: Market activities involve remuneration (pay or profit) for producing goods/services; Non-market activities are production for self-consumption.</b><br>ବ୍ୟାଖ୍ୟା: ଉଭୟ କାର୍ଯ୍ୟ ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ ଅଟନ୍ତି ଏବଂ ଜାତୀୟ ଆୟରେ ମୂଲ୍ୟ ଯୋଗ କରନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">5. (SSC / State Exam PYQ) Which of the following is a 'Non-Economic Activity': A teacher teaching in school, a doctor treating patients, or a mother cooking food for her family?</div><div class="qa-a"><b>Answer: A mother cooking food for her family (done out of love/duty without economic remuneration; not counted in national income).</b><br>ବ୍ୟାଖ୍ୟା: ଅର୍ଥନୈତିକ ପାରିଶ୍ରମିକ ବା ଲାଭ ବିନା କରାଯାଉଥିବା କାର୍ଯ୍ୟକୁ ଅଣ-ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">6. (SSC / Railway PYQ) Into which three sectors are economic activities broadly classified?</div><div class="qa-a"><b>Answer: Primary Sector, Secondary Sector, and Tertiary Sector.</b><br>ବ୍ୟାଖ୍ୟା: କୃଷି-ଖଣି ପ୍ରାଥମିକ, ଉତ୍ପାଦନ-ନିର୍ମାଣ ଦ୍ୱିତୀୟକ ଏବଂ ସେବା କ୍ଷେତ୍ର ତୃତୀୟକ କ୍ଷେତ୍ର ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">7. (SSC / TGT PYQ) Which of the following activities belongs to the 'Primary Sector': Agriculture, Forestry, Animal Husbandry, Fishing, Poultry farming, Mining, or Quarrying?</div><div class="qa-a"><b>Answer: All of these belong to the Primary Sector.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରକୃତିରୁ ସିଧାସଳଖ ସମ୍ବଳ ସଂଗ୍ରହ କରୁଥିବା କାର୍ଯ୍ୟଗୁଡ଼ିକ ପ୍ରାଥମିକ କ୍ଷେତ୍ର ଅନ୍ତର୍ଭୁକ୍ତ।</div></div>
+    <div class="qa-card"><div class="qa-q">8. (OAVS TGT PYQ) Which of the following is NOT included in the 'services sector' in an economy? (Real Estate, Automobile, Communications, Defence)</div><div class="qa-a"><b>Answer: Automobile (it is a manufacturing / secondary sector activity).</b><br>ବ୍ୟାଖ୍ୟା: Real Estate, Communications ଓ Defence ତୃତୀୟକ ବା ସେବା କ୍ଷେତ୍ର ଅନ୍ତର୍ଭୁକ୍ତ।</div></div>
+    <div class="qa-card"><div class="qa-q">9. (SSC / DSSSB PYQ) What are the two main determinants of the quality of a country's population?</div><div class="qa-a"><b>Answer: Literacy rate / education and health of a person indicated by life expectancy and skill formation.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷିତ ଓ ସୁସ୍ଥ ଜନସଂଖ୍ୟା ଅର୍ଥନୀତିକୁ ଦ୍ରୁତ ଗତିରେ ଆଗକୁ ନିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">10. (SSC / TGT PYQ) What is the primary objective of the 'Mid-Day Meal' (PM POSHAN) scheme in schools?</div><div class="qa-a"><b>Answer: To encourage attendance and retention of children in schools and improve their nutritional status.</b><br>ବ୍ୟାଖ୍ୟା: ମଧ୍ୟାହ୍ନ ଭୋଜନ ଯୋଜନା ଶିକ୍ଷା ଓ ପୁଷ୍ଟି ଉଭୟକୁ ପ୍ରୋତ୍ସାହିତ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">11. (SSC / Railway PYQ) What does 'IMR' (Infant Mortality Rate) measure?</div><div class="qa-a"><b>Answer: The death of a child under one year of age per 1,000 live births in a year.</b><br>ବ୍ୟାଖ୍ୟା: ଉନ୍ନତ ସ୍ୱାସ୍ଥ୍ୟସେବା ଦ୍ୱାରା IMR ହ୍ରାସ ପାଏ ଏବଂ ଜୀବନ ପ୍ରତ୍ୟାଶା (Life expectancy) ବଢ଼େ।</div></div>
+    <div class="qa-card"><div class="qa-q">12. (SSC / TGT PYQ) When is a person considered 'unemployed' in economics?</div><div class="qa-a"><b>Answer: When a person who is willing to work at the going (prevailing) wages cannot find a job.</b><br>ବ୍ୟାଖ୍ୟା: କାମ କରିବାକୁ ଇଚ୍ଛୁକ ଓ ସକ୍ଷମ ଥାଇ ମଧ୍ୟ କାମ ନମିଳିଲେ ତାହାକୁ ବେକାରୀ କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">13. (SSC / Railway / TGT PYQ) What is 'Disguised Unemployment' (ପ୍ରଚ୍ଛନ୍ନ ବେକାରୀ)?</div><div class="qa-a"><b>Answer: A situation where more people are employed on a job than actually required, so removing the extra workers does not reduce total output.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ମୁଖ୍ୟତଃ କୃଷି ଓ ଗ୍ରାମାଞ୍ଚଳରେ ଦେଖାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">14. (SSC / DSSSB PYQ) What is 'Seasonal Unemployment' (ଋତୁକାଳୀନ ବେକାରୀ)?</div><div class="qa-a"><b>Answer: Unemployment that occurs during certain months or seasons of the year when work is unavailable (common in agriculture/rural areas).</b><br>ବ୍ୟାଖ୍ୟା: ଫସଲ ବୁଣା ଓ ଅମଳ ଋତୁ ବାହାରେ କୃଷି ଶ୍ରମିକମାନେ ବେକାର ହୁଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">15. (SSC / TGT PYQ) In which areas is 'Educated Unemployment' a major problem?</div><div class="qa-a"><b>Answer: Urban areas (ସହରାଞ୍ଚଳ).</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷିତ ଯୁବକ-ଯୁବତୀଙ୍କ ସଂଖ୍ୟା ଅନୁପାତରେ ଉପଯୁକ୍ତ ନିଯୁକ୍ତି ସୁଯୋଗ କମ୍ ଥିବାରୁ ଏହା ଦେଖାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">16. (SSC / State Exam PYQ) Which age group is generally considered the working-age population in India?</div><div class="qa-a"><b>Answer: 15 to 59 years.</b><br>ବ୍ୟାଖ୍ୟା: ଏହି ବୟସ ବର୍ଗର ଲୋକମାନେ ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପରେ ମୁଖ୍ୟ ଭାଗ ନିଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">17. (SSC / Railway PYQ) Are children below 15 years, housewives doing household chores, and retired elderly persons considered 'unemployed'?</div><div class="qa-a"><b>Answer: No, because they are not part of the active labour force seeking employment at prevailing wages.</b><br>ବ୍ୟାଖ୍ୟା: ବେକାରୀ ଗଣନାରେ କେବଳ ଶ୍ରମଶକ୍ତି (Labour force) ର କାମ ଖୋଜୁଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ନିଆଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">18. (SSC / TGT PYQ) How does unemployment negatively impact the economy?</div><div class="qa-a"><b>Answer: It leads to wastage of human resources, increases economic overload/dependence, lowers living standards, and causes social frustration.</b><br>ବ୍ୟାଖ୍ୟା: କାମ ନପାଇଲେ ଯୁବକମାନେ ଅର୍ଥନୀତି ପାଇଁ ସମ୍ବଳ ବଦଳରେ ବୋଝ ହୋଇଯାଆନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">19. (SSC / Railway PYQ) Which sector in India has traditionally absorbed the largest share of the workforce, though its share in GDP is lower?</div><div class="qa-a"><b>Answer: Primary Sector (Agriculture).</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରଚ୍ଛନ୍ନ ବେକାରୀ କମାଇବା ପାଇଁ କୃଷିରୁ ଶିଳ୍ପ ଓ ସେବା କ୍ଷେତ୍ରକୁ ନିଯୁକ୍ତି ସ୍ଥାନାନ୍ତର ଆବଶ୍ୟକ।</div></div>
+    <div class="qa-card"><div class="qa-q">20. (DSSSB / TGT PYQ) What are some key non-farm activities in villages that help diversify rural employment?</div><div class="qa-a"><b>Answer: Dairy farming, poultry, horticulture, sericulture, small manufacturing, and rural transport/services.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଗ୍ରାମାଞ୍ଚଳର ଋତୁକାଳୀନ ଓ ପ୍ରଚ୍ଛନ୍ନ ବେକାରୀ କମାଇବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">21. (SSC / TGT PYQ) What is the role of 'Sarva Shiksha Abhiyan' (SSA)?</div><div class="qa-a"><b>Answer: A time-bound initiative of Central and State governments in partnership with local bodies to achieve universalization of elementary education.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରତ୍ୟେକ ଶିଶୁକୁ ଗୁଣାତ୍ମକ ପ୍ରାଥମିକ ଶିକ୍ଷା ଦେବା ଏହାର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">22. (SSC / Railway PYQ) How does 'Literacy' benefit an individual?</div><div class="qa-a"><b>Answer: It opens doors to better employment opportunities, higher income, informed decision-making, and social mobility.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷା ମଣିଷର ଆତ୍ମବିଶ୍ୱାସ ଓ ଉତ୍ପାଦନ କ୍ଷମତା ବଢ଼ାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">23. (SSC / State Exam PYQ) What is 'Life Expectancy' (ଆୟୁଷ)?</div><div class="qa-a"><b>Answer: The average number of years a person is expected to live at birth under prevailing mortality conditions.</b><br>ବ୍ୟାଖ୍ୟା: ସ୍ୱାସ୍ଥ୍ୟସେବା ଓ ପୁଷ୍ଟିର ଉନ୍ନତି ଯୋଗୁଁ ଆୟୁଷ ବଢ଼େ।</div></div>
+    <div class="qa-card"><div class="qa-q">24. (DSSSB / TGT PYQ) Why is 'Skill Development' important alongside formal degrees?</div><div class="qa-a"><b>Answer: Because practical and vocational skills match industry needs and increase employability.</b><br>ବ୍ୟାଖ୍ୟା: ଦକ୍ଷତା ବିକାଶ ଶିକ୍ଷିତ ବେକାରୀ ସମସ୍ୟା କମାଇବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">25. (SSC / TGT PYQ) What is 'Self-Consumption' in economic activities?</div><div class="qa-a"><b>Answer: Producing goods (like food grains or vegetables on one's own land) for one's own household use rather than selling in the market.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଏକ Non-market economic activity ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">26. (SSC / Railway PYQ) Which country in East Asia is cited in NCERT Class 9 as an example of investing in people despite lacking natural resources?</div><div class="qa-a"><b>Answer: Japan.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷା ଓ ସ୍ୱାସ୍ଥ୍ୟରେ ନିବେଶ କରି ଜାପାନ ବିଶ୍ୱର ଏକ ବିକଶିତ ଅର୍ଥନୀତି ହୋଇପାରିଛି।</div></div>
+    <div class="qa-card"><div class="qa-q">27. (SSC / State Exam PYQ) What does 'NHM' stand for in India's healthcare sector?</div><div class="qa-a"><b>Answer: National Health Mission (comprising NRHM and NUHM).</b><br>ବ୍ୟାଖ୍ୟା: ଗ୍ରାମୀଣ ଓ ସହରାଞ୍ଚଳରେ ସ୍ୱାସ୍ଥ୍ୟସେବା ଉପଲବ୍ଧ କରାଇବା NHM ର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">28. (DSSSB / TGT PYQ) How does good health contribute to 'National Income'?</div><div class="qa-a"><b>Answer: Healthy workers take fewer sick leaves, work with higher efficiency and productivity, and contribute more to total economic output.</b><br>ବ୍ୟାଖ୍ୟା: ସୁସ୍ଥ ଜନସଂଖ୍ୟା ଅର୍ଥନୈତିକ ଅଭିବୃଦ୍ଧିର ଏକ ପ୍ରମୁଖ ଶକ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">29. (SSC / TGT PYQ) What is 'Gross Enrolment Ratio' (GER) in education?</div><div class="qa-a"><b>Answer: Total enrolment in a specific level of education (primary, secondary, higher education) expressed as a percentage of the eligible official school-age population.</b><br>ବ୍ୟାଖ୍ୟା: ଉଚ୍ଚଶିକ୍ଷାରେ GER ବଢ଼ିଲେ ଦେଶର ଦକ୍ଷ ମାନବ ସମ୍ବଳ ବଢ଼େ।</div></div>
+    <div class="qa-card"><div class="qa-q">30. (SSC / Railway PYQ) Which scheme provides 100 days of wage employment per financial year to rural households in India?</div><div class="qa-a"><b>Answer: MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act, 2005).</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଗ୍ରାମୀଣ ବେକାରୀ ଓ ଦାରିଦ୍ର୍ୟ ହ୍ରାସରେ ସାହାଯ୍ୟ କରେ।</div></div>
+  </div>
+
+    <div class="qa-card"><div class="qa-q">31. (SSC / TGT PYQ) What is the difference between 'Physical Capital' and 'Human Capital'?</div><div class="qa-a"><b>Answer: Physical capital consists of tangible produced assets like machinery, buildings, and tools; Human capital consists of knowledge, skills, health, and ability embodied in people.</b><br>ବ୍ୟାଖ୍ୟା: ଭୌତିକ ସମ୍ପତ୍ତିକୁ କାର୍ଯ୍ୟକ୍ଷମ କରିବା ପାଇଁ ମାନବ ପୁଞ୍ଜି ଅପରିହାର୍ଯ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">32. (DSSSB / TGT PYQ) Why does education have 'positive externalities' for society as a whole?</div><div class="qa-a"><b>Answer: Because educated citizens improve public health, civic awareness, innovation, and overall economic growth beyond their own individual earnings.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷାର ଲାଭ କେବଳ ବ୍ୟକ୍ତିଗତ ନୁହେଁ ବରଂ ସାମାଜିକ ମଧ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">33. (SSC / Railway PYQ) Which of the following is an example of a 'Market Activity'? (A doctor working in a hospital, A father teaching his own child at home, A woman doing household chores)</div><div class="qa-a"><b>Answer: A doctor working in a hospital (performed for pay/salary in the market).</b><br>ବ୍ୟାଖ୍ୟା: ବେତନ ବା ପାରିଶ୍ରମିକ ବଦଳରେ କରାଯାଉଥିବା କାର୍ଯ୍ୟ Market Activity ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">34. (SSC / State Exam PYQ) Which of the following is an example of a 'Non-Market Activity'? (Growing wheat for family consumption, Selling vegetables in market, Working as an engineer)</div><div class="qa-a"><b>Answer: Growing wheat for family consumption (production for self-consumption).</b><br>ବ୍ୟାଖ୍ୟା: ନିଜ ପରିବାରର ବ୍ୟବହାର ପାଇଁ ଉତ୍ପାଦନ କରାଯାଉଥିବାରୁ ଏହା Non-market economic activity ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">35. (SSC / TGT PYQ) Why is 'Disguised Unemployment' also called 'Hidden Unemployment'?</div><div class="qa-a"><b>Answer: Because workers appear to be employed on the farm/enterprise, but their marginal productivity is zero or near zero.</b><br>ବ୍ୟାଖ୍ୟା: ସେମାନଙ୍କୁ ହଟାଇଲେ ମଧ୍ୟ ଉତ୍ପାଦନରେ କୌଣସି କ୍ଷତି ହୁଏ ନାହିଁ।</div></div>
+    <div class="qa-card"><div class="qa-q">36. (SSC / Railway PYQ) Which type of unemployment is common among graduates and postgraduates in cities?</div><div class="qa-a"><b>Answer: Educated Unemployment (ଶିକ୍ଷିତ ବେକାରୀ).</b><br>ବ୍ୟାଖ୍ୟା: ଦକ୍ଷତା ଓ ବଜାର ଚାହିଦା ମଧ୍ୟରେ ଫରକ ଥିବାରୁ ଶିକ୍ଷିତ ଯୁବକ-ଯୁବତୀ ବେକାରୀ ସମ୍ମୁଖୀନ ହୁଅନ୍ତି।</div></div>
+    <div class="qa-card"><div class="qa-q">37. (DSSSB / TGT PYQ) How does 'Elementary Education' universalization help reduce inequality?</div><div class="qa-a"><b>Answer: By giving children from all socio-economic backgrounds equal foundational skills and opportunities for future advancement.</b><br>ବ୍ୟାଖ୍ୟା: ପ୍ରାରମ୍ଭିକ ଶିକ୍ଷା ସମାନ ସୁଯୋଗ ସୃଷ୍ଟି କରିବାର ପ୍ରମୁଖ ମାଧ୍ୟମ।</div></div>
+    <div class="qa-card"><div class="qa-q">38. (SSC / State Exam PYQ) What is 'Vocational Education' (ବୃତ୍ତିଗତ ଶିକ୍ଷା)?</div><div class="qa-a"><b>Answer: Job-oriented skill training designed to prepare learners for specific trades, technical occupations, or self-employment.</b><br>ବ୍ୟାଖ୍ୟା: ଏହା ଯୁବକମାନଙ୍କୁ ଶୀଘ୍ର କର୍ମସଂସ୍ଥାନ ପାଇବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">39. (SSC / TGT PYQ) Which of the following is a 'Tertiary Sector' activity? (Mining, Dairy farming, Banking &amp; Insurance, Brick making)</div><div class="qa-a"><b>Answer: Banking and Insurance (ସେବା କ୍ଷେତ୍ର / Tertiary sector).</b><br>ବ୍ୟାଖ୍ୟା: ଖଣି ଓ ଡାଏରୀ ପ୍ରାଥମିକ କ୍ଷେତ୍ର ଏବଂ ଇଟା ତିଆରି ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ର ଅନ୍ତର୍ଭୁକ୍ତ।</div></div>
+    <div class="qa-card"><div class="qa-q">40. (SSC / Railway PYQ) How does investment in 'Health' benefit a family?</div><div class="qa-a"><b>Answer: It prevents loss of working days, saves medical expenses, improves earning capacity, and ensures higher quality of life.</b><br>ବ୍ୟାଖ୍ୟା: ସୁସ୍ଥ ପରିବାର ଆର୍ଥିକ ଓ ସାମାଜିକ ଭାବେ ଅଧିକ ସୁରକ୍ଷିତ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">41. (DSSSB / TGT PYQ) Why are 'Navodaya Vidyalayas' established in rural India?</div><div class="qa-a"><b>Answer: To provide quality modern education (often residential) to talented children predominantly from rural areas regardless of family income.</b><br>ବ୍ୟାଖ୍ୟା: ଗ୍ରାମାଞ୍ଚଳର ମେଧାବୀ ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଉନ୍ନତ ଶିକ୍ଷା ଦେବା ଏହାର ଲକ୍ଷ୍ୟ।</div></div>
+    <div class="qa-card"><div class="qa-q">42. (SSC / TGT PYQ) What does 'Labour Force' mean in employment statistics?</div><div class="qa-a"><b>Answer: All persons aged 15 years and above who are either employed or actively seeking/available for work.</b><br>ବ୍ୟାଖ୍ୟା: କାମ କରୁଥିବା ଓ କାମ ଖୋଜୁଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ମିଶାଇ Labour Force କୁହାଯାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">43. (SSC / State Exam PYQ) What is the relationship between 'Human Capital' and 'Economic Growth'?</div><div class="qa-a"><b>Answer: Higher human capital leads to higher labour productivity, innovation, and faster economic growth.</b><br>ବ୍ୟାଖ୍ୟା: ଶିକ୍ଷିତ ଓ ଦକ୍ଷ ଶ୍ରମଶକ୍ତି ଦ୍ୱାରା ଜାତୀୟ ଆୟ ଓ ଉତ୍ପାଦନ ବଢ଼େ।</div></div>
+    <div class="qa-card"><div class="qa-q">44. (SSC / Railway PYQ) Why is 'Seasonal Unemployment' more visible in rainfed agriculture?</div><div class="qa-a"><b>Answer: Because farming depends on monsoon seasons, leaving little agricultural work during off-seasons where irrigation is lacking.</b><br>ବ୍ୟାଖ୍ୟା: ଜଳସେଚନ ଓ ବହୁ-ଫସଲ ବ୍ୟବସ୍ଥା ଋତୁକାଳୀନ ବେକାରୀ କମାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">45. (DSSSB / TGT PYQ) What happens when surplus agricultural workers move into non-farm jobs like small rural enterprises?</div><div class="qa-a"><b>Answer: Disguised unemployment decreases, farm productivity per worker rises, and rural household income increases.</b><br>ବ୍ୟାଖ୍ୟା: କୃଷି ଉପରେ ଅତ୍ୟଧିକ ଚାପ କମିଲେ ଅର୍ଥନୀତି ସନ୍ତୁଳିତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">46. (SSC / TGT PYQ) What is 'Gender Gap in Literacy' and why is closing it important?</div><div class="qa-a"><b>Answer: The difference between male and female literacy rates; educating women improves family health, child education, and economic development.</b><br>ବ୍ୟାଖ୍ୟା: ମହିଳା ଶିକ୍ଷା ସାମାଜିକ ଓ ଅର୍ଥନୈତିକ ବିକାଶର ଏକ ପ୍ରମୁଖ ମାପକାଠି।</div></div>
+    <div class="qa-card"><div class="qa-q">47. (SSC / State Exam PYQ) What is 'Infant Mortality Rate' trend when healthcare and maternal nutrition improve?</div><div class="qa-a"><b>Answer: It declines (decreases), reflecting better medical care, sanitation, and maternal/child health.</b><br>ବ୍ୟାଖ୍ୟା: ଶିଶୁ ମୃତ୍ୟୁ ହାର କମିବା ସ୍ୱାସ୍ଥ୍ୟସେବାର ଉନ୍ନତିକୁ ଦର୍ଶାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">48. (SSC / Railway PYQ) Which two sectors of the economy depend on the 'Primary Sector' for raw materials?</div><div class="qa-a"><b>Answer: Secondary Sector (manufacturing/processing) and indirectly Tertiary Sector (transport/trade of agricultural/mineral goods).</b><br>ବ୍ୟାଖ୍ୟା: ଅର୍ଥନୀତିର ତିନୋଟି କ୍ଷେତ୍ର ପରସ୍ପର ସହିତ ସଂଯୁକ୍ତ।</div></div>
+    <div class="qa-card"><div class="qa-q">49. (DSSSB / TGT PYQ) What does 'Skill India / Kaushal Vikas' aim to achieve?</div><div class="qa-a"><b>Answer: Equipping youth with industry-relevant vocational skills to improve employment and entrepreneurship opportunities.</b><br>ବ୍ୟାଖ୍ୟା: ଦକ୍ଷତା ବିକାଶ ଯୁବକଙ୍କୁ ଆତ୍ମନିର୍ଭରଶୀଳ କରିବାରେ ସାହାଯ୍ୟ କରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">50. (SSC / TGT PYQ) Why is 'People as Resource' an optimistic view of population?</div><div class="qa-a"><b>Answer: Because instead of viewing people merely as consumers/burden, it emphasizes developing their productive potential through education and health.</b><br>ବ୍ୟାଖ୍ୟା: ସଠିକ୍ ନିବେଶ ଦ୍ୱାରା ଜନସଂଖ୍ୟା ଦେଶର ସର୍ବଶ୍ରେଷ୍ଠ ସମ୍ପଦ ହୋଇପାରେ।</div></div>
+    <div class="qa-card"><div class="qa-q">51. (SSC / State Exam PYQ) Which activity is NOT an economic activity? (Selling fish in market, Teaching in a college, Doing charity/voluntary social work for free, Manufacturing shoes)</div><div class="qa-a"><b>Answer: Doing charity / voluntary social work for free.</b><br>ବ୍ୟାଖ୍ୟା: ବିନା ପାରିଶ୍ରମିକ ବା ଲାଭରେ କରାଯାଉଥିବା ସେବା Non-economic activity ଅଟେ।</div></div>
+    <div class="qa-card"><div class="qa-q">52. (SSC / Railway PYQ) What is the main difference between 'Economic' and 'Non-Economic' activities?</div><div class="qa-a"><b>Answer: Economic activities generate income/value in the economy and are undertaken for livelihood/profit; Non-economic activities are done for social, emotional, or charitable reasons without economic return.</b><br>ବ୍ୟାଖ୍ୟା: ଜାତୀୟ ଆୟ ଗଣନାରେ କେବଳ ଅର୍ଥନୈତିକ କାର୍ଯ୍ୟକଳାପ ଅନ୍ତର୍ଭୁକ୍ତ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">53. (DSSSB / TGT PYQ) How does 'Nutrition' relate to 'Education' in NCERT's 'People as Resource'?</div><div class="qa-a"><b>Answer: Proper nutrition improves children's physical and cognitive development, concentration, and school attendance.</b><br>ବ୍ୟାଖ୍ୟା: ପିଏମ୍ ପୋଷଣ (Mid-Day Meal) ଏହି ଦିଗରେ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଭୂମିକା ନିଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">54. (SSC / TGT PYQ) Which type of unemployment occurs when workers are employed on a farm where 6 people are working but 4 could do the same work?</div><div class="qa-a"><b>Answer: Disguised Unemployment (2 workers are in disguised unemployment).</b><br>ବ୍ୟାଖ୍ୟା: ଅତିରିକ୍ତ ଶ୍ରମିକଙ୍କ ସୀମାନ୍ତ ଉତ୍ପାଦନଶୀଳତା ଶୂନ୍ୟ ରହେ।</div></div>
+    <div class="qa-card"><div class="qa-q">55. (SSC / TGT / State Exam PYQ) What is the central message of the chapter 'People as Resource'?</div><div class="qa-a"><b>Answer: Investing in education, skill training, and healthcare transforms population into productive human capital, driving sustainable economic growth and reducing unemployment.</b><br>ବ୍ୟାଖ୍ୟା: ମାନବ ସମ୍ବଳର ବିକାଶ ହିଁ ଦେଶର ପ୍ରକୃତ ଓ ସ୍ଥାୟୀ ବିକାଶର ଚାବିକାଠି।</div></div>
+  </div>
+</div>
+</body>
+</html>
