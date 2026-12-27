@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ନାଗରିକ ବିଜ୍ଞାନ (Civics) - ସଂଘବାଦ (Federalism) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ନାଗରିକ ବିଜ୍ଞାନ (Civics): ସଂଘବାଦ (Federalism)</h1>
+    <p>ସମ୍ପୂର୍ଣ୍ଣ ନୋଟ୍ସ + NCERT Class 10 &amp; 11 + ସହଜ ଉଦାହରଣ + ବହିର ୩୦ଟି MCQ + One-Liners | TGT / DSSSB Social Studies</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ବର୍ଷ / ସୂଚୀ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2>୧. ସଂଘବାଦ କ'ଣ? ଏବଂ ଏକକାତ୍ମକ ଶାସନ ସହିତ ପାର୍ଥକ୍ୟ (Federalism vs Unitary Government)</h2>
+
+  <p><b>ସଂଘବାଦ (Federalism) କ'ଣ?</b> ଏହା ଏକ ଶାସନ ବ୍ୟବସ୍ଥା ଯେଉଁଥିରେ କ୍ଷମତା <mark class="imp">କେନ୍ଦ୍ରୀୟ କର୍ତ୍ତୃପକ୍ଷ (Central Authority)</mark> ଏବଂ ଦେଶର <mark class="imp">ବିଭିନ୍ନ ସାମ୍ବିଧାନିକ ଅଂଶ ବା ରାଜ୍ୟ (Constituent Units)</mark> ମଧ୍ୟରେ ବିଭାଜିତ ହୋଇଥାଏ। ସାଧାରଣତଃ ଏକ ସଂଘୀୟ ବ୍ୟବସ୍ଥାରେ ଦୁଇଟି ସ୍ତରର ସରକାର ଥାଆନ୍ତି: (୧) ସମଗ୍ର ଦେଶ ପାଇଁ ସରକାର (ଜାତୀୟ ସ୍ୱାର୍ଥ ବିଷୟରେ ଦେଖେ) ଏବଂ (୨) ପ୍ରଦେଶ ବା ରାଜ୍ୟ ସ୍ତରର ସରକାର (ନିଜ ରାଜ୍ୟର ଦୈନନ୍ଦିନ ପ୍ରଶାସନ ଦେଖେ)। ଉଭୟ ସରକାର ପରସ୍ପରଠାରୁ ସ୍ୱାଧୀନ ଭାବେ ନିଜ କ୍ଷମତା ଉପଭୋଗ କରନ୍ତି।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): Federal System ବନାମ Unitary System</div>
+    <ul>
+      <li><b>ଏକକାତ୍ମକ ଶାସନ (Unitary Government):</b> ଏଠାରେ କେବଳ ଗୋଟିଏ ସ୍ତରର ସରକାର ଥାଏ କିମ୍ବା ଉପ-ଅଂଶ (Sub-units) ଗୁଡ଼ିକ କେନ୍ଦ୍ର ସରକାରଙ୍କ ଅଧୀନସ୍ଥ (Subordinate) ହୋଇଥାନ୍ତି। କେନ୍ଦ୍ର ସରକାର ରାଜ୍ୟ ବା ସ୍ଥାନୀୟ ସରକାରଙ୍କୁ ଆଦେଶ (Order) ଦେଇପାରନ୍ତି (ଯଥା: ବ୍ରିଟେନ୍, ଫ୍ରାନ୍ସ)।</li>
+      <li><b>ସଂଘୀୟ ଶାସନ (Federal Government):</b> ଏଠାରେ <mark class="vvimp">କେନ୍ଦ୍ର ସରକାର ରାଜ୍ୟ ସରକାରଙ୍କୁ କୌଣସି କାର୍ଯ୍ୟ କରିବା ପାଇଁ ଆଦେଶ ଦେଇପାରିବେ ନାହିଁ (Central government cannot order the state government)</mark>। ରାଜ୍ୟ ସରକାରଙ୍କ ପାଖରେ ନିଜସ୍ୱ କ୍ଷମତା ଥାଏ, ଯାହା ପାଇଁ ସେ କେନ୍ଦ୍ର ପ୍ରତି ଉତ୍ତରଦାୟୀ ନୁହଁନ୍ତି। <mark class="imp">ଉଭୟ ସରକାର ନିଜ ନିଜ କ୍ଷେତ୍ରରେ ସିଧାସଳଖ ଜନସାଧାରଣଙ୍କ ପ୍ରତି ଉତ୍ତରଦାୟୀ (Separately answerable to the people)</mark>। <span class="badge">MOST ASKED</span></li>
+    </ul>
+  </div>
+
+  <!-- SECTION 2 -->
+  <h2>୨. ସଂଘବାଦର ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟ (7 Key Features of Federalism)</h2>
+
+  <ol>
+    <li><b>ଦୁଇ ବା ତହିଁରୁ ଅଧିକ ସ୍ତର (Two or more tiers/levels):</b> ସରକାରଙ୍କ ଦୁଇ ବା ଅଧିକ ସ୍ତର (କେନ୍ଦ୍ର, ରାଜ୍ୟ, ସ୍ଥାନୀୟ) ଥାଆନ୍ତି।</li>
+    <li><b>ସମାନ ନାଗରିକ କିନ୍ତୁ ଭିନ୍ନ କ୍ଷେତ୍ରାଧିକାର (Same citizens, own jurisdiction):</b> ଭିନ୍ନ ଭିନ୍ନ ସ୍ତରର ସରକାର <mark class="imp">ସମାନ ନାଗରିକ (Same citizens)</mark> ଙ୍କୁ ଶାସନ କରନ୍ତି, କିନ୍ତୁ ପ୍ରତ୍ୟେକ ସ୍ତରର <mark class="vvimp">ଆଇନ ପ୍ରଣୟନ (Legislation), କର ଆଦାୟ (Taxation) ଏବଂ ପ୍ରଶାସନ (Administration)</mark> କ୍ଷେତ୍ରରେ ନିଜସ୍ୱ କ୍ଷେତ୍ରାଧିକାର (Jurisdiction) ଥାଏ।</li>
+    <li><b>ସାମ୍ବିଧାନିକ ନିଶ୍ଚିତତା (Constitutionally guaranteed):</b> ପ୍ରତ୍ୟେକ ସ୍ତରର କ୍ଷେତ୍ରାଧିକାର ସମ୍ବିଧାନରେ ସ୍ପଷ୍ଟ ଭାବେ ଉଲ୍ଲେଖ ଥାଏ, ତେଣୁ ପ୍ରତ୍ୟେକ ସରକାରର ଅସ୍ତିତ୍ୱ ଓ କ୍ଷମତା <mark class="vvimp">ସମ୍ବିଧାନ ଦ୍ୱାରା ନିଶ୍ଚିତ (Constitutionally guaranteed)</mark>।</li>
+    <li><b>ସମ୍ବିଧାନ ସଂଶୋଧନରେ ଉଭୟ ସ୍ତରର ସମ୍ମତି:</b> ସମ୍ବିଧାନର ମୌଳିକ ବ୍ୟବସ୍ଥାଗୁଡ଼ିକୁ ଗୋଟିଏ ସ୍ତରର ସରକାର ଏକପାଖିଆ (Unilaterally) ବଦଳାଇ ପାରିବେ ନାହିଁ; ଏଥିପାଇଁ <mark class="imp">ଉଭୟ ସ୍ତରର ସରକାରଙ୍କ ସମ୍ମତି (Consent of both levels)</mark> ଆବଶ୍ୟକ।</li>
+    <li><b>ନ୍ୟାୟପାଳିକାର ଭୂମିକା (Role of Courts):</b> ସମ୍ବିଧାନ ଏବଂ ବିଭିନ୍ନ ସ୍ତରର ସରକାରଙ୍କ କ୍ଷମତାର ବ୍ୟାଖ୍ୟା କରିବା କ୍ଷମତା ଅଦାଲତ (Courts) ର ଥାଏ। କ୍ଷମତା ବ୍ୟବହାର ନେଇ ବିବାଦ ଦେଖାଗଲେ <mark class="vvimp">ସର୍ବୋଚ୍ଚ ନ୍ୟାୟାଳୟ (Supreme Court) ଅମ୍ପାୟାର୍ (Umpire)</mark> ଭୂମିକା ଗ୍ରହଣ କରେ। <span class="badge">EXAM IMP</span></li>
+    <li><b>ଆର୍ଥିକ ସ୍ୱାୟତ୍ତତା (Financial Autonomy):</b> ପ୍ରତ୍ୟେକ ସ୍ତରର ସରକାରଙ୍କ ପାଇଁ <mark class="imp">ରାଜସ୍ୱ ଆୟର ଉତ୍ସ (Sources of revenue)</mark> ସ୍ପଷ୍ଟ ଭାବେ ନିର୍ଦ୍ଧାରିତ ଥାଏ।</li>
+    <li><b>ଦ୍ୱୈତ ଲକ୍ଷ୍ୟ ଓ ଆଦର୍ଶ (Dual Objectives &amp; Ideal System):</b> ସଂଘୀୟ ବ୍ୟବସ୍ଥାର ଦୁଇଟି ଲକ୍ଷ୍ୟ — (i) <mark class="vvimp">ଦେଶର ଏକତା ସୁରକ୍ଷା ଓ ପ୍ରୋତ୍ସାହନ (Safeguard and promote unity)</mark> ଏବଂ (ii) <mark class="vvimp">ଆଞ୍ଚଳିକ ବିବିଧତାକୁ ସ୍ଥାନ ଦେବା (Accommodate regional diversity)</mark>। ଏକ ଆଦର୍ଶ ସଂଘୀୟ ବ୍ୟବସ୍ଥା ପାଇଁ ଦୁଇଟି ଜିନିଷ ଅତ୍ୟାବଶ୍ୟକ: <mark class="imp">ପାରସ୍ପରିକ ବିଶ୍ୱାସ (Mutual trust)</mark> ଏବଂ <mark class="imp">ଏକାଠି ରହିବାର ସହମତି (Agreement to live together)</mark>।</li>
+  </ol>
+
+  <!-- SECTION 3 -->
+  <h2>୩. ସଂଘ ଗଠନର ଦୁଇଟି ପଥ (Coming Together vs Holding Together Federations)</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">ବିଷୟ</th>
+          <th style="width: 39%;">'କମିଂ ଟୁଗେଦର୍' ସଂଘ ('Coming Together' Federations)</th>
+          <th style="width: 39%;">'ହୋଲ୍ଡିଂ ଟୁଗେଦର୍' ସଂଘ ('Holding Together' Federations)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>ଗଠନ ପ୍ରକ୍ରିୟା</b></td>
+          <td>ସ୍ୱାଧୀନ ରାଜ୍ୟମାନେ ସ୍ୱଇଚ୍ଛାରେ ଏକତ୍ରିତ ହୋଇ ଏକ ବଡ଼ ରାଷ୍ଟ୍ର ଗଠନ କରନ୍ତି (ସାର୍ବଭୌମତ୍ୱ ମିଳିତ କରି ସୁରକ୍ଷା ବଢ଼ାଇବା ପାଇଁ)।</td>
+          <td>ଏକ ବଡ଼ ଦେଶ ନିଜର କ୍ଷମତାକୁ ଅଂଶୀଦାର ରାଜ୍ୟ ଏବଂ ଜାତୀୟ ସରକାର ମଧ୍ୟରେ ବାଣ୍ଟି ଦିଏ।</td>
+        </tr>
+        <tr>
+          <td><b>ରାଜ୍ୟମାନଙ୍କର କ୍ଷମତା</b></td>
+          <td>ସମସ୍ତ ରାଜ୍ୟଙ୍କର <mark class="vvimp">ସମାନ କ୍ଷମତା (Equal power)</mark> ଥାଏ ଏବଂ କେନ୍ଦ୍ର ତୁଳନାରେ ଶକ୍ତିଶାଳୀ ଥାଆନ୍ତି।</td>
+          <td>ସମସ୍ତ ରାଜ୍ୟଙ୍କର ସମାନ କ୍ଷମତା ନଥାଏ; <mark class="vvimp">କେନ୍ଦ୍ର ସରକାର ଅଧିକ ଶକ୍ତିଶାଳୀ (Central govt more powerful)</mark> ଥାଆନ୍ତି ଏବଂ କିଛି ରାଜ୍ୟକୁ <mark class="imp">ବିଶେଷ କ୍ଷମତା (Special powers)</mark> ମିଳେ।</td>
+        </tr>
+        <tr>
+          <td><b>ଉଦାହରଣ</b></td>
+          <td><mark class="vvimp">USA (ଆମେରିକା), Switzerland, Australia</mark></td>
+          <td><mark class="vvimp">ଭାରତ (India), Spain, Belgium</mark></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 4 -->
+  <h2>୪. ଭାରତ ଏକ ସଂଘୀୟ ରାଷ୍ଟ୍ର ଓ କ୍ଷମତା ବଣ୍ଟନ (India as a Federal Country)</h2>
+
+  <p>ସ୍ୱାଧୀନତା ଓ ବିଭାଜନ ପରେ ଅନେକ ଦେଶୀୟ ରାଜ୍ୟ (Princely states) ଭାରତରେ ମିଶିଥିଲେ। ସମ୍ବିଧାନ ଭାରତକୁ <mark class="vvimp">"ରାଜ୍ୟମାନଙ୍କର ସଂଘ" (Union of States)</mark> ଭାବେ ଘୋଷଣା କରିଛି ('Federation' ଶବ୍ଦ ବ୍ୟବହାର ହୋଇନଥିଲେ ମଧ୍ୟ ଏହା ସଂଘୀୟ ନୀତି ଉପରେ ଆଧାରିତ)।</p>
+
+  <h3>କ. ତିନୋଟି ସ୍ତର ଓ ତିନୋଟି ସୂଚୀ (Three Tiers &amp; Three Lists)</h3>
+  <ul>
+    <li><b>ତିନୋଟି ସ୍ତର:</b> ମୂଳ ସମ୍ବିଧାନରେ (୧) କେନ୍ଦ୍ର/ସଂଘ ସରକାର (Union Government) ଏବଂ (୨) ରାଜ୍ୟ ସରକାର (State Governments) ଥିଲା; ପରେ (୩) ତୃତୀୟ ସ୍ତର ଭାବେ <mark class="imp">ପଞ୍ଚାୟତ ଓ ପୌରପାଳିକା (Panchayats &amp; Municipalities)</mark> ଯୋଡ଼ାଗଲା।</li>
+  </ul>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">ସୂଚୀ (List)</th>
+          <th style="width: 44%;">ମୁଖ୍ୟ ବିଷୟବସ୍ତୁ (Subjects)</th>
+          <th style="width: 32%;">ଆଇନ ପ୍ରଣୟନ କ୍ଷମତା</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>୧. ସଂଘ ସୂଚୀ (Union List)</b></td>
+          <td>ଦେଶର ସୁରକ୍ଷା (Defence), ବୈଦେଶିକ ବ୍ୟାପାର (Foreign affairs), ବ୍ୟାଙ୍କିଙ୍ଗ୍, ଯୋଗାଯୋଗ, ମୁଦ୍ରା (Currency) — ସାରା ଦେଶରେ ସମାନ ନୀତି ଆବଶ୍ୟକ।</td>
+          <td>କେବଳ <mark class="vvimp">କେନ୍ଦ୍ର/ସଂଘ ସରକାର (Union Govt alone)</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୨. ରାଜ୍ୟ ସୂଚୀ (State List)</b></td>
+          <td><mark class="vvimp">ପୋଲିସ (Police), ବାଣିଜ୍ୟ (Trade), ବ୍ୟବସାୟ (Commerce), କୃଷି (Agriculture), ଜଳସେଚନ (Irrigation)</mark>।</td>
+          <td>କେବଳ <mark class="vvimp">ରାଜ୍ୟ ସରକାର (State Govts alone)</mark>।</td>
+        </tr>
+        <tr>
+          <td><b>୩. ଯୁଗ୍ମ ସୂଚୀ (Concurrent List)</b></td>
+          <td><mark class="vvimp">ଶିକ୍ଷା (Education), ଜଙ୍ଗଲ (Forest), ଶ୍ରମିକ ସଂଘ (Trade unions), ବିବାହ (Marriage), ପୋଷ୍ୟ ସନ୍ତାନ (Adoption), ଉତ୍ତରାଧିକାର (Succession)</mark>।</td>
+          <td>ଉଭୟ କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ; <mark class="vvimp">ବିବାଦ ହେଲେ କେନ୍ଦ୍ରର ଆଇନ ବଳବତ୍ତର (Union law prevails)</mark>। <span class="badge">MOST ASKED</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ul>
+    <li><b>ଅବଶିଷ୍ଟ ବିଷୟ (Residuary Subjects):</b> ଯେଉଁ ବିଷୟ (ଯଥା: କମ୍ପ୍ୟୁଟର ସଫ୍ଟୱେୟାର୍ / Computer software, ସମ୍ବିଧାନ ପ୍ରଣୟନ ପରେ ଆସିଥିବା ନୂଆ ବିଷୟ) କୌଣସି ସୂଚୀରେ ନାହିଁ, ସେଥିରେ ଆଇନ ତିଆରି କରିବାର କ୍ଷମତା <mark class="vvimp">କେନ୍ଦ୍ର/ସଂଘ ସରକାର (Union Government)</mark> ଙ୍କର ଅଛି।</li>
+    <li><b>ବିଶେଷ ସ୍ଥିତି ଓ କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ:</b> କିଛି ରାଜ୍ୟକୁ ବିଶେଷ ସ୍ଥିତି ମିଳିଛି (ବହିରେ ଜମ୍ମୁ-କାଶ୍ମୀରର ପୂର୍ବ ସ୍ୱତନ୍ତ୍ର ବ୍ୟବସ୍ଥା ଉଲ୍ଲେଖ ଅଛି — <i>NCERT note: ଅଗଷ୍ଟ ୨୦୧୯ ରେ Article 370 ପରିବର୍ତ୍ତନ ପରେ ଏହା Union Territory ରେ ପରିଣତ ହୋଇଛି</i>)। <mark class="imp">ଚଣ୍ଡିଗଡ଼, ଲାକ୍ଷାଦ୍ୱୀପ, ଦିଲ୍ଲୀ</mark> ଭଳି ଅଞ୍ଚଳ <mark class="vvimp">କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳ (Union Territories)</mark> ଅଟନ୍ତି ଏବଂ ଏଗୁଡ଼ିକୁ ପରିଚାଳନା କରିବାର ବିଶେଷ କ୍ଷମତା କେନ୍ଦ୍ର ସରକାରଙ୍କର ଅଛି।</li>
+    <li><b>ସମ୍ବିଧାନ ସଂଶୋଧନ ପ୍ରକ୍ରିୟା:</b> କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନ ସମ୍ବିଧାନର ମୌଳିକ ଗଠନ ଅଟେ। ଏହାକୁ ବଦଳାଇବାକୁ ହେଲେ <mark class="vvimp">ସଂସଦର ଉଭୟ ସଦନରେ ଅତିକମ୍‌ରେ ଦୁଇ-ତୃତୀୟାଂଶ (2/3rd majority) ସଂଖ୍ୟାଗରିଷ୍ଠତାରେ</mark> ପାସ୍ ହେବା ପରେ <mark class="vvimp">ଅତିକମ୍‌ରେ ଅଧା (At least half) ରାଜ୍ୟ ବିଧାନମଣ୍ଡଳ ଦ୍ୱାରା ଅନୁମୋଦିତ (Ratified)</mark> ହେବା ଆବଶ୍ୟକ। <span class="badge">VERY IMP</span></li>
+  </ul>
+
+  <!-- SECTION 5 -->
+  <h2>୫. ଭାରତରେ ସଂଘବାଦର କାର୍ଯ୍ୟକାରିତା (How is Federalism Practised?)</h2>
+
+  <ol>
+    <li><b>ଭାଷାଭିତ୍ତିକ ରାଜ୍ୟ ଗଠନ (Linguistic States):</b> ୧୯୪୭ ରୁ ୨୦୧୩ ମଧ୍ୟରେ ଅନେକ ନୂଆ ରାଜ୍ୟ ସୃଷ୍ଟି ହୋଇଛି। ସମାନ ଭାଷାଭାଷୀ ଲୋକ ଗୋଟିଏ ରାଜ୍ୟରେ ରହିବା ପାଇଁ ଭାଷାଭିତ୍ତିକ ରାଜ୍ୟ ଗଠନ ହୋଇଥିଲା (ଯାହା ଦେଶକୁ ଅଧିକ ଏକତା ଓ ପ୍ରଶାସନକୁ ସହଜ କରିଛି)। କିନ୍ତୁ <mark class="vvimp">ନାଗାଲାଣ୍ଡ, ଉତ୍ତରାଖଣ୍ଡ ଏବଂ ଝାଡ଼ଖଣ୍ଡ</mark> ଭାଷା ନୁହେଁ ବରଂ <mark class="imp">ସଂସ୍କୃତି, ଜନଜାତି ବା ଭୌଗୋଳିକ (Culture, ethnicity or geography)</mark> ଆଧାରରେ ଗଠିତ ହୋଇଛନ୍ତି। <span class="badge">EXAM IMP</span></li>
+    <li><b>ଭାଷା ନୀତି (Language Policy):</b> ଭାରତୀୟ ସମ୍ବିଧାନ କୌଣସି ଭାଷାକୁ <mark class="vvimp">'ରାଷ୍ଟ୍ରୀୟ ଭାଷା' (National Language)</mark> ମାନ୍ୟତା ଦେଇନାହିଁ। <mark class="imp">ହିନ୍ଦୀକୁ ସରକାରୀ ଭାଷା (Official Language)</mark> ଭାବେ ଚିହ୍ନଟ କରାଯାଇଛି (ମାତ୍ର ପ୍ରାୟ <mark class="fact">୪୦%</mark> ଭାରତୀୟଙ୍କ ମାତୃଭାଷା ହିନ୍ଦୀ)। ହିନ୍ଦୀ ବ୍ୟତୀତ ସମ୍ବିଧାନରେ <mark class="vvimp">୨୧ଟି ଅନ୍ୟ ଭାଷା (21 other Scheduled Languages — ମୋଟ ୨୨ଟି ଭାଷା)</mark> ସ୍ୱୀକୃତ। ସମ୍ବିଧାନ ଅନୁସାରେ ସରକାରୀ କାମରେ <mark class="fact">୧୯୬୫</mark> ରେ ଇଂରାଜୀ ବ୍ୟବହାର ବନ୍ଦ ହେବାର ଥିଲା, କିନ୍ତୁ ଅଣ-ହିନ୍ଦୀ ରାଜ୍ୟ (ବିଶେଷକରି <mark class="imp">ତାମିଲନାଡୁ</mark> ରେ ଉଗ୍ର ଆନ୍ଦୋଳନ ପରେ) ଦାବି କ୍ରମେ ହିନ୍ଦୀ ସହିତ <mark class="imp">ଇଂରାଜୀ ବ୍ୟବହାର ଜାରି ରହିଲା</mark>।</li>
+    <li><b>କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମ୍ପର୍କ ଓ ମେଣ୍ଟ ସରକାର (Centre-State Relations &amp; Coalition Era):</b> ଦୀର୍ଘ ଦିନ ପର୍ଯ୍ୟନ୍ତ କେନ୍ଦ୍ର ଓ ଅଧିକାଂଶ ରାଜ୍ୟରେ ଗୋଟିଏ ଦଳର ସରକାର ଥିବାରୁ କେନ୍ଦ୍ର ବେଳେବେଳେ ସମ୍ବିଧାନର ଅପବ୍ୟବହାର କରି ବିରୋଧୀ ଦଳର ରାଜ୍ୟ ସରକାରଙ୍କୁ ଭାଙ୍ଗି ଦେଉଥିଲା। <mark class="vvimp">୧୯୯୦ ପରେ</mark> ଆଞ୍ଚଳିକ ଦଳର ଉଦୟ ଏବଂ ଲୋକସଭାରେ କୌଣସି ଦଳକୁ ସ୍ପଷ୍ଟ ସଂଖ୍ୟାଗରିଷ୍ଠତା ନମିଳିବାରୁ <mark class="vvimp">ମେଣ୍ଟ ସରକାର (Coalition Governments)</mark> ଯୁଗ ଆରମ୍ଭ ହେଲା, ଯାହା ରାଜ୍ୟମାନଙ୍କର ସ୍ୱାୟତ୍ତତାକୁ ସମ୍ମାନ ଦେବା ଓ ସଂଘୀୟ ବ୍ୟବସ୍ଥାକୁ ସୁଦୃଢ଼ କରିବାରେ ସହାୟକ ହେଲା।</li>
+  </ol>
+
+  <!-- SECTION 6 -->
+  <h2>୬. କ୍ଷମତାର ବିକେନ୍ଦ୍ରୀକରଣ (Decentralisation in India)</h2>
+
+  <p>କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ସରକାରଙ୍କଠାରୁ କ୍ଷମତା ନେଇ ସ୍ଥାନୀୟ ସ୍ତରକୁ ଦେବାକୁ <mark class="vvimp">ବିକେନ୍ଦ୍ରୀକରଣ (Decentralisation)</mark> କୁହାଯାଏ। ସ୍ଥାନୀୟ ସମସ୍ୟାର ଶୀଘ୍ର ଓ ସଠିକ୍ ସମାଧାନ ତଥା <mark class="imp">ସ୍ଥାନୀୟ ସ୍ୱାୟତ୍ତ ଶାସନ (Local self-government)</mark> ପାଇଁ ଏହା ଅତ୍ୟନ୍ତ ଆବଶ୍ୟକ।</p>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Concept): ୧୯୯୨ ର ସମ୍ବିଧାନ ସଂଶୋଧନ (73rd &amp; 74th Amendment)</div>
+    <p><mark class="vvimp">୧୯୯୨ ମସିହାରେ ସମ୍ବିଧାନ ସଂଶୋଧନ</mark> କରି ଗଣତନ୍ତ୍ରର ତୃତୀୟ ସ୍ତରକୁ ଅଧିକ ଶକ୍ତିଶାଳୀ କରାଗଲା:</p>
+    <ul>
+      <li>ସ୍ଥାନୀୟ ସରକାର ନିର୍ବାଚନକୁ <mark class="imp">ସାମ୍ବିଧାନିକ ଭାବେ ବାଧ୍ୟତାମୂଳକ (Constitutionally mandatory)</mark> କରାଗଲା।</li>
+      <li>SC, ST ଏବଂ OBC ବର୍ଗଙ୍କ ପାଇଁ ଆସନ ଓ ମୁଖ୍ୟ ପଦ ସଂରକ୍ଷିତ କରାଗଲା।</li>
+      <li>ପଞ୍ଚାୟତ ଓ ପୌର ନିର୍ବାଚନ ପାଇଁ ପ୍ରତ୍ୟେକ ରାଜ୍ୟରେ ସ୍ୱାଧୀନ <mark class="vvimp">ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ (State Election Commission)</mark> ଗଠନ କରାଗଲା।</li>
+      <li><b>ଗ୍ରାମାଞ୍ଚଳ (Panchayati Raj):</b> <mark class="imp">ଗ୍ରାମ ପଞ୍ଚାୟତ</mark> (ୱାର୍ଡ ସଭ୍ୟ/ପଞ୍ଚ ଓ <mark class="imp">ସରପଞ୍ଚ</mark> ସିଧାସଳଖ ଭୋଟରେ ନିର୍ବାଚିତ; <mark class="imp">ଗ୍ରାମ ସଭା</mark> ବାର୍ଷିକ ବଜେଟ୍ ଅନୁମୋଦନ ପାଇଁ ବର୍ଷକୁ ଅତିକମ୍‌ରେ <mark class="fact">ଦୁଇ ବା ତିନିଥର (Twice or thrice a year)</mark> ବସେ) → <mark class="imp">ପଞ୍ଚାୟତ ସମିତି ବା ବ୍ଲକ୍/ମଣ୍ଡଳ</mark> → <mark class="imp">ଜିଲ୍ଲା ପରିଷଦ (District level — ରାଜନୈତିକ ମୁଖ୍ୟ: Zilla Parishad Chairperson)</mark>।</li>
+      <li><b>ସହରାଞ୍ଚଳ:</b> ଛୋଟ ସହର ପାଇଁ <mark class="imp">ପୌରପାଳିକା (Municipality — ରାଜନୈତିକ ମୁଖ୍ୟ: Municipal Chairperson)</mark> ଏବଂ ବଡ଼ ସହର ପାଇଁ <mark class="vvimp">ମହାନଗର ନିଗମ (Municipal Corporation — ରାଜନୈତିକ ମୁଖ୍ୟ: ମେୟର୍ / Mayor)</mark>।</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 7 -->
+  <h2>୭. ବହିର ସମସ୍ତ ୩୦ଟି MCQ ଉତ୍ତର (Complete Answer Key - Pages 11 &amp; 12)</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. Federalism is a system of government on which the power is divided between a central authority and various ____:</div><div class="qa-a">ଉତ୍ତର: (c) constituent units।</div></div>
+    <div class="qa-card"><div class="qa-q">2. Under the unitary governments, there are ____ governments:</div><div class="qa-a">ଉତ୍ତର: (a) one level of government।</div></div>
+    <div class="qa-card"><div class="qa-q">3. In federal system different tiers of government govern the same citizens, but each tier has its own ____:</div><div class="qa-a">ଉତ୍ତର: (a) area / jurisdiction <i>(ବହିର Answer Key ଅନୁସାରେ (a); ପାଠ୍ୟରେ jurisdiction ଉଲ୍ଲେଖ ଅଛି)</i>।</div></div>
+    <div class="qa-card"><div class="qa-q">4. The federal system has dual objectives one is to safeguard and promote unity of the country and the other is to accommodate ____:</div><div class="qa-a">ଉତ୍ତର: (b) regional diversity।</div></div>
+    <div class="qa-card"><div class="qa-q">5. An ideal federal system has both aspects one is mutual trust and the other one is ____:</div><div class="qa-a">ଉତ୍ତର: (a) agreement to live together।</div></div>
+    <div class="qa-card"><div class="qa-q">6. Which country comes under the type of coming together federations?</div><div class="qa-a">ଉତ୍ତର: (c) U.S.A।</div></div>
+    <div class="qa-card"><div class="qa-q">7. Which country comes under the type of holding together federations?</div><div class="qa-a">ଉତ୍ତର: (b) India।</div></div>
+    <div class="qa-card"><div class="qa-q">8. In Indian Federal structure, we see ____ tier of Governments.</div><div class="qa-a">ଉତ୍ତର: (b) three।</div></div>
+    <div class="qa-card"><div class="qa-q">9. In Indian federalism, the power is distributed among centre and state government in ____ lists.</div><div class="qa-a">ଉତ୍ତର: (c) three।</div></div>
+    <div class="qa-card"><div class="qa-q">10. The union government in India alone can make laws relating to the subjects mentioned in the ____ list:</div><div class="qa-a">ଉତ୍ତର: (b) union list।</div></div>
+    <div class="qa-card"><div class="qa-q">11. The state governments alone can make laws relating to the subjects mentioned in the ____ list:</div><div class="qa-a">ଉତ୍ତର: (c) state list।</div></div>
+    <div class="qa-card"><div class="qa-q">12. Both the union as well as the state government can make laws on subjects of ____ list:</div><div class="qa-a">ଉତ୍ତର: (b) concurrent list।</div></div>
+    <div class="qa-card"><div class="qa-q">13. If the central government and the state government conflicts with each other on the subjects under concurrent list, then what will happen?</div><div class="qa-a">ଉତ୍ତର: (d) The law made by the union government will prevail।</div></div>
+    <div class="qa-card"><div class="qa-q">14. Which government has the power to legislate on 'residuary' subjects?</div><div class="qa-a">ଉତ୍ତର: (d) union government।</div></div>
+    <div class="qa-card"><div class="qa-q">15. In Indian Federal structure all states in the Indian union do not have ____ powers.</div><div class="qa-a">ଉତ୍ତର: (a) equal।</div></div>
+    <div class="qa-card"><div class="qa-q">16. Which state in India has its own constitution and enjoys special status?</div><div class="qa-a">ଉତ୍ତର: (c) Jammu and Kashmir।</div></div>
+    <div class="qa-card"><div class="qa-q">17. Which among the following does not have the powers of state?</div><div class="qa-a">ଉତ୍ତର: (c) Delhi (Union Territory)।</div></div>
+    <div class="qa-card"><div class="qa-q">18. The sharing of power between the centre and states are ____ to the constitution.</div><div class="qa-a">ଉତ୍ତର: (a) basic।</div></div>
+    <div class="qa-card"><div class="qa-q">19. In case of any dispute about the division of powers, ____ make a decision.</div><div class="qa-a">ଉତ୍ତର: (c) High courts and the Supreme court।</div></div>
+    <div class="qa-card"><div class="qa-q">20. What does the union and state government do to raise resources?</div><div class="qa-a">ଉତ୍ତର: (a) Levying taxes।</div></div>
+    <div class="qa-card"><div class="qa-q">21. The success of federalism in our country goes more to ____:</div><div class="qa-a">ଉତ୍ତର: (d) Both b&amp;c (nature of democratic politics + respect for diversity and desire for living together)।</div></div>
+    <div class="qa-card"><div class="qa-q">22. Most of the state in India are created on the basis of:</div><div class="qa-a">ଉତ୍ତର: (b) Language।</div></div>
+    <div class="qa-card"><div class="qa-q">23. Some states in India are created not on the basis of language but on the basis of culture, ethnicity or geography. Who are they?</div><div class="qa-a">ଉତ୍ତର: (d) Nagaland, Uttarakhand &amp; Jharkhand।</div></div>
+    <div class="qa-card"><div class="qa-q">24. Which among the following is the national language of India?</div><div class="qa-a">ଉତ୍ତର: (d) none।</div></div>
+    <div class="qa-card"><div class="qa-q">25. Hindi was identified as:</div><div class="qa-a">ଉତ୍ତର: (b) official Language।</div></div>
+    <div class="qa-card"><div class="qa-q">26. How many scheduled languages are there in our country besides Hindi?</div><div class="qa-a">ଉତ୍ତର: (c) 21।</div></div>
+    <div class="qa-card"><div class="qa-q">27. According to the constitution, the use of English for official purposes was to stop in ____:</div><div class="qa-a">ଉତ୍ତର: (b) 1965।</div></div>
+    <div class="qa-card"><div class="qa-q">28. What percentage of people in India has Hindi as their mother tongue?</div><div class="qa-a">ଉତ୍ତର: (c) 40%।</div></div>
+    <div class="qa-card"><div class="qa-q">29. In which state there started a violent movement when English was discontinued as official language?</div><div class="qa-a">ଉତ୍ତର: (d) Tamilnadu।</div></div>
+    <div class="qa-card"><div class="qa-q">30. What do we call a government formed by the two or more parties?</div><div class="qa-a">ଉତ୍ତର: (c) Coalition government।</div></div>
+  </div>
+
+  <!-- SECTION 8 -->
+  <h2>୮. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ଅତିରିକ୍ତ ୧୦ଟି One-Liner ପ୍ରଶ୍ନ ଓ ଉତ୍ତର</h2>
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନ ବ୍ୟବସ୍ଥାକୁ ବଦଳାଇବାକୁ ହେଲେ ସଂସଦରେ କେଉଁ ସଂଖ୍ୟାଗରିଷ୍ଠତା ଓ ରାଜ୍ୟମାନଙ୍କର କେତେ ଅନୁମୋଦନ ଦରକାର?</div><div class="qa-a">ଉତ୍ତର: ସଂସଦର ଉଭୟ ସଦନରେ <mark class="fact">2/3rd ସଂଖ୍ୟାଗରିଷ୍ଠତା</mark> ଏବଂ <mark class="fact">ଅତିକମ୍‌ରେ ଅଧା (Half) ରାଜ୍ୟ ବିଧାନମଣ୍ଡଳର ଅନୁମୋଦନ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. 'Coming together' ଏବଂ 'Holding together' ସଂଘ ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନର ମୁଖ୍ୟ ପାର୍ଥକ୍ୟ କ'ଣ?</div><div class="qa-a">ଉତ୍ତର: Coming together (USA, Australia, Switzerland) ରେ <mark class="imp">ରାଜ୍ୟମାନଙ୍କର ସମାନ କ୍ଷମତା</mark> ଥାଏ; Holding together (India, Spain, Belgium) ରେ <mark class="imp">କେନ୍ଦ୍ର ଅଧିକ ଶକ୍ତିଶାଳୀ</mark> ଥାଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. କେଉଁ ତିନୋଟି ରାଜ୍ୟ ଭାଷା ଆଧାରରେ ନୁହେଁ ବରଂ ସଂସ୍କୃତି, ଜନଜାତି ବା ଭୌଗୋଳିକ ଆଧାରରେ ଗଠିତ ହୋଇଛନ୍ତି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ନାଗାଲାଣ୍ଡ, ଉତ୍ତରାଖଣ୍ଡ ଏବଂ ଝାଡ଼ଖଣ୍ଡ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ହିନ୍ଦୀ ବ୍ୟତୀତ ଭାରତୀୟ ସମ୍ବିଧାନରେ କେତୋଟି ଅନୁସୂଚିତ ଭାଷା (Scheduled Languages) ଅଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୨୧ଟି</mark> (ହିନ୍ଦୀ ସହିତ ମୋଟ ୨୨ଟି)।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. କେଉଁ ଦଶକ ପରେ ଭାରତରେ ମେଣ୍ଟ ସରକାର (Coalition Government) ଯୁଗ ଆରମ୍ଭ ହେଲା, ଯାହା ସଂଘବାଦକୁ ସୁଦୃଢ଼ କଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୧୯୯୦ ପରେ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. କ୍ଷମତାର ବିକେନ୍ଦ୍ରୀକରଣ (Decentralisation) କୁ ସୁଦୃଢ଼ କରିବା ପାଇଁ ସମ୍ବିଧାନ କେବେ ସଂଶୋଧନ କରାଯାଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୧୯୯୨ ମସିହାରେ</mark> (73rd ଓ 74th Amendment Act)।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. ପଞ୍ଚାୟତ ଓ ପୌର ନିର୍ବାଚନ ପରିଚାଳନା କରିବା ପାଇଁ ପ୍ରତ୍ୟେକ ରାଜ୍ୟରେ କେଉଁ ସ୍ୱାଧୀନ ସଂସ୍ଥା ଅଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ରାଜ୍ୟ ନିର୍ବାଚନ ଆୟୋଗ (State Election Commission)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. ଗ୍ରାମ ପଞ୍ଚାୟତର ବାର୍ଷିକ ବଜେଟ୍ ଅନୁମୋଦନ ପାଇଁ ଗ୍ରାମ ସଭା ବର୍ଷକୁ କେତେଥର ବସିବା ନିୟମ ଅଛି?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">ଅତିକମ୍‌ରେ ଦୁଇ ବା ତିନିଥର (At least twice or thrice a year)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୯. ଜିଲ୍ଲା ପରିଷଦ (Zilla Parishad) ଏବଂ ମହାନଗର ନିଗମ (Municipal Corporation) ର ରାଜନୈତିକ ମୁଖ୍ୟଙ୍କୁ କ'ଣ କୁହାଯାଏ?</div><div class="qa-a">ଉତ୍ତର: ଜିଲ୍ଲା ପରିଷଦର ମୁଖ୍ୟ - <mark class="imp">Zilla Parishad Chairperson</mark>; ମହାନଗର ନିଗମର ମୁଖ୍ୟ - <mark class="imp">ମେୟର୍ (Mayor)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୧୦. କେନ୍ଦ୍ର ଓ ରାଜ୍ୟ ମଧ୍ୟରେ କ୍ଷମତା ବଣ୍ଟନ ନେଇ ବିବାଦ ଉପୁଜିଲେ କିଏ ନିଷ୍ପତ୍ତି ନିଅନ୍ତି?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଉଚ୍ଚ ନ୍ୟାୟାଳୟ (High Courts) ଏବଂ ସର୍ବୋଚ୍ଚ ନ୍ୟାୟାଳୟ (Supreme Court)</mark>।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
