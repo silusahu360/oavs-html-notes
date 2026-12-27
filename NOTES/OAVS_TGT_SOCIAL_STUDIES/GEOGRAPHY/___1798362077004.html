@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ନାଗରିକ ବିଜ୍ଞାନ (Civics) - ଗଣତନ୍ତ୍ର ଓ ବିବିଧତା (Democracy and Diversity) | TGT / DSSSB</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --navy: #0f172a;
+    --blue: #1d4ed8;
+    --blue-soft: #eff6ff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg: #eef2f6;
+    --text: #1e293b;
+    --muted: #475569;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.72;
+    padding: 28px 16px;
+  }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    padding: 38px 44px;
+  }
+
+  .banner {
+    border-bottom: 3px solid var(--blue);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .banner h1 {
+    font-size: 25px;
+    line-height: 1.38;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .banner p {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px 16px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+
+  .legend-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin-right: 4px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  h2 {
+    font-size: 19.5px;
+    line-height: 1.4;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border-left: 5px solid var(--blue);
+    padding: 9px 15px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 5px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 11px;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  li > ul, li > ol {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 16px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  thead th {
+    background: var(--navy);
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid #334155;
+  }
+
+  thead th:last-child {
+    border-right: none;
+  }
+
+  tbody td {
+    padding: 10px 13px;
+    border-top: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  tbody td:last-child {
+    border-right: none;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  mark.vvimp {
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.imp {
+    background: #fef08a;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  mark.fact {
+    background: #dcfce7;
+    color: #065f46;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+
+  .callout {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+
+  .callout-head {
+    font-weight: 700;
+    color: #0369a1;
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+
+  .callout p {
+    margin-bottom: 8px;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout ul, .callout ol {
+    margin-bottom: 4px;
+  }
+
+  .qa-list {
+    margin-top: 12px;
+    margin-bottom: 18px;
+  }
+
+  .qa-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid #15803d;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  .qa-q {
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .qa-a {
+    font-weight: 600;
+    color: #166534;
+    padding-left: 10px;
+    border-left: 2px solid #86efac;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .page {
+      max-width: 100%;
+      border: none;
+      box-shadow: none;
+      padding: 8mm 10mm;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding: 20px 16px;
+    }
+    .banner h1 {
+      font-size: 20px;
+    }
+    h2 {
+      font-size: 17.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="banner">
+    <h1>ନାଗରିକ ବିଜ୍ଞାନ (Civics): ଗଣତନ୍ତ୍ର ଓ ବିବିଧତା (Democracy and Diversity)</h1>
+    <p>ସମ୍ପୂର୍ଣ୍ଣ ନୋଟ୍ସ + NCERT Class 10 &amp; 11 + ସହଜ ଉଦାହରଣ + ବହିର ୨୮ଟି MCQ + One-Liners | TGT / DSSSB Social Studies</p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">📌 Highlight Guide:</span>
+    <span class="legend-item"><mark class="vvimp">ଅତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ (Most Repeated)</mark></span>
+    <span class="legend-item"><mark class="imp">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଧାରଣା (Key Concept)</mark></span>
+    <span class="legend-item"><mark class="fact">ତଥ୍ୟ / ବର୍ଷ / ପ୍ରତିଶତ (Data)</mark></span>
+    <span class="legend-item"><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:1px 7px; border-radius:3px;">💡 ସହଜ ବୁଝାମଣା</span></span>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2>୧. ମେକ୍ସିକୋ ଅଲିମ୍ପିକ୍ସ (୧୯୬୮) ର ଘଟଣା (A Story from Mexico Olympics)</h2>
+
+  <p>କେବଳ ଭାଷା ଓ ଅଞ୍ଚଳ ନୁହେଁ, ଲୋକମାନେ ନିଜର ଶାରୀରିକ ରୂପ, ବର୍ଗ (Class), ଧର୍ମ (Religion), ଲିଙ୍ଗ (Gender), ଜାତି (Caste), ଗୋଷ୍ଠୀ (Tribe) ଆଧାରରେ ମଧ୍ୟ ନିଜର ପରିଚୟ ସୃଷ୍ଟି କରନ୍ତି। ଗଣତନ୍ତ୍ର କିପରି ସାମାଜିକ ପାର୍ଥକ୍ୟ (Social differences), ବିଭାଜନ (Divisions) ଏବଂ ଅସମାନତା (Inequalities) ସହିତ ଖାପ ଖୁଆଏ, ତାହା ଏହି ଅଧ୍ୟାୟର ମୁଖ୍ୟ ବିଷୟ।</p>
+
+  <ul>
+    <li><b>ଘଟଣାସ୍ଥଳ ଓ ସମୟ:</b> <mark class="fact">୧୯୬୮ ଅଲିମ୍ପିକ୍ସ (1968 Olympics)</mark>, ଯାହା <mark class="vvimp">ମେକ୍ସିକୋ ସିଟି (Mexico City)</mark> ରେ ଅନୁଷ୍ଠିତ ହୋଇଥିଲା। ଏହା ଆମେରିକାର <mark class="imp">ନାଗରିକ ଅଧିକାର ଆନ୍ଦୋଳନ (Civil Rights Movement - 1954–1968)</mark> ଇତିହାସର ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଘଟଣା ଥିଲା। <span class="badge">MOST ASKED</span></li>
+    <li><b>ଦୁଇଜଣ ଆମେରିକୀୟ ଖେଳାଳି:</b> ୨୦୦ ମିଟର୍ ଦୌଡ଼ର ପଦକ ବିତରଣ ସମୟରେ <mark class="vvimp">ଟମି ସ୍ମିଥ୍ (Tommie Smith — ସ୍ୱର୍ଣ୍ଣ ପଦକ / Gold)</mark> ଏବଂ <mark class="vvimp">ଜନ୍ କାର୍ଲୋସ୍ (John Carlos — କାଂସ୍ୟ ପଦକ / Bronze)</mark> — ଉଭୟ <mark class="imp">ଆଫ୍ରିକୀୟ-ଆମେରିକୀୟ (African-Americans)</mark> ଥିଲେ।</li>
+    <li><b>ପ୍ରତିବାଦର ପ୍ରତୀକ:</b> ଆମେରିକାର ଜାତୀୟ ସଙ୍ଗୀତ ବାଜୁଥିବା ବେଳେ ସେମାନେ ମୁଣ୍ଡ ନୁଆଁଇ କଳା ହାତମୋଜା ପିନ୍ଧି ମୁଠା ଉପରକୁ ଟେକି ଥିଲେ — ଯାହା <mark class="vvimp">"ବ୍ଲାକ୍ ପାୱାର୍" (BLACK POWER)</mark> ର ପ୍ରତୀକ ଥିଲା। ସେମାନେ <mark class="vvimp">କଳା ମୋଜା ପିନ୍ଧି ଏବଂ ବିନା ଜୋତାରେ (Black socks and no shoes)</mark> ପଦକ ଗ୍ରହଣ କରିଥିଲେ, ଯାହା ଆମେରିକାରେ <mark class="imp">କୃଷ୍ଣକାୟଙ୍କ ଦାରିଦ୍ର୍ୟ (Black poverty)</mark> ଏବଂ <mark class="imp">ଜାତିଗତ ବୈଷମ୍ୟ (Racial discrimination)</mark> ବିରୋଧରେ ଆନ୍ତର୍ଜାତୀୟ ଦୃଷ୍ଟି ଆକର୍ଷଣ କରିବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା।</li>
+    <li><b>ପିଟର୍ ନର୍ମାନ୍ (Peter Norman):</b> ରୌପ୍ୟ ପଦକ (Silver medal) ବିଜେତା ଶ୍ୱେତକାୟ ଅଷ୍ଟ୍ରେଲୀୟ ଖେଳାଳି ପିଟର୍ ନର୍ମାନ୍ (ଯିଏ ନା କୃଷ୍ଣକାୟ ଥିଲେ ନା ଆମେରିକୀୟ) ଏହି ଦୁଇ ଆମେରିକୀୟଙ୍କୁ ସମର୍ଥନ ଜଣାଇ ନିଜ ସାର୍ଟରେ ଏକ <mark class="vvimp">ମାନବାଧିକାର ବ୍ୟାଜ୍ (Human rights badge)</mark> ପିନ୍ଧିଥିଲେ। <span class="badge">EXAM IMP</span></li>
+    <li><b>ପରିଣତି:</b> ଆନ୍ତର୍ଜାତୀୟ ଅଲିମ୍ପିକ୍ ଆସୋସିଏସନ୍ (International Olympic Association) ସ୍ମିଥ୍ ଓ କାର୍ଲୋସ୍‌ଙ୍କୁ ରାଜନୈତିକ ବକ୍ତବ୍ୟ ଦେଇ ଅଲିମ୍ପିକ୍ ଭାବନା ଉଲ୍ଲଂଘନ କରିଥିବାର ଅଭିଯୋଗରେ ଦୋଷୀ ସାବ୍ୟସ୍ତ କଲା ଏବଂ <mark class="imp">ସେମାନଙ୍କ ପଦକ ଫେରାଇ ନେଲା (Medals were taken back)</mark>। ନର୍ମାନ୍‌ଙ୍କୁ ପରବର୍ତ୍ତୀ ଅଲିମ୍ପିକ୍ ପାଇଁ ଅଷ୍ଟ୍ରେଲୀୟ ଦଳରେ ସ୍ଥାନ ମିଳିଲା ନାହିଁ। (୨୦୦୬ ରେ ନର୍ମାନ୍‌ଙ୍କ ମୃତ୍ୟୁ ସମୟରେ ସ୍ମିଥ୍ ଓ କାର୍ଲୋସ୍ ତାଙ୍କ ଶବବାହକ / Pallbearers ଥିଲେ; San Jose State University ରେ ସ୍ମିଥ୍ ଓ କାର୍ଲୋସ୍‌ଙ୍କ ପ୍ରତିମୂର୍ତ୍ତି ସ୍ଥାପିତ ହୋଇଛି)।</li>
+  </ul>
+
+  <!-- SECTION 2 -->
+  <h2>୨. ସାମାଜିକ ପାର୍ଥକ୍ୟର ଉତ୍ପତ୍ତି ଓ ବହୁବିଧ ପରିଚୟ (Origins of Social Differences)</h2>
+
+  <ul>
+    <li><b>ଜନ୍ମଗତ ପାର୍ଥକ୍ୟ (Accident of Birth):</b> ଅଧିକାଂଶ ସାମାଜିକ ପାର୍ଥକ୍ୟ ଜନ୍ମ ଦ୍ୱାରା ସୃଷ୍ଟି ହୁଏ — ଯେପରିକି ପୁରୁଷ/ମହିଳା, ଉଚ୍ଚ/ଗେଡ଼ା, ଶାରୀରିକ ଅକ୍ଷମତା, ଜାତି ବା ଧର୍ମ। ଆମେ ନିଜେ ନିଜ ସମ୍ପ୍ରଦାୟ ବାଛିନଥାଉ, ଜନ୍ମରୁ ପାଇଥାଉ।</li>
+    <li><b>ବ୍ୟକ୍ତିଗତ ପସନ୍ଦ ଆଧାରିତ ପାର୍ଥକ୍ୟ (Based on Choices):</b> ସବୁ ପାର୍ଥକ୍ୟ ଜନ୍ମଗତ ନୁହେଁ; କିଛି ନିଜ ପସନ୍ଦ ଉପରେ ନିର୍ଭର କରେ — ଯେପରିକି ନାସ୍ତିକବାଦ (Atheists), ଧର୍ମ ପରିବର୍ତ୍ତନ, ପାଠପଢ଼ା, ବୃତ୍ତି (Occupation), ଖେଳ ବା ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକଳାପ।</li>
+    <li><b>ବହୁବିଧ ପରିଚୟ (Multiple Identities):</b> ପ୍ରତ୍ୟେକ ସାମାଜିକ ପାର୍ଥକ୍ୟ ସାମାଜିକ ବିଭାଜନ (Social division) ସୃଷ୍ଟି କରେ ନାହିଁ; ଏହା ଲୋକଙ୍କୁ ଯୋଡ଼ି ମଧ୍ୟ ପାରେ। ଗୋଟିଏ ଧର୍ମର ଲୋକ ଭିନ୍ନ ଜାତି/ସମ୍ପ୍ରଦାୟ ପାଇଁ ନିଜକୁ ଅଲଗା ଭାବିପାରନ୍ତି, ଏବଂ ଭିନ୍ନ ଧର୍ମର ଲୋକ ସମାନ ଜାତି ବା ବର୍ଗ (ଧନୀ/ଗରିବ) ପାଇଁ ନିକଟତର ହୋଇପାରନ୍ତି। ତେଣୁ ପ୍ରତ୍ୟେକ ବ୍ୟକ୍ତିଙ୍କର <mark class="imp">ଏକାଧିକ ପରିଚୟ (More than one identity)</mark> ଥାଏ।</li>
+    <li><b>ହୋମୋଜେନିୟସ୍ ସମାଜ ଓ ପ୍ରବାସୀ (Homogeneous Society &amp; Migrants):</b> ଯେଉଁ ସମାଜରେ ସମାନ ଧରଣର ଲୋକ ଥାଆନ୍ତି ଓ ବିଶେଷ ଜାତିଗତ ପାର୍ଥକ୍ୟ ନଥାଏ, ତାହାକୁ <mark class="vvimp">ହୋମୋଜେନିୟସ୍ (Homogeneous)</mark> ସମାଜ କୁହାଯାଏ। ପୂର୍ବରୁ ଜର୍ମାନୀ ଓ ସ୍ୱିଡେନ୍ Homogeneous ଥିଲେ ମଧ୍ୟ <mark class="imp">ପ୍ରବାସୀ (Migrants)</mark> ଙ୍କ ଆଗମନ ଯୋଗୁଁ ଏବେ ଅଧିକାଂଶ ଦେଶ <mark class="imp">ବହୁ-ସାଂସ୍କୃତିକ (Multi-cultural)</mark> ହୋଇଗଲେଣି।</li>
+  </ul>
+
+  <!-- SECTION 3 -->
+  <h2>୩. ଓଭରଲ୍ୟାପିଂ ଓ କ୍ରସ୍-କଟିଂ ପାର୍ଥକ୍ୟ (Overlapping vs Cross-Cutting Differences)</h2>
+
+  <div class="callout">
+    <div class="callout-head">💡 ସହଜ ବୁଝାମଣା (Easy Example): Overlapping ବନାମ Cross-Cutting Differences</div>
+    <ol>
+      <li><b>ଓଭରଲ୍ୟାପିଂ ପାର୍ଥକ୍ୟ (Overlapping Differences):</b> ଯେତେବେଳେ ଗୋଟିଏ ସାମାଜିକ ପାର୍ଥକ୍ୟ ଅନ୍ୟ ପାର୍ଥକ୍ୟ ସହିତ ମିଶିଯାଏ (Overlap କରେ)। ଏହା <mark class="vvimp">ଗଭୀର ସାମାଜିକ ବିଭାଜନ ଓ ଉତ୍ତେଜନା (Deep social divisions and tensions)</mark> ସୃଷ୍ଟି କରେ।<br>
+      <i>ଉଦାହରଣ:</i> ଆମେରିକାରେ କୃଷ୍ଣକାୟ (Blacks) ମାନେ ପ୍ରାୟତଃ ଗରିବ, ବାସହୀନ ଓ ବୈষମ୍ୟର ଶିକାର; ଭାରତରେ <mark class="imp">ଦଳିତ (Dalits)</mark> ମାନେ ଗରିବ ଓ ଭୂମିହୀନ ହୋଇ ବୈଷମ୍ୟର ଶିକାର; <mark class="vvimp">ଉତ୍ତର ଆୟର୍ଲାଣ୍ଡ (Northern Ireland)</mark> ରେ ଧର୍ମ (Catholic) ସହିତ ବର୍ଗ ଓ ଦାରିଦ୍ର୍ୟ ମିଶିଥିବାରୁ କ୍ୟାଥୋଲିକ୍‌ମାନେ ଅଧିକ ବୈଷମ୍ୟ ଭୋଗନ୍ତି।</li>
+      <li><b>କ୍ରସ୍-କଟିଂ ପାର୍ଥକ୍ୟ (Cross-Cutting Differences):</b> ଯେତେବେଳେ ସାମାଜିକ ପାର୍ଥକ୍ୟଗୁଡ଼ିକ ପରସ୍ପରକୁ କାଟି ଦିଅନ୍ତି (Cut across each other) — ଗୋଟିଏ ବିଷୟରେ ଭିନ୍ନ ଥିଲେ ମଧ୍ୟ ଅନ୍ୟ ବିଷୟରେ ସମାନ ସ୍ୱାର୍ଥ ଥାଏ। ଏହାକୁ <mark class="vvimp">ସହଜରେ ସମାଧାନ କରାଯାଇପାରେ (Easier to accommodate)</mark> ଏବଂ ତୀବ୍ର ସଂଘର୍ଷ ହୁଏ ନାହିଁ।<br>
+      <i>ଉଦାହରଣ:</i> <mark class="vvimp">ନେଦରଲ୍ୟାଣ୍ଡ୍ସ (Netherlands)</mark> ରେ କ୍ୟାଥୋଲିକ୍ ଓ ପ୍ରୋଟେଷ୍ଟାଣ୍ଟ୍ ଉଭୟ ଧନୀ ବା ଗରିବ ହୋଇପାରନ୍ତି, ତେଣୁ ସେଠାରେ ଧର୍ମ ଓ ବର୍ଗ ମଧ୍ୟରେ ଉତ୍ତର ଆୟର୍ଲାଣ୍ଡ ଭଳି ତୀବ୍ର ସଂଘର୍ଷ ନାହିଁ।</li>
+    </ol>
+  </div>
+
+  <!-- SECTION 4 -->
+  <h2>୪. ସାମାଜିକ ବିଭାଜନର ପରିଣାମ ଓ ରାଜନୀତି (Range of Outcomes &amp; Politics)</h2>
+
+  <ul>
+    <li><b>ଉତ୍ତର ଆୟର୍ଲାଣ୍ଡ (Northern Ireland - UK):</b> ଏଠାରେ ଖ୍ରୀଷ୍ଟିଆନ୍ ଧର୍ମର ଦୁଇଟି ସମ୍ପ୍ରଦାୟ — <mark class="fact">୫୩% ପ୍ରୋଟେଷ୍ଟାଣ୍ଟ୍ (Protestants)</mark> ଏବଂ <mark class="fact">୪୪% ରୋମାନ୍ କ୍ୟାଥୋଲିକ୍ (Roman Catholics)</mark>। କ୍ୟାଥୋଲିକ୍‌ଙ୍କୁ <mark class="imp">Nationalists</mark> (ଯେଉଁମାନେ Northern Ireland କୁ Catholic ପ୍ରଧାନ Republic of Ireland ସହିତ ମିଶାଇବାକୁ ଚାହୁଁଥିଲେ) ଏବଂ ପ୍ରୋଟେଷ୍ଟାଣ୍ଟ୍‌ଙ୍କୁ <mark class="imp">Unionists</mark> (ଯେଉଁମାନେ Protestant ପ୍ରଧାନ UK ସହିତ ରହିବାକୁ ଚାହୁଁଥିଲେ) ପ୍ରତିନିଧିତ୍ୱ କରୁଥିଲେ। ଶେଷରେ <mark class="vvimp">୧୯୯୮ ମସିହାରେ ଶାନ୍ତି ଚୁକ୍ତି (Peace treaty)</mark> ହେଲା। <span class="badge">MOST ASKED</span></li>
+    <li><b>ୟୁଗୋସ୍ଲାଭିଆ (Yugoslavia):</b> ଧାର୍ମିକ ଓ ଜାତିଗତ ରାଜନୈତିକ ପ୍ରତିଯୋଗିତା ଯୋଗୁଁ ୟୁଗୋସ୍ଲାଭିଆ ଭାଙ୍ଗି <mark class="vvimp">୬ଟି ସ୍ୱାଧୀନ ଦେଶ (Six independent countries)</mark> ରେ ପରିଣତ ହେଲା। <span class="badge">EXAM IMP</span></li>
+    <li><b>ଗଣତନ୍ତ୍ରରେ ସାମାଜିକ ବିଭାଜନ:</b> ଗଣତନ୍ତ୍ରରେ ରାଜନୈତିକ ଦଳଗୁଡ଼ିକ ସାମାଜିକ ବିଭାଜନ ବିଷୟରେ କଥା ହୁଅନ୍ତି ଓ ଦୁର୍ବଳ ବର୍ଗଙ୍କୁ ପ୍ରତିନିଧିତ୍ୱ ଦିଅନ୍ତି। <mark class="vvimp">ଗଣତନ୍ତ୍ରରେ ସାମାଜିକ ବିଭାଜନର ରାଜନୈତିକ ପ୍ରକାଶ ସାଧାରଣ ଏବଂ ଏହା ଦେଶକୁ ବିଭାଜିତ କରେ ନାହିଁ</mark>, ବରଂ ପରସ୍ପରର ତୀବ୍ରତା କମାଇ ଗଣତନ୍ତ୍ରକୁ ମଜବୁତ୍ କରେ।</li>
+  </ul>
+
+  <h3>ସାମାଜିକ ବିଭାଜନର ରାଜନୀତିର ଫଳାଫଳ ନିର୍ଣ୍ଣୟ କରୁଥିବା ୩ଟି କାରଣ (Three Determinants)</h3>
+  <ol>
+    <li><b>ଲୋକମାନେ ନିଜ ପରିଚୟକୁ କିପରି ଦେଖନ୍ତି:</b> ଯଦି ଲୋକମାନେ ନିଜ ପରିଚୟକୁ <mark class="vvimp">ଏକକ ଓ ସ୍ୱତନ୍ତ୍ର (Singular and exclusive)</mark> ଭାବନ୍ତି (ଯଥା: ଉତ୍ତର ଆୟର୍ଲାଣ୍ଡରେ କେବଳ Catholic ବା Protestant), ତେବେ ସମାଧାନ କଷ୍ଟକର ହୁଏ। ଯଦି ସେମାନେ ନିଜକୁ <mark class="imp">ବହୁବିଧ ପରିଚୟ (Multiple &amp; complementary — ଯଥା: ଭାରତୀୟ + ଓଡ଼ିଆ/ହିନ୍ଦୁ/ମୁସଲମାନ; ବେଲଜିୟମ୍‌ରେ Belgian + Dutch/French)</mark> ଭାବେ ଦେଖନ୍ତି, ତେବେ ଏକତା ବଜାୟ ରହେ।</li>
+    <li><b>ରାଜନୈତିକ ନେତାମାନେ ଦାବିକୁ କିପରି ଉଠାନ୍ତି:</b> ସମ୍ବିଧାନ ପରିସର ଭିତରେ ଏବଂ ଅନ୍ୟ ସମ୍ପ୍ରଦାୟର କ୍ଷତି ନକରି ଦାବି ରଖିଲେ ସହଜରେ ଗ୍ରହଣୀୟ ହୁଏ। ଶ୍ରୀଲଙ୍କାରେ 'କେବଳ ସିଂହଳୀ' ଦାବି ଏବଂ ୟୁଗୋସ୍ଲାଭିଆର ଦାବି ଏକା ଦେଶରେ ରହିବା ସମ୍ଭବ କଲା ନାହିଁ।</li>
+    <li><b>ସରକାର କିପରି ପ୍ରତିକ୍ରିୟା କରନ୍ତି:</b> ଶାସକମାନେ କ୍ଷମତା ବାଣ୍ଟିବାକୁ ଓ ସଂଖ୍ୟାଲଘୁଙ୍କ ଯୁକ୍ତିଯୁକ୍ତ ଦାବି ମାନିବାକୁ ପ୍ରସ୍ତୁତ ଥିଲେ (ବେଲଜିୟମ୍ ଭଳି) ବିଭାଜନ ବିପଦ କମେ; କିନ୍ତୁ ଜାତୀୟ ଏକତା ନାମରେ ଦମନ କଲେ କିମ୍ବା ଜବରଦସ୍ତି ଏକୀକରଣ (Forced integration) କଲେ ବିଭାଜନର ମଞ୍ଜି ବୁଣାଯାଏ।</li>
+  </ol>
+
+  <!-- SECTION 5 -->
+  <h2>୫. ବହିର ସମସ୍ତ ୨୮ଟି MCQ ଉତ୍ତର (Complete Answer Key - Pages 15 &amp; 16)</h2>
+
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">1. What was the period of Civil Rights Movements in U.S.A.?</div><div class="qa-a">ଉତ୍ତର: (b) 1954-1968।</div></div>
+    <div class="qa-card"><div class="qa-q">2. Where was the 1968 Olympics held?</div><div class="qa-a">ଉତ୍ତର: (d) Mexico City।</div></div>
+    <div class="qa-card"><div class="qa-q">3. There is a story from Mexico Olympics shown with a picture that two U.S. Athletes who are African Americans protesting against ____?</div><div class="qa-a">ଉତ୍ତର: (a) racial discrimination।</div></div>
+    <div class="qa-card"><div class="qa-q">4. These two U.S. Athletes who received medals were wearing black socks and no shoes. What did they want to represent?</div><div class="qa-a">ଉତ୍ତର: (b) Black Poverty।</div></div>
+    <div class="qa-card"><div class="qa-q">5. These two U.S. Afro-American athletes were Tommie Smith and John Carlos. Their black-gloved and raised clenched fists were meant to symbolise ____?</div><div class="qa-a">ଉତ୍ତର: (c) Black-power।</div></div>
+    <div class="qa-card"><div class="qa-q">6. In the picture shown, there was an another athlete from Australia, Peter Norman who wore a human rights badge on his shirt. What did he want to show?</div><div class="qa-a">ଉତ୍ତର: (b) Support to the two U.S. Athletes।</div></div>
+    <div class="qa-card"><div class="qa-q">7. By such action of Smith and Carlos, the International Olympic Association held them ____ by making a political statement.</div><div class="qa-a">ଉତ୍ତର: (c) guilty of violating the Olympic spirit।</div></div>
+    <div class="qa-card"><div class="qa-q">8. What did the International Olympic Association do for their such behaviour?</div><div class="qa-a">ଉତ୍ତର: (b) their medals were taken back।</div></div>
+    <div class="qa-card"><div class="qa-q">9. What did happen to Peter Norman of Australia?</div><div class="qa-a">ଉତ୍ତର: (c) He was not included in the Australian team for the next Olympic।</div></div>
+    <div class="qa-card"><div class="qa-q">10. What was the outcome of their protest?</div><div class="qa-a">ଉତ୍ତର: (a) They succeeded in gaining international attention for the Civil Rights Movement in U.S।</div></div>
+    <div class="qa-card"><div class="qa-q">11. The social differences are mostly based on:</div><div class="qa-a">ଉତ୍ତର: (b) Accident of birth।</div></div>
+    <div class="qa-card"><div class="qa-q">12. As regards to 'belief god's religion', choosing an occupation etc. one has:</div><div class="qa-a">ଉତ୍ତର: (a) a choice।</div></div>
+    <div class="qa-card"><div class="qa-q">13. Basing on caste, religion, language, rich, poor etc., we have different:</div><div class="qa-a">ଉତ୍ତର: (c) identity।</div></div>
+    <div class="qa-card"><div class="qa-q">14. What we call a society that has similar kind of people, especially where there are no significant ethnic differences:</div><div class="qa-a">ଉତ୍ତର: (c) Homogeneous।</div></div>
+    <div class="qa-card"><div class="qa-q">15. Anybody who shifts from one region or country to another region within a country or to another country usually for work or other economic opportunities is called:</div><div class="qa-a">ଉତ୍ତର: (b) a migrant।</div></div>
+    <div class="qa-card"><div class="qa-q">16. Apartheid relates to:</div><div class="qa-a">ଉତ୍ତର: (d) racial discrimination।</div></div>
+    <div class="qa-card"><div class="qa-q">17. Social divisions are often made due to ____ in politics:</div><div class="qa-a">ଉତ୍ତର: (b) Conflict।</div></div>
+    <div class="qa-card"><div class="qa-q">18. Which of the following involves competition among various political parties?</div><div class="qa-a">ଉତ୍ତର: (c) democracy।</div></div>
+    <div class="qa-card"><div class="qa-q">19. Which of the following had to face as violent and bitter ethno-political conflict?</div><div class="qa-a">ଉତ୍ତର: (c) Northern Ireland।</div></div>
+    <div class="qa-card"><div class="qa-q">20. What percentage of people in Northern Ireland are Christian protestants?</div><div class="qa-a">ଉତ୍ତର: (a) 53%।</div></div>
+    <div class="qa-card"><div class="qa-q">21. What percentage of people in Northern Ireland are Roman Catholics?</div><div class="qa-a">ଉତ୍ତର: (d) 44%।</div></div>
+    <div class="qa-card"><div class="qa-q">22. Who demanded that Northern Ireland be unified with the Republic of Ireland, a predominantly Catholic Country?</div><div class="qa-a">ଉତ୍ତର: (b) catholics।</div></div>
+    <div class="qa-card"><div class="qa-q">23. Who wanted that Northern Ireland represent by Unionists to remain with the U.K. which is predominantly protestant?</div><div class="qa-a">ଉତ୍ତର: (b) protestants।</div></div>
+    <div class="qa-card"><div class="qa-q">24. There was a fight between the U.K. and the Nationalists which ended in ____?</div><div class="qa-a">ଉତ୍ତର: (d) 1998।</div></div>
+    <div class="qa-card"><div class="qa-q">25. In Yugoslavia political competition and ethnic religious issues led to its disintegration into ____ independent Countries.</div><div class="qa-a">ଉତ୍ତର: (d) six।</div></div>
+    <div class="qa-card"><div class="qa-q">26. From the example of Yugoslavia we should realize, "If social divisions do exist in a country, they must never be expressed in ____."</div><div class="qa-a">ଉତ୍ତର: (b) Politics।</div></div>
+    <div class="qa-card"><div class="qa-q">27. The outcome of politics of social divisions depends on how people perceive their:</div><div class="qa-a">ଉତ୍ତର: (b) identities।</div></div>
+    <div class="qa-card"><div class="qa-q">28. If people see their identities in singular and exclusive terms, it becomes very difficult to accommodate their ____:</div><div class="qa-a">ଉତ୍ତର: (a) social divisions।</div></div>
+  </div>
+
+  <!-- SECTION 6 -->
+  <h2>୬. TGT / DSSSB ପରୀକ୍ଷା ପାଇଁ ଅତିରିକ୍ତ ୮ଟି One-Liner ପ୍ରଶ୍ନ ଓ ଉତ୍ତର</h2>
+  <div class="qa-list">
+    <div class="qa-card"><div class="qa-q">୧. ୧୯୬୮ ମେକ୍ସିକୋ ଅଲିମ୍ପିକ୍ସରେ ୨୦୦ ମିଟର୍ ଦୌଡ଼ରେ ସ୍ୱର୍ଣ୍ଣ ଓ କାଂସ୍ୟ ପଦକ ଜିତି 'Black Power' ପ୍ରତିବାଦ କରିଥିବା ଦୁଇ ଆମେରିକୀୟ ଖେଳାଳି କିଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଟମି ସ୍ମିଥ୍ (Tommie Smith — Gold) ଏବଂ ଜନ୍ କାର୍ଲୋସ୍ (John Carlos — Bronze)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୨. ୧୯୬୮ ମେକ୍ସିକୋ ଅଲିମ୍ପିକ୍ସରେ ସ୍ମିଥ୍ ଓ କାର୍ଲୋସ୍‌ଙ୍କୁ ସମର୍ଥନ ଜଣାଇ 'Human Rights Badge' ପିନ୍ଧିଥିବା ଅଷ୍ଟ୍ରେଲୀୟ ଖେଳାଳି କିଏ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ପିଟର୍ ନର୍ମାନ୍ (Peter Norman — Silver medallist)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୩. 'Overlapping' ଏବଂ 'Cross-Cutting' ସାମାଜିକ ପାର୍ଥକ୍ୟ ମଧ୍ୟରେ କେଉଁଟି ତୀବ୍ର ସାମାଜିକ ବିଭାଜନ ସୃଷ୍ଟି କରେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">Overlapping differences</mark> (ଯଥା: ଆମେରିକାରେ Blacks, ଭାରତରେ Dalits, Northern Ireland ରେ Catholics); <mark class="imp">Cross-cutting differences</mark> (ଯଥା: Netherlands) ସହଜରେ ସମାଧାନ ହୁଏ।</div></div>
+    <div class="qa-card"><div class="qa-q">୪. ଉତ୍ତର ଆୟର୍ଲାଣ୍ଡରେ Nationalists ଏବଂ Unionists ଙ୍କ ମଧ୍ୟରେ ସଂଘର୍ଷ କେଉଁ ମସିହାରେ ଶାନ୍ତି ଚୁକ୍ତି ଦ୍ୱାରା ଶେଷ ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୧୯୯୮ ମସିହାରେ</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୫. ଧାର୍ମିକ ଓ ଜାତିଗତ ବିବାଦ ଯୋଗୁଁ ୟୁଗୋସ୍ଲାଭିଆ କେତୋଟି ସ୍ୱାଧୀନ ଦେଶରେ ବିଭକ୍ତ ହୋଇଥିଲା?</div><div class="qa-a">ଉତ୍ତର: <mark class="fact">୬ଟି (Six)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୬. କୃଷ୍ଣକାୟ ଦାରିଦ୍ର୍ୟ (Black poverty) କୁ ଦର୍ଶାଇବା ପାଇଁ ସ୍ମିଥ୍ ଓ କାର୍ଲୋସ୍ କିପରି ପଦକ ଗ୍ରହଣ କରିଥିଲେ?</div><div class="qa-a">ଉତ୍ତର: <mark class="imp">କଳା ମୋଜା ପିନ୍ଧି ଏବଂ ବିନା ଜୋତାରେ (Black socks and no shoes)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୭. 'Apartheid' (ଆପାର୍ଥାଇଡ୍) ଶବ୍ଦଟି କେଉଁ ପ୍ରକାର ବୈଷମ୍ୟ ସହିତ ଜଡ଼ିତ?</div><div class="qa-a">ଉତ୍ତର: <mark class="vvimp">ଜାତିଗତ ବୈଷମ୍ୟ (Racial discrimination — ବିଶେଷକରି ଦକ୍ଷିଣ ଆଫ୍ରିକାରେ)</mark>।</div></div>
+    <div class="qa-card"><div class="qa-q">୮. ଗଣତନ୍ତ୍ରରେ ସାମାଜିକ ବିଭାଜନର ରାଜନୈତିକ ପ୍ରକାଶ ଦେଶର ଏକତା ପାଇଁ ବିପଜ୍ଜନକ ନା ସାଧାରଣ?</div><div class="qa-a">ଉତ୍ତର: ଏହା <mark class="imp">ସାଧାରଣ (Normal)</mark> ଏବଂ ସଠିକ୍ ଭାବରେ ପରିଚାଳିତ ହେଲେ ଗଣତନ୍ତ୍ରକୁ ମଜବୁତ୍ କରେ।</div></div>
+  </div>
+
+</div>
+</body>
+</html>
